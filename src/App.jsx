@@ -477,30 +477,30 @@ const buildPinHeHotpotItems = () => {
     ['ph30', '單點：米血', 'Side: Pig Blood Rice Cake', 'Gọi thêm: Bánh Nếp Huyết', 'Tambahan: Kue Beras Darah Babi', 30, '180-240', ['大豆'], ['小菜', '台味'], ['Side', 'Rice Cake'], ['Gọi thêm', 'Bánh huyết'], ['Tambahan', 'Tradisional'], false, false, false, '口感軟Q不爛的經典火鍋米血糕。', 'Soft, chewy Taiwanese rice blood cake for hotpot.', 'Bánh nếp huyết mềm dẻo rất hợp ăn lẩu.', 'Kue beras ketan darah babi lembut kenyal untuk hotpot.'],
     ['ph31', '單點：冬粉', 'Side: Glass Vermicelli', 'Gọi thêm: Miến', 'Tambahan: Soun', 30, '150-200', [], ['小菜', '素食可'], ['Side', 'Vermicelli'], ['Gọi thêm', 'Miến'], ['Tambahan', 'Soun'], true, true, false, '滑順吸汁的低負擔冬粉一份。', 'Silky low-calorie glass vermicelli noodles.', 'Miến mềm mượt ít calo thấm nước lẩu ngon tuyệt.', 'Soun lembut rendah kalori yang menyerap kuah gurih.'],
     ['ph32', '單點：牛肉片', 'Side: Sliced Beef', 'Gọi thêm: Thịt Bò Thái Lát', 'Tambahan: Irisan Daging Sapi', 50, '220-280', [], ['小菜', '含牛', '高蛋白'], ['Side', 'Beef'], ['Gọi thêm', 'Thịt bò'], ['Tambahan', 'Sapi'], false, true, true, '肉食控必加！鮮嫩牛肉片一份只要$50。', 'Extra portion of tender sliced beef for just $50.', 'Thêm 1 phần thịt bò thái lát mềm ngon chỉ $50.', 'Tambahan irisan daging sapi empuk hanya $50.'],
-    ['ph33', '單點：豬肉片', 'Side: Sliced Pork', 'Gọi thêm: Thịt Heo Thái Lát', 'Tambahan: Irisan Daging Babi', 50, '210-270', [], ['小菜', '高蛋白'], ['Side', 'Pork'], ['Gọi thêm', 'Thịt heo'], ['Tambahan', 'Babi'], false, true, true, '軟嫩鮮甜的火鍋豬肉片一份。', 'Tender sliced pork portion for hotpot.', 'Một phần thịt heo thái lát tươi mềm gọi thêm.', 'Tambahan irisan daging babi empuk untuk hotpot.'],
-    ['ph34', '單點：蟳味棒', 'Side: Imitation Crab Sticks', 'Gọi thêm: Thanh Cua', 'Tambahan: Crab Stick', 30, '90-130', ['魚類', '甲殼類', '小麥麩質'], ['小菜', '火鍋料'], ['Side', 'Crab Stick'], ['Gọi thêm', 'Thanh cua'], ['Tambahan', 'Crab Stick'], false, false, false, '鮮甜絲滑的經典火鍋蟳味棒。', 'Sweet, tender imitation crab sticks.', 'Thanh cua mềm ngọt quen thuộc cho nồi lẩu.', 'Crab stick lembut manis favorit untuk hotpot.'],
-    ['ph35', '單點：魷魚', 'Side: Squid Slices', 'Gọi thêm: Mực Tươi', 'Tambahan: Irisan Cumi', 30, '100-140', ['甲殼類'], ['小菜', '海鮮'], ['Side', 'Squid'], ['Gọi thêm', 'Mực'], ['Tambahan', 'Cumi'], false, true, true, '口感爽脆彈牙的新鮮魷魚一份。', 'Crisp, bouncy fresh squid slices.', 'Mực tươi giòn dai ngọt thịt gọi thêm.', 'Irisan cumi segar kenyal dan rendah lemak.'],
-    ['ph36', '單點：心心腸', 'Side: Mini Cocktail Sausages', 'Gọi thêm: Xúc Xích Mini', 'Tambahan: Sosis Mini', 30, '160-210', ['大豆'], ['小菜', '火鍋料'], ['Side', 'Sausages'], ['Gọi thêm', 'Xúc xích'], ['Tambahan', 'Sosis'], false, false, false, '彈牙多汁的小巧鑫鑫腸一份。', 'Juicy bite-sized Taiwanese cocktail sausages.', 'Xúc xích mini dai ngon hấp dẫn.', 'Sosis mini gurih kesukaan semua kalangan.'],
-    ['ph37', '單點：貢丸', 'Side: Pork Meatballs', 'Gọi thêm: Thịt Viên', 'Tambahan: Bakso Babi', 30, '160-210', ['大豆'], ['小菜', '火鍋料'], ['Side', 'Meatballs'], ['Gọi thêm', 'Thịt viên'], ['Tambahan', 'Bakso'], false, true, true, '紮實彈牙的經典台式貢丸一份。', 'Bouncy, juicy Taiwanese pork meatballs.', 'Thịt viên Đài Loan dai giòn gọi thêm.', 'Bakso babi kenyal khas Taiwan.'],
-    ['ph38', '單點：脆丸', 'Side: Crispy Fish Balls', 'Gọi thêm: Cá Viên Giòn', 'Tambahan: Bakso Ikan Renyah', 30, '130-170', ['魚類'], ['小菜', '火鍋料'], ['Side', 'Fish Balls'], ['Gọi thêm', 'Cá viên'], ['Tambahan', 'Bakso Ikan'], false, true, true, '咬下去清脆彈牙的鮮美脆丸。', 'Snap-tender crispy fish balls for hotpot.', 'Cá viên giòn sần sật thơm ngon.', 'Bakso ikan kenyal renyah untuk tambahan sup.'],
-    ['ph39', '單點：蝦仁', 'Side: Fresh Shrimp', 'Gọi thêm: Tôm Bóc Vỏ', 'Tambahan: Udang Kupas Segar', 50, '100-140', ['甲殼類'], ['小菜', '海鮮', '高蛋白'], ['Side', 'Shrimp'], ['Gọi thêm', 'Tôm tươi'], ['Tambahan', 'Udang'], false, true, true, '鮮甜彈牙的去殼蝦仁一份，低碳高蛋白。', 'Plump, sweet peeled shrimp—high-protein & low-carb.', 'Tôm bóc vỏ tươi ngọt chắc thịt, giàu đạm.', 'Udang kupas segar manis, tinggi protein dan rendah karbo.'],
-    ['ph40', '單點：蛋', 'Side: Fresh Egg', 'Gọi thêm: Trứng Gà', 'Tambahan: Telur Segar', 10, '75-90', [], ['小菜', '蛋奶素', '銅板價'], ['Side', 'Egg'], ['Gọi thêm', 'Trứng'], ['Tambahan', 'Telur'], true, true, true, '只要$10！打進滾燙火鍋中煮成滑嫩水波蛋。', 'Only $10! Drop into boiling hotpot for a silky poached egg.', 'Chỉ $10! Thả vào nồi lẩu nóng cho món trứng chần béo ngậy.', 'Hanya $10! Masukkan ke kuah panas untuk telur rebus lembut.'],
-    ['ph41', '單點：燕餃', 'Side: Swallow Pork Dumplings', 'Gọi thêm: Hoành Thánh Thịt Yan Jiao', 'Tambahan: Pangsit Daging Yan Jiao', 40, '180-230', ['小麥麩質', '大豆'], ['小菜', '火鍋料'], ['Side', 'Dumplings'], ['Gọi thêm', 'Hoành thánh'], ['Tambahan', 'Pangsit'], false, false, true, '外皮滑順Q彈、肉餡鮮甜的經典火鍋燕餃。', 'Classic savory pork-skin wrapped Taiwanese hotpot dumplings.', 'Hoành thánh lẩu vỏ dai mềm nhân thịt ngọt đậm đà.', 'Pangsit daging hotpot klasik dengan kulit lembut gurih.'],
-    ['ph42', '單點：凍豆腐', 'Side: Frozen Sponge Tofu', 'Gọi thêm: Đậu Hũ Đông Lạnh', 'Tambahan: Tahu Beku Spons', 30, '130-180', ['大豆'], ['小菜', '素食可'], ['Side', 'Tofu'], ['Gọi thêm', 'Đậu hũ'], ['Tambahan', 'Tahu'], true, true, true, '孔隙滿滿、吸滿濃郁湯頭超爆汁的凍豆腐。', 'Spongy frozen tofu cubes packed with hotpot broth.', 'Đậu hũ đông lạnh xốp mềm hút trọn tinh hoa nước lẩu.', 'Tahu beku berpori yang menyerap penuh kuah hotpot gurih.'],
-    ['ph43', '單點：蛋餃', 'Side: Egg-Wrapped Dumplings', 'Gọi thêm: Há Cảo Vỏ Trứng', 'Tambahan: Pangsit Kulit Telur', 40, '190-240', ['大豆'], ['小菜', '火鍋料'], ['Side', 'Egg Dumplings'], ['Gọi thêm', 'Há cảo trứng'], ['Tambahan', 'Pangsit Telur'], false, true, true, '金黃蛋皮包裹鮮香肉餡的人氣火鍋蛋餃。', 'Golden egg crepes stuffed with savory minced pork.', 'Vỏ trứng vàng ươm bọc nhân thịt thơm ngon hấp dẫn.', 'Pangsit kulit telur keemasan berisi daging cincang gurih.'],
-    ['ph44', '單點：魚餃', 'Side: Fish-Skin Dumplings', 'Gọi thêm: Há Cảo Vỏ Cá', 'Tambahan: Pangsit Ikan', 40, '170-220', ['魚類', '大豆'], ['小菜', '火鍋料'], ['Side', 'Fish Dumplings'], ['Gọi thêm', 'Há cảo cá'], ['Tambahan', 'Pangsit Ikan'], false, false, true, '口感彈牙帶鮮甜魚漿香氣的經典魚餃。', 'Bouncy savory Taiwanese fish-paste dumplings.', 'Há cảo vỏ chả cá dai giòn thơm ngon.', 'Pangsit kulit pasta ikan kenyal dan gurih.'],
-    ['ph45', '單點：魚卵捲', 'Side: Fish Roe Rolls', 'Gọi thêm: Cuộn Trứng Cá', 'Tambahan: Gulungan Telur Ikan', 30, '150-200', ['魚類', '小麥麩質'], ['小菜', '火鍋料'], ['Side', 'Fish Roe Roll'], ['Gọi thêm', 'Trứng cá'], ['Tambahan', 'Telur Ikan'], false, false, false, '咬下會有啵啵爆漿口感的鮮甜魚卵捲。', 'Savory fish cake rolls bursting with crunchy fish roe.', 'Cuộn chả cá nhân trứng cá nổ lách tách vui miệng.', 'Gulungan kue ikan dengan isian telur ikan renyah.'],
-    ['ph46', '單點：白飯', 'Side: Steamed White Rice', 'Gọi thêm: Cơm Trắng', 'Tambahan: Nasi Putih', 10, '240-280', [], ['小菜', '素食可', '銅板價'], ['Side', 'Rice'], ['Gọi thêm', 'Cơm trắng'], ['Tambahan', 'Nasi'], true, false, false, '只要$10！熱騰騰香Q白飯，配火鍋最對味。', 'Only $10! Fluffy steamed white rice to pair with hotpot.', 'Chỉ $10! Chén cơm trắng nóng hổi ăn kèm lẩu tuyệt vời.', 'Hanya $10! Nasi putih hangat pulen untuk menemani hotpot.']
+    ['ph33', '單點：豬肉片', 'Side: Sliced Pork', 'Gọi thêm: Thịt Heo Thái Lát', 'Tambahan: Irisan Daging Babi', 40, '210-270', [], ['小菜', '高蛋白'], ['Side', 'Pork'], ['Gọi thêm', 'Thịt heo'], ['Tambahan', 'Babi'], false, true, true, '鮮嫩豬肉片一份，加量超滿足。', 'Extra portion of tender sliced pork.', 'Thêm 1 phần thịt heo thái lát mềm ngon.', 'Tambahan irisan daging babi empuk.'],
+    ['ph34', '單點：羊肉片', 'Side: Sliced Lamb', 'Gọi thêm: Thịt Cừu Thái Lát', 'Tambahan: Irisan Daging Domba', 50, '230-290', [], ['小菜', '高蛋白'], ['Side', 'Lamb'], ['Gọi thêm', 'Thịt cừu'], ['Tambahan', 'Domba'], false, true, true, '香氣濃郁的嫩羊肉片一份。', 'Tender flavorful sliced lamb add-on.', 'Thịt cừu thái lát thơm mềm gọi thêm.', 'Tambahan irisan daging domba empuk.'],
+    ['ph35', '單點：金針菇', 'Side: Enoki Mushrooms', 'Gọi thêm: Nấm Kim Châm', 'Tambahan: Jamur Enoki', 30, '40-60', [], ['小菜', '素食可'], ['Side', 'Mushroom'], ['Gọi thêm', 'Nấm'], ['Tambahan', 'Jamur'], true, true, false, '爽脆低卡的金針菇一份。', 'Crisp low-calorie enoki mushrooms.', 'Nấm kim châm giòn ngọt ít calo.', 'Jamur enoki renyah rendah kalori.'],
+    ['ph36', '單點：杏鮑菇', 'Side: King Oyster Mushroom', 'Gọi thêm: Nấm Đùi Gà', 'Tambahan: Jamur Tiram Raja', 30, '50-75', [], ['小菜', '素食可'], ['Side', 'Mushroom'], ['Gọi thêm', 'Nấm'], ['Tambahan', 'Jamur'], true, true, false, '厚切多汁的Q彈杏鮑菇。', 'Juicy sliced king oyster mushrooms.', 'Nấm đùi gà thái lát giòn ngọt.', 'Irisan jamur tiram raja juicy.'],
+    ['ph37', '單點：大陸妹', 'Side: Fresh Lettuce Greens', 'Gọi thêm: Rau Xà Lách Tươi', 'Tambahan: Selada Segar', 30, '35-55', [], ['小菜', '素食可'], ['Side', 'Veg'], ['Gọi thêm', 'Rau xanh'], ['Tambahan', 'Sayur'], true, true, false, '現燙爽脆鮮嫩大陸妹青菜。', 'Crisp fresh Taiwanese lettuce greens.', 'Rau xà lách tươi giòn nhúng lẩu.', 'Sayur selada segar renyah.'],
+    ['ph38', '單點：凍豆腐', 'Side: Frozen Sponge Tofu', 'Gọi thêm: Đậu Hũ Đông Lạnh', 'Tambahan: Tahu Beku', 20, '110-150', ['大豆'], ['小菜', '素食可'], ['Side', 'Tofu'], ['Gọi thêm', 'Đậu hũ'], ['Tambahan', 'Tahu'], true, true, true, '孔隙吸滿湯汁的經典火鍋凍豆腐。', 'Spongy frozen tofu that absorbs rich broth.', 'Đậu hũ đông lạnh thấm đẫm nước lẩu.', 'Tahu beku yang meresap kuah hotpot.'],
+    ['ph39', '單點：貢丸', 'Side: Pork Meatballs', 'Gọi thêm: Thịt Viên Đài Loan', 'Tambahan: Bakso Babi', 30, '160-210', ['大豆'], ['小菜'], ['Side', 'Meatballs'], ['Gọi thêm', 'Thịt viên'], ['Tambahan', 'Bakso'], false, true, true, '彈牙多汁的經典台式貢丸。', 'Bouncy juicy Taiwanese pork meatballs.', 'Thịt viên Đài Loan dai ngon.', 'Bakso babi kenyal khas Taiwan.'],
+    ['ph40', '單點：魚餃', 'Side: Fish Dumplings', 'Gọi thêm: Há Cảo Cá', 'Tambahan: Pangsit Ikan', 30, '150-200', ['魚類', '小麥麩質'], ['小菜', '火鍋料'], ['Side', 'Fish'], ['Gọi thêm', 'Há cảo cá'], ['Tambahan', 'Ikan'], false, false, true, '外皮滑Q鮮甜的手工魚餃。', 'Savory bouncy fish-skin dumplings.', 'Há cảo cá dai ngon đậm vị.', 'Pangsit ikan kenyal dan gurih.'],
+    ['ph41', '單點：蛋餃', 'Side: Egg Dumplings', 'Gọi thêm: Há Cảo Trứng', 'Tambahan: Pangsit Telur', 30, '160-210', ['大豆'], ['小菜', '火鍋料'], ['Side', 'Egg'], ['Gọi thêm', 'Há cảo trứng'], ['Tambahan', 'Telur'], false, true, true, '蛋香撲鼻的飽滿肉餡蛋餃。', 'Fragrant golden egg dumplings.', 'Há cảo vỏ trứng thơm ngon.', 'Pangsit kulit telur gurih.'],
+    ['ph42', '單點：鑫鑫腸', 'Side: Mini Hotpot Sausages', 'Gọi thêm: Xúc Xích Mini', 'Tambahan: Sosis Mini', 30, '180-230', ['大豆'], ['小菜', '火鍋料'], ['Side', 'Sausage'], ['Gọi thêm', 'Xúc xích'], ['Tambahan', 'Sosis'], false, true, false, '火鍋必備彈嫩小熱狗鑫鑫腸。', 'Classic mini hotpot sausages.', 'Xúc xích mini quen thuộc ăn lẩu.', 'Sosis mini klasik untuk hotpot.'],
+    ['ph43', '單點：王子麵', 'Side: Instant Hotpot Noodles', 'Gọi thêm: Mì Gói Ăn Lẩu', 'Tambahan: Mie Instan Hotpot', 15, '240-290', ['小麥麩質', '大豆'], ['小菜', '素食可'], ['Side', 'Noodles'], ['Gọi thêm', 'Mì gói'], ['Tambahan', 'Mie'], true, false, false, '吸滿火鍋精華湯汁的經典王子麵。', 'Classic instant noodles cooked in hotpot broth.', 'Mì gói ăn lẩu thấm vị cực ngon.', 'Mie instan klasik untuk kuah hotpot.'],
+    ['ph44', '單點：烏龍麵', 'Side: Chewy Udon Noodles', 'Gọi thêm: Mì Udon Dai', 'Tambahan: Mie Udon Kenyal', 20, '260-320', ['小麥麩質'], ['小菜', '素食可'], ['Side', 'Udon'], ['Gọi thêm', 'Udon'], ['Tambahan', 'Udon'], true, false, false, '滑順Q彈的讚岐口感烏龍麵。', 'Smooth chewy udon noodles.', 'Sợi mì udon mềm dai hấp dẫn.', 'Mie udon kenyal dan lembut.'],
+    ['ph45', '單點：白飯', 'Side: Steamed White Rice', 'Gọi thêm: Cơm Trắng', 'Tambahan: Nasi Putih', 10, '220-260', [], ['小菜', '素食可', '銅板價'], ['Side', 'Rice'], ['Gọi thêm', 'Cơm'], ['Tambahan', 'Nasi'], true, false, false, '香Q飽滿白飯一碗只要$10。', 'Steamed white rice bowl for $10.', 'Chén cơm trắng dẻo thơm chỉ $10.', 'Semangkuk nasi putih hangat hanya $10.'],
+    ['ph46', '單點：雞蛋', 'Side: Fresh Egg', 'Gọi thêm: Trứng Gà Tươi', 'Tambahan: Telur Ayam Segar', 15, '75-90', [], ['小菜', '蛋奶素'], ['Side', 'Egg'], ['Gọi thêm', 'Trứng'], ['Tambahan', 'Telur'], true, true, true, '現打新鮮雞蛋一顆，煮半熟蛋最對味。', 'Fresh whole egg to poach in your hotpot.', 'Trứng gà tươi nhúng lẩu béo ngậy.', 'Telur ayam segar untuk direbus di hotpot.']
   ];
 
   return rows.map(([id, name_zh, name_en, name_vi, name_id, price, cal, allergens, tags_zh, tags_en, tags_vi, tags_id, veg, low_carb, high_protein, desc_zh, desc_en, desc_vi, desc_id]) => ({
-    id, r_id, name_zh, name_en, name_vi, name_id, price, takeout: true, open_now: true, cal, allergens,
-    tags_zh, tags_en, tags_vi, tags_id, halal: false, veg, low_carb, high_protein,
+    id, r_id, name_zh, name_en, name_vi, name_id, price, takeout: true, open_now: true, cal,
+    allergens, tags_zh, tags_en, tags_vi, tags_id, halal: false, veg, low_carb, high_protein,
     desc_zh, desc_en, desc_vi, desc_id
   }));
 };
 
-// Shared helper to map compact rows into menu items
+// Shared compact menu row mapper for restaurant builders
 const mapCompactMenuRows = (r_id, rows) =>
   rows.map(([id, name_zh, name_en, name_vi, name_id, price, cal, allergens, tags_zh, tags_en, tags_vi, tags_id, veg, low_carb, high_protein, desc_zh, desc_en, desc_vi, desc_id, halal = false]) => ({
     id, r_id, name_zh, name_en, name_vi, name_id, price, takeout: true, open_now: true, cal,
@@ -508,127 +508,894 @@ const mapCompactMenuRows = (r_id, rows) =>
     desc_zh, desc_en, desc_vi, desc_id
   }));
 
+// Helper for concise categorized menu lists
+const buildCatalogItems = (r_id, prefix, groups) =>
+  mapCompactMenuRows(
+    r_id,
+    groups.flatMap((group, gIdx) =>
+      group.items.map(([name_zh, name_en, name_vi, name_id, price, extraAllergens = []], iIdx) => [
+        `${prefix}_${gIdx + 1}_${iIdx + 1}`,
+        name_zh, name_en, name_vi, name_id, price, group.cal,
+        Array.from(new Set([...(group.allergens || []), ...extraAllergens])),
+        group.tags_zh, group.tags_en, group.tags_vi, group.tags_id,
+        Boolean(group.veg), Boolean(group.low_carb), Boolean(group.high_protein),
+        `${name_zh}，${group.desc_zh}`,
+        `${name_en}. ${group.desc_en}`,
+        `${name_vi}. ${group.desc_vi}`,
+        `${name_id}. ${group.desc_id}`,
+        Boolean(group.halal)
+      ])
+    )
+  );
+
 // 日香滷味（彰師大）
-const buildRiXiangLuWeiItems = () => mapCompactMenuRows('ChIJk1o-iEA5aTQRitY8V8umdBc', [
-  ['rx1', '鍋燒意麵', 'Pot-Simmered Yi Noodles', 'Mì Ý Chiên Nước Lèo', 'Mie Pot Goreng', 20, '240-300', ['小麥麩質', '大豆'], ['滷味', '麵類'], ['Braised', 'Noodles'], ['Món kho', 'Mì'], ['Lu Wei', 'Mie'], false, false, false, '吸飽滷汁的酥香鍋燒意麵。', 'Crispy yi-noodles steeped in savory braised broth.', 'Mì chiên thấm nước dùng kho đậm đà.', 'Mie goreng kering yang menyerap kuah rempah.'],
-  ['rx2', '王子麵', 'Prince Instant Noodles', 'Mì Gói Đài Loan', 'Mie Instan Prince', 15, '220-270', ['小麥麩質', '大豆'], ['滷味', '麵類'], ['Braised', 'Noodles'], ['Món kho', 'Mì'], ['Lu Wei', 'Mie'], false, false, false, '滷味必點Q彈王子麵。', 'Classic bouncy instant noodles tossed in braising sauce.', 'Mì gói dai ngon trộn sốt kho đặc trưng.', 'Mie instan kenyal favorit untuk lu wei.'],
-  ['rx3', '冬粉', 'Glass Vermicelli', 'Miến', 'Soun', 15, '140-180', ['大豆'], ['滷味', '麵類', '素食可'], ['Braised', 'Vermicelli'], ['Món kho', 'Miến'], ['Lu Wei', 'Soun'], true, true, false, '清爽滑順、吸汁力滿分的冬粉。', 'Silky glass vermicelli loaded with savory broth.', 'Miến mềm thấm đẫm nước dùng đậm vị.', 'Soun lembut yang menyerap kuah gurih.'],
-  ['rx4', '腱子肉', 'Braised Pork Shank', 'Thịt Bắp Kho', 'Sengkel Babi Semur', 40, '180-230', ['大豆'], ['滷味', '肉類', '高蛋白'], ['Braised', 'High-protein'], ['Món kho', 'Giàu đạm'], ['Lu Wei', 'Tinggi Protein'], false, true, true, '軟嫩帶筋、滷香十足的腱子肉。', 'Tender soy-braised shank slices.', 'Thịt bắp kho mềm thơm đậm đà.', 'Irisan sengkel empuk berbumbu rempah.'],
-  ['rx5', '豬肉片', 'Sliced Pork', 'Thịt Heo Thái Lát', 'Irisan Daging Babi', 40, '190-240', ['大豆'], ['滷味', '肉類', '高蛋白'], ['Braised', 'Pork'], ['Món kho', 'Thịt heo'], ['Lu Wei', 'Babi'], false, true, true, '現燙鮮嫩豬肉片拌入滷汁。', 'Freshly blanched pork slices glazed in braising sauce.', 'Thịt heo chần mềm trộn nước kho thơm.', 'Irisan daging babi rebus dengan saus rempah.'],
-  ['rx6', '大腸', 'Braised Pork Intestine', 'Lòng Heo Kho', 'Usus Babi Semur', 35, '220-280', ['大豆'], ['滷味', '肉類'], ['Braised', 'Intestine'], ['Món kho', 'Lòng heo'], ['Lu Wei', 'Tradisional'], false, true, true, '處理乾淨、軟Q入味的大腸。', 'Tender braised pork intestine.', 'Lòng heo kho mềm béo thấm vị.', 'Usus babi semur empuk dan gurih.'],
-  ['rx7', '高麗菜', 'Braised Cabbage', 'Bắp Cải', 'Kol', 25, '45-65', ['大豆'], ['滷味', '蔬菜', '素食可'], ['Braised', 'Veg'], ['Món kho', 'Rau'], ['Lu Wei', 'Sayur'], true, true, false, '爽脆清甜的現燙高麗菜。', 'Crisp sweet blanched cabbage.', 'Bắp cải chần giòn ngọt.', 'Kol rebus renyah dan manis.'],
-  ['rx8', '金針菇', 'Enoki Mushrooms', 'Nấm Kim Châm', 'Jamur Enoki', 20, '35-50', ['大豆'], ['滷味', '蔬菜', '素食可'], ['Braised', 'Mushroom'], ['Món kho', 'Nấm'], ['Lu Wei', 'Jamur'], true, true, false, '脆口多汁、吸附滷汁的金針菇。', 'Juicy enoki mushrooms coated in savory sauce.', 'Nấm kim châm giòn ngọt thấm vị.', 'Jamur enoki renyah dengan kuah gurih.'],
-  ['rx9', '甜不辣', 'Fish Cake Tempura', 'Chả Cá Đài Loan', 'Otak-otak Ikan', 10, '110-150', ['魚類', '小麥麩質', '大豆'], ['滷味', '火鍋料', '銅板價'], ['Braised', 'Fish Cake'], ['Món kho', 'Chả cá'], ['Lu Wei', 'Kue Ikan'], false, false, false, '軟Q帶魚鮮味的經典甜不辣。', 'Chewy Taiwanese fish cake.', 'Chả cá mềm dai thơm ngon.', 'Kue ikan kenyal khas Taiwan.'],
-  ['rx10', '黑輪', 'Oden Fish Roll', 'Chả Cá Cuộn', 'Fish Roll', 10, '100-140', ['魚類', '小麥麩質', '大豆'], ['滷味', '火鍋料', '銅板價'], ['Braised', 'Fish Roll'], ['Món kho', 'Chả cá'], ['Lu Wei', 'Fish Roll'], false, false, false, '只要$10的經典彈牙黑輪。', 'Bouncy savory fish roll for $10.', 'Chả cá cuộn dai ngon chỉ $10.', 'Fish roll kenyal gurih hanya $10.'],
-  ['rx11', '大豆干', 'Large Braised Tofu', 'Đậu Hũ Khô Lớn', 'Tahu Padat Besar', 20, '140-180', ['大豆'], ['滷味', '素食可'], ['Braised', 'Tofu'], ['Món kho', 'Đậu hũ'], ['Lu Wei', 'Tahu'], true, true, true, '紮實豆香、越嚼越香的大豆干。', 'Firm, hearty soy-braised tofu.', 'Đậu hũ khô chắc bùi thấm vị.', 'Tahu padat berbumbu rempah gurih.'],
-  ['rx12', '豆包', 'Fried Bean Curd Sheet', 'Tàu Hũ Ky Cuộn', 'Kulit Tahu Lipat', 15, '150-190', ['大豆'], ['滷味', '素食可'], ['Braised', 'Bean Curd'], ['Món kho', 'Tàu hũ ky'], ['Lu Wei', 'Kulit Tahu'], true, true, true, '層層吸滿滷汁的多汁豆包。', 'Layered bean curd pocket bursting with broth.', 'Tàu hũ ky nhiều lớp thấm đẫm nước kho.', 'Kulit tahu berlapis yang menyerap kuah.']
+const buildRiXiangLuWeiItems = () => buildCatalogItems('ChIJk1o-iEA5aTQRitY8V8umdBc', 'rx', [
+  {
+    cal: '140-260', allergens: ['大豆'], tags_zh: ['滷味', '主食'], tags_en: ['Braised', 'Noodles'], tags_vi: ['Món kho', 'Mì'], tags_id: ['Lu Wei', 'Mie'], veg: true, low_carb: false, high_protein: false,
+    desc_zh: '吸滿日香招牌中藥滷汁的彈牙主食。', desc_en: 'Chewy noodles soaked in Ri Xiang aromatic herbal braised sauce.', desc_vi: 'Mì thấm đẫm nước kho thảo mộc thơm lừng.', desc_id: 'Mie kenyal meresap kuah bumbu herbal khas Ri Xiang.',
+    items: [
+      ['王子麵', 'Instant Noodles', 'Mì Gói', 'Mie Instan', 20, ['小麥麩質']],
+      ['科學麵', 'Crispy Instant Noodles', 'Mì Gói Giòn', 'Mie Kering', 20, ['小麥麩質']],
+      ['意麵', 'Taiwanese Yi Noodles', 'Mì Ý Đài Loan', 'Mie Yi Taiwan', 25, ['小麥麩質']],
+      ['蒸煮麵', 'Steamed Noodles', 'Mì Hấp', 'Mie Kukus', 25, ['小麥麩質']],
+      ['冬粉', 'Glass Vermicelli', 'Miến', 'Soun', 20],
+      ['烏龍麵', 'Udon Noodles', 'Mì Udon', 'Mie Udon', 25, ['小麥麩質']],
+      ['粄條', 'Flat Rice Noodles', 'Hủ Tiếu Bản To', 'Kwetiau', 25],
+      ['寬冬粉', 'Wide Vermicelli', 'Miến Bản To', 'Soun Lebar', 25]
+    ]
+  },
+  {
+    cal: '60-150', allergens: ['大豆'], tags_zh: ['滷味', '蔬菜', '素食可'], tags_en: ['Braised', 'Veggies'], tags_vi: ['Món kho', 'Rau củ'], tags_id: ['Lu Wei', 'Sayur'], veg: true, low_carb: true, high_protein: false,
+    desc_zh: '清爽解膩的當季現燙滷味時蔬。', desc_en: 'Freshly blanched seasonal greens tossed in savory braised sauce.', desc_vi: 'Rau củ tươi luộc thấm nước kho thanh mát.', desc_id: 'Sayuran segar rebus dengan siraman saus semur gurih.',
+    items: [
+      ['高麗菜', 'Cabbage', 'Bắp Cải', 'Kol', 30],
+      ['大陸妹', 'Taiwanese Lettuce', 'Rau Xà Lách', 'Selada', 30],
+      ['空心菜', 'Water Spinach', 'Rau Muống', 'Kangkung', 30],
+      ['青花菜', 'Broccoli', 'Bông Cải Xanh', 'Brokoli', 35],
+      ['金針菇', 'Enoki Mushrooms', 'Nấm Kim Châm', 'Jamur Enoki', 30],
+      ['杏鮑菇', 'King Oyster Mushroom', 'Nấm Đùi Gà', 'Jamur Tiram Raja', 35],
+      ['香菇', 'Shiitake Mushrooms', 'Nấm Hương', 'Jamur Shiitake', 35],
+      ['玉米筍', 'Baby Corn', 'Bắp Non', 'Jagung Muda', 35],
+      ['四季豆', 'Green Beans', 'Đậu Que', 'Buncis', 35],
+      ['白蘿蔔', 'Braised Daikon', 'Củ Cải Trắng', 'Lobak Putih', 25],
+      ['海帶', 'Braised Kelp', 'Rong Biển', 'Rumput Laut', 20],
+      ['木耳', 'Black Fungus', 'Mộc Nhĩ', 'Jamur Kuping', 25]
+    ]
+  },
+  {
+    cal: '120-260', allergens: ['大豆'], tags_zh: ['滷味', '豆製品', '高蛋白'], tags_en: ['Braised', 'Tofu'], tags_vi: ['Món kho', 'Đậu hũ'], tags_id: ['Lu Wei', 'Tahu'], veg: true, low_carb: true, high_protein: true,
+    desc_zh: '滷得入味多汁的經典豆製品。', desc_en: 'Juicy soy-braised tofu delicacy.', desc_vi: 'Đậu hũ kho thấm vị thơm ngon.', desc_id: 'Aneka tahu semur gurih dan juicy.',
+    items: [
+      ['大豆干', 'Large Firm Tofu', 'Đậu Hũ Miếng Lớn', 'Tahu Padat Besar', 20],
+      ['小豆干', 'Mini Braised Tofu', 'Đậu Hũ Nhỏ', 'Tahu Kecil', 15],
+      ['百頁豆腐', 'Braised Hundred-Layer Tofu', 'Đậu Hũ Bách Diệp', 'Tahu Lembut', 25],
+      ['蘭花干', 'Spongy Fried Tofu', 'Đậu Hũ Chiên Xốp', 'Tahu Goreng Spons', 25],
+      ['豆皮', 'Tofu Skin', 'Tàu Hũ Ky', 'Kulit Tahu', 25],
+      ['凍豆腐', 'Frozen Tofu', 'Đậu Hũ Đông Lạnh', 'Tahu Beku', 20],
+      ['素雞', 'Braised Soy Roll', 'Gà Chay Kho', 'Tahu Gulung', 25],
+      ['滷蛋', 'Braised Egg', 'Trứng Kho', 'Telur Semur', 15],
+      ['鳥蛋', 'Quail Eggs', 'Trứng Cút', 'Telur Puyuh', 25],
+      ['甜不辣', 'Taiwanese Tempura', 'Chả Cá Đài Loan', 'Tempura Ikan', 25, ['魚類', '小麥麩質']]
+    ]
+  },
+  {
+    cal: '180-320', allergens: ['大豆'], tags_zh: ['滷味', '肉類', '高蛋白'], tags_en: ['Braised', 'Meat'], tags_vi: ['Món kho', 'Thịt'], tags_id: ['Lu Wei', 'Daging'], veg: false, low_carb: true, high_protein: true,
+    desc_zh: '鹹香入味、越嚼越香的招牌滷味肉品與火鍋料。', desc_en: 'Savory braised meat and classic hotpot bites.', desc_vi: 'Thịt kho đậm đà thơm ngon.', desc_id: 'Daging dan lauk semur gurih meresap.',
+    items: [
+      ['豬肉片', 'Sliced Pork', 'Thịt Heo Thái Lát', 'Irisan Babi', 45],
+      ['牛肉片', 'Sliced Beef', 'Thịt Bò Thái Lát', 'Irisan Sapi', 55],
+      ['腱子肉', 'Braised Pork Shank', 'Thịt Bắp Kho', 'Daging Sengkel', 55],
+      ['豬耳朵', 'Braised Pig Ear', 'Tai Heo Kho', 'Telinga Babi Semur', 40],
+      ['大腸頭', 'Braised Pork Intestine', 'Lòng Heo Kho', 'Usus Babi Semur', 50],
+      ['鴨血', 'Braised Duck Blood', 'Huyết Vịt Kho', 'Darah Bebek Semur', 30],
+      ['米血糕', 'Pig Blood Rice Cake', 'Bánh Nếp Huyết', 'Kue Beras Darah', 20],
+      ['貢丸', 'Pork Meatballs', 'Thịt Viên', 'Bakso Babi', 25],
+      ['水晶餃', 'Crystal Dumplings', 'Bánh Bột Lọc', 'Pangsit Kristal', 25],
+      ['鑫鑫腸', 'Mini Sausages', 'Xúc Xích Mini', 'Sosis Mini', 25],
+      ['雞胗', 'Braised Chicken Gizzard', 'Mề Gà Kho', 'Ampela Ayam Semur', 35],
+      ['雞心', 'Braised Chicken Hearts', 'Tim Gà Kho', 'Hati Ayam Semur', 35]
+    ]
+  }
 ]);
 
 // 我家炸雞（師大店）
-const buildWoJiaFriedChickenItems = () => mapCompactMenuRows('ChIJR0tjDeo4aTQR7XXqY9_l2P4', [
-  ['wj1', '鹽酥雞', 'Taiwanese Popcorn Chicken', 'Gà Chiên Giòn Đài Loan', 'Ayam Popcorn Taiwan', 50, '420-560', ['小麥麩質', '大豆'], ['炸物', '人氣'], ['Fried', 'Chicken'], ['Đồ chiên', 'Gà'], ['Gorengan', 'Ayam'], false, false, true, '小$50 / 大$100。外酥內嫩、九層塔香氣十足。', 'Small $50 / Large $100. Crispy, juicy popcorn chicken.', 'Nhỏ $50 / Lớn $100. Gà chiên giòn rụm thơm lừng.', 'Kecil $50 / Besar $100. Ayam popcorn renyah juicy.'],
-  ['wj2', '三角骨', 'Crispy Chicken Cartilage Bone', 'Sụn Gà Chiên Giòn', 'Tulang Rawan Ayam Goreng', 50, '380-500', ['小麥麩質', '大豆'], ['炸物'], ['Fried', 'Chicken'], ['Đồ chiên', 'Gà'], ['Gorengan', 'Ayam'], false, false, true, '小$50 / 大$100。啃起來超涮嘴的酥香三角骨。', 'Small $50 / Large $100. Crunchy, savory chicken shoulder bones.', 'Nhỏ $50 / Lớn $100. Xương sụn gà chiên giòn vui miệng.', 'Kecil $50 / Besar $100. Tulang ayam goreng renyah gurih.'],
-  ['wj3', '魷魚', 'Crispy Fried Squid', 'Mực Chiên Giòn', 'Cumi Goreng Tepung', 50, '360-480', ['甲殼類', '小麥麩質'], ['炸物', '海鮮'], ['Fried', 'Squid'], ['Đồ chiên', 'Mực'], ['Gorengan', 'Cumi'], false, false, true, '小$50 / 大$100。Q彈鮮甜的酥炸魷魚圈。', 'Small $50 / Large $100. Bouncy deep-fried squid.', 'Nhỏ $50 / Lớn $100. Mực chiên giòn dai ngọt.', 'Kecil $50 / Besar $100. Cumi goreng tepung kenyal.'],
-  ['wj4', '招牌香雞排', 'Signature Fried Chicken Cutlet', 'Gà Miếng Chiên Giòn', 'Ayam Fillet Goreng Besar', 60, '580-720', ['小麥麩質', '大豆'], ['炸物', '雞排', '招牌'], ['Fried', 'Signature'], ['Đồ chiên', 'Đặc trưng'], ['Gorengan', 'Andalan'], false, false, true, '可選切或不切，胡椒／梅子／辣味／綜合任選。', 'Cut or whole; pepper, plum, spicy, or mixed seasoning.', 'Chọn cắt hoặc nguyên miếng với nhiều vị rắc.', 'Bisa potong/utuh dengan pilihan bumbu lada, plum, atau pedas.'],
-  ['wj5', '杏鮑菇', 'Fried King Oyster Mushrooms', 'Nấm Đùi Gà Chiên', 'Jamur Tiram Raja Goreng', 30, '220-300', ['小麥麩質'], ['炸物', '蔬菜', '素食可'], ['Fried', 'Mushroom'], ['Đồ chiên', 'Nấm'], ['Gorengan', 'Jamur'], true, false, false, '小$30 / 大$50。咬下爆汁的酥炸杏鮑菇。', 'Small $30 / Large $50. Juicy battered king oyster mushrooms.', 'Nhỏ $30 / Lớn $50. Nấm đùi gà chiên mọng nước.', 'Kecil $30 / Besar $50. Jamur goreng renyah dan juicy.'],
-  ['wj6', '四季豆', 'Fried Green Beans', 'Đậu Cô Ve Chiên', 'Buncis Goreng', 30, '160-220', [], ['炸物', '蔬菜', '素食可'], ['Fried', 'Veg'], ['Đồ chiên', 'Rau'], ['Gorengan', 'Sayur'], true, true, false, '清甜爽脆的宵夜解膩蔬菜。', 'Crisp, sweet flash-fried green beans.', 'Đậu cô ve chiên giòn ngọt giải ngấy.', 'Buncis goreng renyah pelepas jenuh gorengan.']
+const buildWoJiaFriedChickenItems = () => buildCatalogItems('ChIJR0tjDeo4aTQR7XXqY9_l2P4', 'wj', [
+  {
+    cal: '360-580', allergens: ['小麥麩質', '大豆'], tags_zh: ['炸物', '雞排', '高蛋白'], tags_en: ['Fried Chicken', 'Crispy'], tags_vi: ['Gà rán', 'Giòn'], tags_id: ['Ayam Goreng', 'Renyah'], veg: false, low_carb: false, high_protein: true,
+    desc_zh: '現點現炸外酥內嫩多汁，宵夜點心首選。', desc_en: 'Freshly fried crispy and juicy chicken specialty.', desc_vi: 'Gà chiên giòn nóng hổi thơm ngon.', desc_id: 'Ayam goreng renyah dan juicy khas Taiwan.',
+    items: [
+      ['招牌香雞排', 'Signature Crispy Chicken Cutlet', 'Gà Rán Miếng Lớn', 'Ayam Fillet Goreng Besar', 80],
+      ['脆皮雞排', 'Extra-Crispy Chicken Cutlet', 'Gà Rán Da Giòn', 'Ayam Goreng Kulit Renyah', 85],
+      ['無骨鹽酥雞', 'Boneless Popcorn Chicken', 'Gà Viên Chiên Giòn', 'Ayam Popcorn Tanpa Tulang', 60],
+      ['三角骨', 'Crispy Chicken Cartilage', 'Sụn Gà Chiên Giòn', 'Tulang Muda Ayam Goreng', 60],
+      ['酥炸雞腿', 'Crispy Fried Drumstick', 'Đùi Gà Rán', 'Paha Ayam Goreng', 55],
+      ['香酥雞翅', 'Crispy Chicken Wings', 'Cánh Gà Rán', 'Sayap Ayam Goreng', 30],
+      ['雞腿排', 'Fried Chicken Thigh Steak', 'Đùi Gà Lọc Xương Chiên', 'Steak Paha Ayam Goreng', 75],
+      ['酥炸雞皮', 'Crispy Chicken Skin', 'Da Gà Chiên Giòn', 'Kulit Ayam Goreng', 40],
+      ['香酥雞屁股（七里香）', 'Fried Chicken Tail', 'Phao Câu Gà Chiên', 'Brutu Ayam Goreng', 40],
+      ['酥炸雞胗', 'Fried Chicken Gizzard', 'Mề Gà Chiên', 'Ampela Goreng', 40],
+      ['酥炸雞心', 'Fried Chicken Hearts', 'Tim Gà Chiên', 'Jantung Ayam Goreng', 40],
+      ['深海魷魚腳', 'Crispy Fried Squid Tentacles', 'Râu Mực Chiên Giòn', 'Cumi Goreng Renyah', 60, ['甲殼類']],
+      ['雞塊（6塊）', 'Chicken Nuggets (6 pcs)', 'Gà Viên Nuggets (6 miếng)', 'Nugget Ayam (6 pcs)', 50]
+    ]
+  },
+  {
+    cal: '220-380', allergens: ['小麥麩質', '大豆'], tags_zh: ['炸物', '點心'], tags_en: ['Fried Snack', 'Sides'], tags_vi: ['Đồ chiên', 'Ăn vặt'], tags_id: ['Gorengan', 'Camilan'], veg: false, low_carb: false, high_protein: false,
+    desc_zh: '撒上特製胡椒鹽與九層塔的台式經典炸物。', desc_en: 'Classic Taiwanese night-market fried snack with pepper salt.', desc_vi: 'Đồ chiên giòn rắc tiêu muối thơm lừng.', desc_id: 'Camilan goreng khas Taiwan dengan bumbu lada garam.',
+    items: [
+      ['甜不辣', 'Fried Fish Tempura', 'Chả Cá Chiên', 'Tempura Ikan Goreng', 35, ['魚類']],
+      ['米血糕', 'Fried Rice Blood Cake', 'Bánh Huyết Chiên', 'Kue Beras Darah Goreng', 25],
+      ['百頁豆腐', 'Crispy Hundred-Layer Tofu', 'Đậu Hũ Chiên Phồng', 'Tahu Goreng Renyah', 35],
+      ['豆干', 'Fried Firm Tofu', 'Đậu Hũ Miếng Chiên', 'Tahu Padat Goreng', 25],
+      ['芋粿巧', 'Fried Taro Cake', 'Bánh Khoai Môn Chiên', 'Kue Talas Goreng', 30],
+      ['銀絲卷', 'Fried Sweet Mantou Roll', 'Bánh Bao Chiên Sữa', 'Mantou Goreng Manis', 35, ['牛奶']],
+      ['熱狗（3支）', 'Mini Hot Dogs (3 pcs)', 'Xúc Xích Chiên (3 cây)', 'Sosis Goreng (3 pcs)', 25],
+      ['起司條', 'Mozzarella Cheese Sticks', 'Phô Mai Que Chiên', 'Stik Keju Goreng', 45, ['牛奶']],
+      ['洋蔥圈', 'Crispy Onion Rings', 'Hành Tây Chiên Vòng', 'Onion Ring', 40],
+      ['花枝丸', 'Fried Cuttlefish Balls', 'Chả Mực Viên Chiên', 'Bakso Cumi Goreng', 35, ['甲殼類']]
+    ]
+  },
+  {
+    cal: '150-320', allergens: [], tags_zh: ['炸物', '素食可', '點心'], tags_en: ['Fried Veg', 'Fries'], tags_vi: ['Khoai chiên', 'Rau chiên'], tags_id: ['Kentang', 'Sayur Goreng'], veg: true, low_carb: false, high_protein: false,
+    desc_zh: '酥脆涮嘴的現炸薯條與鮮甜時蔬。', desc_en: 'Crispy golden fries and fresh fried vegetables.', desc_vi: 'Khoai chiên giòn và rau củ chiên thơm ngon.', desc_id: 'Kentang dan sayuran goreng renyah.',
+    items: [
+      ['黃金脆薯', 'Golden Crispy Fries', 'Khoai Tây Chiên Giòn', 'Kentang Goreng Renyah', 40],
+      ['甘梅地瓜條', 'Plum Sweet Potato Fries', 'Khoai Lang Chiên Xí Muội', 'Ubi Goreng Bumbu Plum', 40],
+      ['薯餅', 'Crispy Hash Brown', 'Khoai Tây Nghiền Chiên', 'Hash Brown', 25],
+      ['地瓜球', 'Crispy Sweet Potato Balls', 'Bánh Khoai Lang Chiên', 'Bola Ubi Goreng', 35],
+      ['四季豆', 'Fried Green Beans', 'Đậu Que Chiên', 'Buncis Goreng', 40],
+      ['杏鮑菇', 'Fried King Oyster Mushroom', 'Nấm Đùi Gà Chiên', 'Jamur Tiram Goreng', 45],
+      ['青椒', 'Fried Green Bell Pepper', 'Ớt Chuông Xanh Chiên', 'Paprika Hijau Goreng', 35],
+      ['花椰菜', 'Fried Broccoli', 'Bông Cải Chiên', 'Brokoli Goreng', 40],
+      ['玉米筍', 'Fried Baby Corn', 'Bắp Non Chiên', 'Jagung Muda Goreng', 40],
+      ['芋條', 'Crispy Taro Fries', 'Khoai Môn Chiên Sợi', 'Stik Talas Goreng', 35]
+    ]
+  }
 ]);
 
 // Yuki 咖哩
 const buildYukiCurryItems = () => mapCompactMenuRows('ChIJNRL4xKc5aTQRJ-fKqtPKmlo', [
-  ['yk1', '柳葉魚咖哩飯', 'Capelin Fish Curry Rice', 'Cơm Cà Ri Cá Trứng', 'Nasi Kari Ikan Shishamo', 120, '680-820', ['魚類', '小麥麩質', '大豆'], ['咖哩', '飯食'], ['Curry', 'Fish'], ['Cà ri', 'Cá'], ['Kari', 'Ikan'], false, false, true, '內附溏心蛋與味噌湯。酥炸柳葉魚搭配濃郁日式咖哩。', 'Includes soft-boiled egg & miso soup.', 'Kèm trứng lòng đào và súp miso.', 'Termasuk telur setengah matang & sup miso.'],
-  ['yk2', '卡拉雞咖哩飯', 'Crispy Chicken Curry Rice', 'Cơm Cà Ri Gà Giòn', 'Nasi Kari Ayam Krispi', 120, '740-880', ['小麥麩質', '大豆'], ['咖哩', '飯食'], ['Curry', 'Chicken'], ['Cà ri', 'Gà'], ['Kari', 'Ayam'], false, false, true, '內附溏心蛋與味噌湯。微辣酥脆卡拉雞超下飯。', 'Includes soft-boiled egg & miso soup.', 'Kèm trứng lòng đào và súp miso.', 'Termasuk telur setengah matang & sup miso.'],
-  ['yk3', '香煎雞腿排咖哩飯', 'Pan-Seared Chicken Thigh Curry Rice', 'Cơm Cà Ri Đùi Gà Áp Chảo', 'Nasi Kari Paha Ayam Panggang', 150, '760-900', ['小麥麩質', '大豆'], ['咖哩', '飯食', '高蛋白'], ['Curry', 'Chicken'], ['Cà ri', 'Đùi gà'], ['Kari', 'Ayam'], false, false, true, '內附溏心蛋與味噌湯。厚實多汁香煎去骨雞腿排。', 'Includes soft-boiled egg & miso soup.', 'Kèm trứng lòng đào và súp miso.', 'Termasuk telur setengah matang & sup miso.'],
-  ['yk4', '炸魚排咖哩飯', 'Fried Fish Fillet Curry Rice', 'Cơm Cà Ri Cá Chiên Xù', 'Nasi Kari Fillet Ikan Goreng', 130, '700-840', ['魚類', '小麥麩質', '大豆'], ['咖哩', '飯食'], ['Curry', 'Fish'], ['Cà ri', 'Cá'], ['Kari', 'Ikan'], false, false, true, '內附溏心蛋與味噌湯。外酥內嫩炸魚排配咖哩。', 'Includes soft-boiled egg & miso soup.', 'Kèm trứng lòng đào và súp miso.', 'Termasuk telur setengah matang & sup miso.'],
-  ['yk5', '純醬咖哩飯', 'Classic Curry Sauce Rice', 'Cơm Sốt Cà Ri Thuần', 'Nasi Saus Kari Polos', 90, '520-640', ['小麥麩質', '大豆'], ['咖哩', '飯食', '平價'], ['Curry', 'Budget'], ['Cà ri', 'Giá rẻ'], ['Kari', 'Hemat'], false, false, false, '內附溏心蛋與味噌湯。平價享受濃郁咖哩醬。', 'Includes soft-boiled egg & miso soup.', 'Kèm trứng lòng đào và súp miso.', 'Termasuk telur setengah matang & sup miso.'],
-  ['yk6', '單點：柳葉魚', 'Side: Fried Capelin', 'Gọi thêm: Cá Trứng Chiên', 'Tambahan: Ikan Shishamo', 40, '180-240', ['魚類', '小麥麩質'], ['單點'], ['Side', 'Fish'], ['Gọi thêm', 'Cá'], ['Tambahan', 'Ikan'], false, true, true, '金黃酥脆柳葉魚單點。', 'Crispy golden capelin side order.', 'Cá trứng chiên giòn gọi thêm.', 'Tambahan ikan shishamo goreng renyah.'],
-  ['yk7', '單點：溏心蛋', 'Side: Soft-Boiled Egg', 'Gọi thêm: Trứng Lòng Đào', 'Tambahan: Telur Setengah Matang', 20, '75-95', ['大豆'], ['單點', '蛋奶素'], ['Side', 'Egg'], ['Gọi thêm', 'Trứng'], ['Tambahan', 'Telur'], true, true, true, '滑嫩入味的日式溏心蛋。', 'Jammy marinated soft-boiled egg.', 'Trứng lòng đào béo mịn.', 'Telur setengah matang lembut gurih.']
+  ['yk1', '招牌雞肉咖哩飯', 'Signature Chicken Curry Rice', 'Cơm Cà Ri Gà Đặc Trưng', 'Nasi Kari Ayam Andalan', 130, '680-820', ['小麥麩質', '大豆'], ['飯食', '咖哩', '高蛋白'], ['Rice', 'Curry'], ['Cơm', 'Cà ri'], ['Nasi', 'Kari'], false, false, true, '濃郁微甜日式熟成咖哩搭配滑嫩雞腿肉。', 'Rich Japanese curry simmered with tender chicken thigh.', 'Cà ri Nhật đậm đà ăn kèm thịt đùi gà mềm.', 'Kari Jepang kental dengan potongan paha ayam empuk.'],
+  ['yk2', '酥炸豬排咖哩飯', 'Crispy Pork Katsu Curry Rice', 'Cơm Cà Ri Sườn Heo Chiên Xù', 'Nasi Kari Katsu Babi', 150, '780-940', ['小麥麩質', '大豆'], ['飯食', '咖哩', '豬排'], ['Rice', 'Katsu Curry'], ['Cơm', 'Sườn chiên'], ['Nasi', 'Katsu'], false, false, true, '厚切金黃酥脆炸豬排淋上香濃咖哩醬。', 'Golden crispy pork cutlet topped with savory Japanese curry.', 'Sườn heo chiên xù giòn rụm phủ sốt cà ri thơm béo.', 'Katsu babi renyah keemasan disiram saus kari gurih.'],
+  ['yk3', '唐揚炸雞咖哩飯', 'Karaage Fried Chicken Curry Rice', 'Cơm Cà Ri Gà Chiên Karaage', 'Nasi Kari Ayam Karaage', 150, '760-900', ['小麥麩質', '大豆'], ['飯食', '咖哩', '唐揚雞'], ['Rice', 'Karaage'], ['Cơm', 'Gà chiên'], ['Nasi', 'Karaage'], false, false, true, '外酥內嫩多汁日式唐揚雞配濃郁咖哩。', 'Juicy Japanese karaage chicken served over rich curry rice.', 'Gà chiên kiểu Nhật giòn mềm kết hợp cơm cà ri đậm đà.', 'Ayam karaage juicy disajikan di atas nasi kari hangat.'],
+  ['yk4', '滑嫩牛肉咖哩飯', 'Tender Beef Curry Rice', 'Cơm Cà Ri Thịt Bò Mềm', 'Nasi Kari Daging Sapi', 160, '740-880', ['小麥麩質', '大豆'], ['飯食', '咖哩', '含牛'], ['Rice', 'Beef Curry'], ['Cơm', 'Cà ri bò'], ['Nasi', 'Kari Sapi'], false, false, true, '慢燉牛肉融入醇厚咖哩，香氣十足。', 'Slow-simmered tender beef in velvety Japanese curry.', 'Thịt bò hầm mềm hòa quyện cùng sốt cà ri thơm nồng.', 'Daging sapi empuk dalam kuah kari Jepang kaya rasa.'],
+  ['yk5', '鮮蔬起司咖哩飯', 'Veggie Cheese Curry Rice', 'Cơm Cà Ri Rau Củ Phô Mai', 'Nasi Kari Sayur Keju', 120, '580-700', ['小麥麩質', '牛奶', '大豆'], ['飯食', '咖哩', '蛋奶素'], ['Rice', 'Veg Curry'], ['Cơm', 'Chay'], ['Nasi', 'Vegetarian'], true, false, false, '滿滿時蔬搭配炙燒濃郁起司咖哩。', 'Seasonal veggies and melted cheese over fragrant curry rice.', 'Rau củ tươi và phô mai tan chảy phủ trên cơm cà ri.', 'Aneka sayur segar dan keju leleh di atas nasi kari.'],
+  ['yk6', '歐姆蛋包咖哩飯', 'Omelet Curry Rice', 'Cơm Cà Ri Trứng Cuộn Omurice', 'Nasi Kari Omelet', 140, '680-820', ['小麥麩質', '牛奶', '大豆'], ['飯食', '咖哩', '蛋奶素'], ['Rice', 'Omurice'], ['Cơm', 'Trứng cuộn'], ['Nasi', 'Omelet'], true, false, true, '滑嫩金黃歐姆蛋包裹白飯，淋上香濃咖哩。', 'Silky golden omelet over steamed rice bathed in Japanese curry.', 'Trứng cuộn mềm mịn phủ cơm nóng và sốt cà ri đậm vị.', 'Omelet lembut keemasan di atas nasi dengan saus kari kental.'],
+  ['yk7', '單點：日式唐揚雞', 'Side: Japanese Karaage Chicken', 'Gọi thêm: Gà Chiên Karaage', 'Tambahan: Ayam Karaage', 70, '320-420', ['小麥麩質', '大豆'], ['小菜', '唐揚雞', '高蛋白'], ['Side', 'Karaage'], ['Món phụ', 'Gà chiên'], ['Lauk', 'Karaage'], false, true, true, '現炸多汁日式唐揚雞塊，配咖哩超滿足。', 'Crispy juicy Japanese fried chicken bites.', 'Gà chiên kiểu Nhật giòn rụm mọng nước.', 'Potongan ayam goreng karaage renyah dan juicy.']
 ]);
 
-// 蓋飯家族
-const buildGaiFanJiaZuItems = () => mapCompactMenuRows('ChIJse4ud8I4aTQRDL2anIqLGKk', [
-  ['gf1', '火腿蛋炒飯', 'Ham & Egg Fried Rice', 'Cơm Chiên Giăm Bông Trứng', 'Nasi Goreng Ham & Telur', 60, '560-680', ['大豆'], ['炒飯', '平價'], ['Fried Rice', 'Budget'], ['Cơm chiên', 'Giá rẻ'], ['Nasi Goreng', 'Hemat'], false, false, false, '粒粒分明的平價火腿蛋炒飯。', 'Wok-tossed ham and egg fried rice.', 'Cơm chiên tơi hạt với giăm bông và trứng.', 'Nasi goreng ham dan telur hemat.'],
-  ['gf2', '肉絲蛋炒飯', 'Shredded Pork Fried Rice', 'Cơm Chiên Thịt Sợi', 'Nasi Goreng Babi Suwir', 65, '580-700', ['大豆'], ['炒飯'], ['Fried Rice', 'Pork'], ['Cơm chiên', 'Thịt heo'], ['Nasi Goreng', 'Babi'], false, false, true, '鍋氣十足的經典肉絲蛋炒飯。', 'Savory shredded pork and egg fried rice.', 'Cơm chiên thịt sợi thơm mùi chảo.', 'Nasi goreng daging babi suwir gurih.'],
-  ['gf3', '牛肉蛋炒飯', 'Beef & Egg Fried Rice', 'Cơm Chiên Thịt Bò', 'Nasi Goreng Sapi', 90, '620-760', ['大豆'], ['炒飯', '含牛'], ['Fried Rice', 'Beef'], ['Cơm chiên', 'Thịt bò'], ['Nasi Goreng', 'Sapi'], false, false, true, '滑嫩牛肉搭配香噴噴蛋炒飯。', 'Tender beef slices tossed with egg fried rice.', 'Thịt bò mềm xào cùng cơm chiên trứng.', 'Nasi goreng telur dengan irisan sapi empuk.'],
-  ['gf4', '蝦仁蛋炒飯', 'Shrimp & Egg Fried Rice', 'Cơm Chiên Tôm', 'Nasi Goreng Udang', 90, '580-700', ['甲殼類', '大豆'], ['炒飯', '海鮮'], ['Fried Rice', 'Shrimp'], ['Cơm chiên', 'Tôm'], ['Nasi Goreng', 'Udang'], false, false, true, '鮮甜彈牙蝦仁蛋炒飯。', 'Plump shrimp fried rice with egg.', 'Cơm chiên tôm tươi giòn ngọt.', 'Nasi goreng udang segar dan telur.'],
-  ['gf5', '肉絲炒麵', 'Shredded Pork Fried Noodles', 'Mì Xào Thịt Sợi', 'Mie Goreng Babi Suwir', 65, '560-680', ['小麥麩質', '大豆'], ['炒麵'], ['Fried Noodles', 'Pork'], ['Mì xào', 'Thịt heo'], ['Mie Goreng', 'Babi'], false, false, false, '醬香滑順的台式肉絲炒麵。', 'Taiwanese stir-fried noodles with shredded pork.', 'Mì xào thịt sợi đậm vị.', 'Mie goreng babi suwir khas Taiwan.'],
-  ['gf6', '親子丼蓋飯', 'Chicken & Egg Donburi', 'Cơm Gà Trứng Oyakodon', 'Donburi Ayam & Telur', 90, '620-760', ['大豆'], ['蓋飯'], ['Donburi', 'Chicken'], ['Cơm phủ', 'Gà'], ['Donburi', 'Ayam'], false, false, true, '滑蛋與鮮嫩雞肉淋在熱白飯上。', 'Simmered chicken and silky egg over rice.', 'Thịt gà mềm và trứng sệt phủ cơm nóng.', 'Ayam dan telur lembut di atas nasi hangat.'],
-  ['gf7', '豬肉燴飯', 'Pork Gravy Rice', 'Cơm Sốt Thịt Heo', 'Nasi Siram Babi', 70, '600-740', ['大豆'], ['燴飯'], ['Gravy Rice', 'Pork'], ['Cơm sốt', 'Thịt heo'], ['Nasi Siram', 'Babi'], false, false, true, '滑順勾芡肉片燴飯，飽足又順口。', 'Savory thickened pork gravy over steamed rice.', 'Cơm chan sốt thịt heo sánh mịn.', 'Nasi siram kuah kental daging babi.'],
-  ['gf8', '牛肉燴飯', 'Beef Gravy Rice', 'Cơm Sốt Thịt Bò', 'Nasi Siram Sapi', 70, '620-760', ['大豆'], ['燴飯', '含牛'], ['Gravy Rice', 'Beef'], ['Cơm sốt', 'Thịt bò'], ['Nasi Siram', 'Sapi'], false, false, true, '香濃牛肉滑蛋燴飯，只要$70。', 'Rich savory beef gravy over rice for $70.', 'Cơm sốt thịt bò đậm đà chỉ $70.', 'Nasi siram kuah daging sapi hanya $70.']
+// 蓋飯家族（18 道）
+const buildGaiFanJiaZuItems = () => buildCatalogItems('ChIJse4ud8I4aTQRDL2anIqLGKk', 'gf', [
+  {
+    cal: '650-820', allergens: ['大豆', '小麥麩質'], tags_zh: ['飯食', '蓋飯', '高蛋白'], tags_en: ['Rice Bowl', 'Donburi'], tags_vi: ['Cơm phủ', 'Bữa chính'], tags_id: ['Rice Bowl', 'Nasi'], veg: false, low_carb: false, high_protein: true,
+    desc_zh: '份量十足、學生最愛的平價熱騰騰蓋飯。', desc_en: 'Hearty, budget-friendly Taiwanese rice bowl.', desc_vi: 'Cơm phủ đầy đặn, giá sinh viên cực kỳ no bụng.', desc_id: 'Rice bowl hangat porsi besar ramah di kantong.',
+    items: [
+      ['招牌豬肉蓋飯', 'Signature Pork Rice Bowl', 'Cơm Phủ Thịt Heo', 'Nasi Bowl Babi Andalan', 85],
+      ['滑蛋牛肉蓋飯', 'Egg & Beef Rice Bowl', 'Cơm Phủ Thịt Bò Trứng', 'Nasi Bowl Sapi Telur', 95],
+      ['親子雞肉蓋飯', 'Chicken & Egg Oyakodon', 'Cơm Phủ Gà Trứng', 'Oyakodon Ayam Telur', 90],
+      ['酥炸豬排蓋飯', 'Crispy Pork Katsu Don', 'Cơm Phủ Sườn Heo Chiên', 'Katsudon Babi', 100],
+      ['唐揚雞塊蓋飯', 'Fried Chicken Rice Bowl', 'Cơm Phủ Gà Chiên', 'Nasi Bowl Ayam Goreng', 100],
+      ['起司豬排蓋飯', 'Cheese Pork Katsu Don', 'Cơm Sườn Phô Mai', 'Katsudon Keju', 110, ['牛奶']],
+      ['泡菜豬肉蓋飯', 'Kimchi Pork Rice Bowl', 'Cơm Phủ Kim Chi Thịt Heo', 'Nasi Bowl Kimchi Babi', 95, ['甲殼類', '魚類']],
+      ['泡菜牛肉蓋飯', 'Kimchi Beef Rice Bowl', 'Cơm Phủ Kim Chi Thịt Bò', 'Nasi Bowl Kimchi Sapi', 105, ['甲殼類', '魚類']],
+      ['照燒雞腿蓋飯', 'Teriyaki Chicken Rice Bowl', 'Cơm Phủ Gà Teriyaki', 'Nasi Bowl Ayam Teriyaki', 105],
+      ['黑胡椒豬柳蓋飯', 'Black Pepper Pork Rice Bowl', 'Cơm Thịt Heo Tiêu Đen', 'Nasi Bowl Babi Lada Hitam', 95],
+      ['黑胡椒牛柳蓋飯', 'Black Pepper Beef Rice Bowl', 'Cơm Thịt Bò Tiêu Đen', 'Nasi Bowl Sapi Lada Hitam', 105],
+      ['泰式打拋豬蓋飯', 'Thai Basil Pork Rice Bowl', 'Cơm Thịt Heo Lá Quế Thái', 'Nasi Bowl Babi Kemangi', 95, ['魚類']],
+      ['麻婆豆腐蓋飯', 'Mapo Tofu Rice Bowl', 'Cơm Đậu Hũ Tứ Xuyên', 'Nasi Bowl Mapo Tahu', 85],
+      ['宮保雞丁蓋飯', 'Kung Pao Chicken Rice Bowl', 'Cơm Gà Xào Cay Đậu Phộng', 'Nasi Bowl Ayam Kung Pao', 100, ['花生']],
+      ['咖哩豬排蓋飯', 'Curry Pork Katsu Rice Bowl', 'Cơm Cà Ri Sườn Chiên', 'Nasi Kari Katsu', 110],
+      ['咖哩雞肉蓋飯', 'Curry Chicken Rice Bowl', 'Cơm Cà Ri Gà', 'Nasi Kari Ayam', 95],
+      ['蝦仁滑蛋蓋飯', 'Shrimp & Egg Rice Bowl', 'Cơm Tôm Trứng Mềm', 'Nasi Bowl Udang Telur', 100, ['甲殼類']],
+      ['鮮蔬滑蛋蓋飯', 'Veggie & Egg Rice Bowl', 'Cơm Rau Củ Trứng Chay', 'Nasi Bowl Sayur Telur', 80]
+    ]
+  }
 ]);
 
-// 老K餐飲店
+// 老K餐飲店（11 道）
 const buildLaoKItems = () => mapCompactMenuRows('ChIJS857_ek4aTQRfNUEkzmCOnc', [
-  ['lk1', '什錦羹', 'Assorted Thick Soup', 'Súp Sệt Thập Cẩm', 'Sup Kental Komplit', 85, '460-600', ['魚類', '甲殼類', '小麥麩質', '大豆'], ['羹湯', '招牌'], ['Thick Soup', 'Combo'], ['Súp sệt', 'Thập cẩm'], ['Sup Kental', 'Komplit'], false, false, true, '小$85 / 大$90；可選羹／麵／飯／米粉／冬粉。', 'Small $85 / Large $90; choice of soup, noodles, or rice.', 'Nhỏ $85 / Lớn $90; chọn súp, mì hoặc cơm.', 'Kecil $85 / Besar $90; pilih kuah, mie, atau nasi.'],
-  ['lk2', '土魠羹', 'Spanish Mackerel Thick Soup', 'Súp Cá Thu Chiên', 'Sup Kental Ikan Tenggiri', 70, '480-620', ['魚類', '小麥麩質', '大豆'], ['羹湯', '魚類'], ['Thick Soup', 'Fish'], ['Súp sệt', 'Cá'], ['Sup Kental', 'Ikan'], false, false, true, '小$70 / 大$75；酥炸土魠魚塊配清甜羹湯。', 'Small $70 / Large $75; crispy mackerel in sweet thick broth.', 'Nhỏ $70 / Lớn $75; cá thu chiên trong súp ngọt thanh.', 'Kecil $70 / Besar $75; ikan tenggiri goreng dalam kuah kental.'],
-  ['lk3', '羊肉羹', 'Lamb Thick Soup', 'Súp Thịt Cừu', 'Sup Kental Kambing', 70, '460-600', ['小麥麩質', '大豆'], ['羹湯'], ['Thick Soup', 'Lamb'], ['Súp sệt', 'Thịt cừu'], ['Sup Kental', 'Kambing'], false, false, true, '小$70 / 大$75；沙茶九層塔香氣濃郁。', 'Small $70 / Large $75; fragrant basil and lamb thick soup.', 'Nhỏ $70 / Lớn $75; súp thịt cừu thơm lá quế.', 'Kecil $70 / Besar $75; sup kental daging kambing harum.'],
-  ['lk4', '花枝羹', 'Squid Thick Soup', 'Súp Mực Sệt', 'Sup Kental Cumi', 60, '400-520', ['甲殼類', '小麥麩質', '大豆'], ['羹湯', '海鮮'], ['Thick Soup', 'Squid'], ['Súp sệt', 'Mực'], ['Sup Kental', 'Cumi'], false, false, true, '小$60 / 大$65；爽脆花枝搭配清甜羹湯。', 'Small $60 / Large $65; crisp squid in savory thick broth.', 'Nhỏ $60 / Lớn $65; mực giòn trong súp sệt.', 'Kecil $60 / Besar $65; cumi renyah dalam kuah kental.'],
-  ['lk5', '蝦仁羹', 'Shrimp Thick Soup', 'Súp Tôm Sệt', 'Sup Kental Udang', 60, '400-520', ['甲殼類', '小麥麩質', '大豆'], ['羹湯', '海鮮'], ['Thick Soup', 'Shrimp'], ['Súp sệt', 'Tôm'], ['Sup Kental', 'Udang'], false, false, true, '小$60 / 大$65；鮮甜蝦仁可搭麵、飯、米粉或冬粉。', 'Small $60 / Large $65; sweet shrimp thick soup.', 'Nhỏ $60 / Lớn $65; súp tôm ngọt thanh.', 'Kecil $60 / Besar $65; sup kental udang manis.'],
-  ['lk6', '魷魚羹', 'Cuttlefish Thick Soup', 'Súp Mực Nang', 'Sup Kental Cumi Kering', 60, '400-520', ['甲殼類', '小麥麩質', '大豆'], ['羹湯', '海鮮'], ['Thick Soup', 'Squid'], ['Súp sệt', 'Mực'], ['Sup Kental', 'Cumi'], false, false, true, '小$60 / 大$65；脆口魷魚配柴魚羹湯。', 'Small $60 / Large $65; crunchy squid in bonito thick soup.', 'Nhỏ $60 / Lớn $65; mực giòn đậm vị.', 'Kecil $60 / Besar $65; cumi kenyal kuah bonito.'],
-  ['lk7', '肉燥（飯／麵／米粉／冬粉）', 'Braised Pork Rice / Noodles', 'Cơm / Mì Thịt Băm Kho', 'Nasi / Mie Babi Cincang', 35, '420-560', ['小麥麩質', '大豆'], ['銅板價', '飯食'], ['Budget', 'Pork'], ['Giá rẻ', 'Thịt băm'], ['Hemat', 'Babi'], false, false, false, '小$35 / 大$45；古早味鹹香肉燥。', 'Small $35 / Large $45; classic braised minced pork.', 'Nhỏ $35 / Lớn $45; thịt băm kho truyền thống.', 'Kecil $35 / Besar $45; babi cincang semur klasik.'],
-  ['lk8', '土魠盤', 'Fried Mackerel Plate', 'Đĩa Cá Thu Chiên', 'Piring Ikan Tenggiri Goreng', 60, '320-420', ['魚類', '小麥麩質'], ['小菜', '魚類'], ['Side', 'Fish'], ['Món phụ', 'Cá'], ['Lauk', 'Ikan'], false, true, true, '單點香酥土魠魚塊一盤。', 'Plate of crispy fried Spanish mackerel.', 'Đĩa cá thu chiên giòn gọi thêm.', 'Sepiring ikan tenggiri goreng renyah.'],
-  ['lk9', '加購：滷蛋', 'Add-on: Braised Egg', 'Thêm: Trứng Kho', 'Tambahan: Telur Semur', 15, '80-100', ['大豆'], ['加購', '蛋奶素'], ['Add-on', 'Egg'], ['Thêm', 'Trứng'], ['Tambahan', 'Telur'], true, true, true, '加購一顆入味滷蛋 +$15。', 'Add a soy-braised egg for +$15.', 'Thêm 1 quả trứng kho +$15.', 'Tambah 1 telur semur +$15.']
+  ['lk1', '老K招牌排骨飯', 'Lao K Pork Rib Rice', 'Cơm Sườn Đặc Trưng Lao K', 'Nasi Iga Babi Lao K', 85, '680-820', ['小麥麩質', '大豆'], ['飯食', '便當', '排骨'], ['Rice', 'Pork Rib'], ['Cơm', 'Sườn heo'], ['Nasi', 'Iga Babi'], false, false, true, '古早味醃漬香酥排骨配三樣家常配菜。', 'Classic marinated pork rib with steamed rice and three sides.', 'Sườn heo ướp đậm vị chiên thơm ăn kèm cơm và 3 món phụ.', 'Iga babi goreng bumbu klasik dengan nasi dan tiga lauk.'],
+  ['lk2', '香酥雞腿飯', 'Crispy Chicken Leg Rice', 'Cơm Đùi Gà Chiên Giòn', 'Nasi Paha Ayam Renyah', 95, '720-860', ['小麥麩質', '大豆'], ['飯食', '便當', '雞腿'], ['Rice', 'Chicken Leg'], ['Cơm', 'Đùi gà'], ['Nasi', 'Paha Ayam'], false, false, true, '現炸整支酥脆大雞腿，外酥內嫩超滿足。', 'Whole crispy fried chicken leg bento box.', 'Nguyên đùi gà chiên giòn rụm nóng hổi.', 'Bento paha ayam goreng utuh yang renyah dan juicy.'],
+  ['lk3', '滷雞腿飯', 'Braised Chicken Leg Rice', 'Cơm Đùi Gà Kho', 'Nasi Paha Ayam Semur', 95, '660-780', ['大豆'], ['飯食', '便當', '雞腿'], ['Rice', 'Braised Chicken'], ['Cơm', 'Gà kho'], ['Nasi', 'Ayam Semur'], false, false, true, '老滷慢燉入味的軟嫩滷雞腿便當。', 'Tender soy-braised chicken leg served over rice.', 'Đùi gà kho nước tương mềm thấm vị.', 'Paha ayam semur kecap empuk dengan nasi hangat.'],
+  ['lk4', '控肉飯', 'Braised Pork Belly Rice', 'Cơm Thịt Ba Chỉ Kho Tàu', 'Nasi Babi Semur Empuk', 85, '720-860', ['大豆'], ['飯食', '便當', '台味'], ['Rice', 'Pork Belly'], ['Cơm', 'Thịt kho'], ['Nasi', 'Babi Semur'], false, false, true, '肥瘦適中入口即化的彰化經典控肉飯。', 'Changhua-style melt-in-mouth braised pork belly over rice.', 'Thịt ba chỉ kho mềm tan đặc sản Chương Hóa.', 'Nasi babi semur empuk khas Changhua.'],
+  ['lk5', '香酥魚排飯', 'Crispy Fish Fillet Rice', 'Cơm Cá Phi Lê Chiên Giòn', 'Nasi Fillet Ikan Goreng', 85, '620-760', ['魚類', '小麥麩質', '大豆'], ['飯食', '便當', '海鮮'], ['Rice', 'Fish'], ['Cơm', 'Cá chiên'], ['Nasi', 'Ikan'], false, false, true, '外酥內嫩金黃魚排配家常現炒青菜。', 'Crispy golden fish fillet bento with fresh veggies.', 'Cá phi lê chiên vàng giòn kèm rau xào tươi.', 'Fillet ikan goreng keemasan dengan nasi dan sayuran.'],
+  ['lk6', '肉燥飯', 'Braised Pork Rice', 'Cơm Thịt Băm Kho', 'Nasi Babi Cincang', 40, '460-580', ['大豆'], ['飯食', '銅板價'], ['Rice', 'Budget'], ['Cơm', 'Giá rẻ'], ['Nasi', 'Hemat'], false, false, false, '香噴噴古早味滷肉燥飯，平價好滋味。', 'Classic savory Taiwanese braised minced pork rice.', 'Cơm thịt băm kho thơm ngon giá bình dân.', 'Nasi babi cincang semur gurih hemat.'],
+  ['lk7', '肉絲蛋炒飯', 'Shredded Pork Egg Fried Rice', 'Cơm Chiên Trứng Thịt Sợi', 'Nasi Goreng Telur & Babi', 75, '620-750', ['大豆'], ['飯食', '炒飯'], ['Fried Rice', 'Pork'], ['Cơm chiên', 'Thịt sợi'], ['Nasi Goreng', 'Babi'], false, false, true, '大火快炒粒粒分明的蛋香肉絲炒飯。', 'Wok-fried rice with fluffy egg and shredded pork.', 'Cơm chiên lửa lớn tơi hạt thơm mùi trứng và thịt.', 'Nasi goreng harum telur dengan suwiran daging babi.'],
+  ['lk8', '蝦仁蛋炒飯', 'Shrimp Egg Fried Rice', 'Cơm Chiên Tôm Trứng', 'Nasi Goreng Udang Telur', 85, '600-720', ['甲殼類', '大豆'], ['飯食', '炒飯', '海鮮'], ['Fried Rice', 'Shrimp'], ['Cơm chiên', 'Tôm'], ['Nasi Goreng', 'Udang'], false, false, true, '鮮甜彈牙蝦仁搭配金黃蛋炒飯。', 'Fragrant egg fried rice tossed with plump shrimp.', 'Cơm chiên trứng vàng ươm cùng tôm tươi giòn.', 'Nasi goreng telur gurih dengan udang segar.'],
+  ['lk9', '肉絲炒麵', 'Stir-Fried Pork Noodles', 'Mì Xào Thịt Sợi', 'Mie Goreng Daging Babi', 75, '600-720', ['小麥麩質', '大豆'], ['麵食', '炒麵'], ['Fried Noodles', 'Pork'], ['Mì xào', 'Thịt sợi'], ['Mie Goreng', 'Babi'], false, false, true, '大火快炒香氣撲鼻的台式古早味炒麵。', 'Savory Taiwanese wok-fried noodles with shredded pork.', 'Mì xào kiểu Đài Loan thơm lừng cùng thịt sợi.', 'Mie goreng wajan khas Taiwan dengan daging babi.'],
+  ['lk10', '紫菜蛋花湯', 'Seaweed Egg Drop Soup', 'Canh Rong Biển Trứng', 'Sup Rumput Laut Telur', 25, '80-120', ['大豆'], ['湯品', '蛋奶素'], ['Soup', 'Egg'], ['Canh', 'Rong biển'], ['Sup', 'Telur'], true, true, false, '清爽暖胃的家常紫菜蛋花湯。', 'Light comforting seaweed and egg drop soup.', 'Canh rong biển trứng thanh đạm ấm bụng.', 'Sup rumput laut dan telur kocok yang hangat.'],
+  ['lk11', '貢丸湯', 'Pork Meatball Soup', 'Canh Thịt Viên', 'Sup Bakso Babi', 30, '150-200', ['大豆'], ['湯品'], ['Soup', 'Meatball'], ['Canh', 'Thịt viên'], ['Sup', 'Bakso'], false, true, true, '鮮甜清湯搭配彈牙貢丸與芹菜末。', 'Clear savory broth with bouncy Taiwanese pork meatballs.', 'Nước dùng thanh ngọt kèm thịt viên dai ngon.', 'Sup bening gurih dengan bakso babi kenyal.']
 ]);
 
-// 蘇菠麵
-const buildSuBoItems = () => mapCompactMenuRows('ChIJ2YJmaMI4aTQRtNSVhrgJeLg', [
-  ['sb1', '招牌蘇菠麵', 'Signature Su Bo Noodles', 'Mì Đặc Trưng Su Bo', 'Mie Andalan Su Bo', 85, '500-620', ['小麥麩質', '大豆'], ['麵食', '招牌'], ['Noodles', 'Signature'], ['Mì', 'Đặc trưng'], ['Mie', 'Andalan'], false, false, false, '進德商圈人氣菠菜麵與香濃拌醬。', 'Popular spinach noodles with savory house sauce.', 'Mì cải bó xôi nổi tiếng với sốt đậm đà.', 'Mie bayam populer dengan saus gurih khas.'],
-  ['sb2', '麻醬蘇菠麵', 'Sesame Paste Spinach Noodles', 'Mì Cải Bó Xôi Sốt Mè', 'Mie Bayam Saus Wijen', 75, '520-640', ['小麥麩質', '大豆', '芝麻'], ['麵食', '素食可'], ['Noodles', 'Sesame'], ['Mì', 'Sốt mè'], ['Mie', 'Wijen'], true, false, false, '香濃芝麻醬拌翠綠菠菜麵。', 'Nutty sesame sauce tossed with green spinach noodles.', 'Mì xanh trộn sốt mè béo thơm.', 'Mie bayam dengan saus wijen harum.']
+// 蘇菠麵（43 道）
+const buildSuBoItems = () => buildCatalogItems('ChIJ2YJmaMI4aTQRtNSVhrgJeLg', 'sb', [
+  {
+    cal: '480-660', allergens: ['小麥麩質', '大豆'], tags_zh: ['麵食', '招牌', '蘇菠麵'], tags_en: ['Noodles', 'Signature'], tags_vi: ['Mì', 'Đặc trưng'], tags_id: ['Mie', 'Andalan'], veg: false, low_carb: false, high_protein: true,
+    desc_zh: '蘇菠麵人氣主打，菠菜手工麵條Q彈滑順。', desc_en: 'Su Bo signature chewy spinach noodles.', desc_vi: 'Mì cải bó xôi thủ công dai ngon đặc trưng.', desc_id: 'Mie bayam buatan sendiri yang kenyal khas Su Bo.',
+    items: [
+      ['招牌蘇菠麵（乾）', 'Signature Su Bo Dry Noodles', 'Mì Khô Su Bo Đặc Trưng', 'Mie Kering Su Bo', 65],
+      ['招牌蘇菠麵（湯）', 'Signature Su Bo Noodle Soup', 'Mì Nước Su Bo Đặc Trưng', 'Mie Kuah Su Bo', 65],
+      ['麻醬蘇菠麵', 'Sesame Sauce Spinach Noodles', 'Mì Cải Bó Xôi Sốt Mè', 'Mie Bayam Saus Wijen', 65, ['芝麻']],
+      ['炸醬蘇菠麵', 'Bean Paste Spinach Noodles', 'Mì Cải Bó Xôi Tương Đen', 'Mie Bayam Saus Kedelai', 65],
+      ['香辣蘇菠麵', 'Spicy Chili Spinach Noodles', 'Mì Cải Bó Xôi Cay Thơm', 'Mie Bayam Pedas', 70, ['芝麻']],
+      ['沙茶蘇菠麵', 'Shacha Sauce Spinach Noodles', 'Mì Cải Bó Xôi Sốt Sa Tế', 'Mie Bayam Saus Sacha', 70, ['甲殼類', '魚類']],
+      ['肉燥蘇菠乾麵', 'Braised Pork Spinach Dry Noodles', 'Mì Khô Thịt Băm', 'Mie Kering Babi Cincang', 60],
+      ['榨菜肉絲蘇菠麵', 'Pickled Veg & Pork Noodles', 'Mì Dưa Cải Thịt Sợi', 'Mie Sawi Asin Babi', 75],
+      ['餛飩蘇菠麵', 'Wonton Spinach Noodles', 'Mì Hoành Thánh', 'Mie Pangsit', 80],
+      ['貢丸蘇菠麵', 'Meatball Spinach Noodles', 'Mì Thịt Viên', 'Mie Bakso', 75],
+      ['排骨酥蘇菠麵', 'Crispy Pork Rib Noodles', 'Mì Sườn Heo Chiên Giòn', 'Mie Iga Babi Goreng', 90],
+      ['紅燒牛肉蘇菠麵', 'Braised Beef Spinach Noodles', 'Mì Bò Kho', 'Mie Sapi Semur', 130],
+      ['半筋半肉蘇菠麵', 'Beef & Tendon Spinach Noodles', 'Mì Bò Gân', 'Mie Sapi Urat', 150],
+      ['牛湯蘇菠麵', 'Beef Broth Spinach Noodles', 'Mì Nước Bò', 'Mie Kuah Sapi', 85],
+      ['泡菜豬肉蘇菠麵', 'Kimchi Pork Spinach Noodles', 'Mì Kim Chi Thịt Heo', 'Mie Kimchi Babi', 95, ['甲殼類', '魚類']],
+      ['海鮮蘇菠麵', 'Seafood Spinach Noodles', 'Mì Hải Sản', 'Mie Seafood', 100, ['甲殼類', '魚類']],
+      ['豬肝蘇菠麵', 'Pork Liver Spinach Noodles', 'Mì Gan Heo', 'Mie Hati Babi', 85],
+      ['瘦肉蘇菠麵', 'Lean Pork Spinach Noodles', 'Mì Thịt Nạc', 'Mie Daging Babi', 80],
+      ['酸辣蘇菠麵', 'Hot & Sour Spinach Noodles', 'Mì Chua Cay', 'Mie Asam Pedas', 75],
+      ['素食蘇菠麵', 'Vegetarian Spinach Noodles', 'Mì Cải Bó Xôi Chay', 'Mie Bayam Vegetarian', 65]
+    ]
+  },
+  {
+    cal: '480-640', allergens: ['大豆'], tags_zh: ['飯食', '抄手'], tags_en: ['Rice', 'Wontons'], tags_vi: ['Cơm', 'Hoành thánh'], tags_id: ['Nasi', 'Pangsit'], veg: false, low_carb: false, high_protein: true,
+    desc_zh: '飽足實在的經典飯食與手工抄手水餃。', desc_en: 'Hearty rice bowls and handmade dumplings.', desc_vi: 'Cơm và há cảo thủ công đầy đặn.', desc_id: 'Menu nasi dan pangsit buatan sendiri.',
+    items: [
+      ['招牌滷肉飯', 'Braised Pork Rice', 'Cơm Thịt Kho', 'Nasi Babi Semur', 45],
+      ['雞肉飯', 'Shredded Chicken Rice', 'Cơm Gà Xé', 'Nasi Ayam Suwir', 50],
+      ['控肉飯', 'Braised Pork Belly Rice', 'Cơm Ba Chỉ Kho', 'Nasi Babi Belly Semur', 80],
+      ['排骨飯', 'Pork Rib Rice', 'Cơm Sườn Heo', 'Nasi Iga Babi', 90],
+      ['紅油抄手', 'Spicy Chili Oil Wontons', 'Hoành Thánh Dầu Ớt', 'Pangsit Minyak Cabai', 65, ['小麥麩質', '芝麻']],
+      ['原味鮮肉抄手', 'Savory Pork Wontons', 'Hoành Thánh Thịt Tươi', 'Pangsit Daging Gurih', 60, ['小麥麩質']],
+      ['高麗菜水餃（10顆）', 'Cabbage Pork Dumplings (10 pcs)', 'Há Cảo Bắp Cải (10 viên)', 'Pangsit Kol (10 pcs)', 65, ['小麥麩質']],
+      ['韭菜水餃（10顆）', 'Chive Pork Dumplings (10 pcs)', 'Há Cảo Hẹ (10 viên)', 'Pangsit Kucai (10 pcs)', 65, ['小麥麩質']],
+      ['酸辣湯餃', 'Hot & Sour Dumpling Soup', 'Canh Chua Cay Há Cảo', 'Sup Pangsit Asam Pedas', 80, ['小麥麩質']],
+      ['牛肉湯餃', 'Beef Broth Dumpling Soup', 'Canh Bò Há Cảo', 'Sup Pangsit Kuah Sapi', 90, ['小麥麩質']]
+    ]
+  },
+  {
+    cal: '90-220', allergens: ['大豆'], tags_zh: ['湯品', '小菜'], tags_en: ['Soup', 'Side Dish'], tags_vi: ['Canh', 'Món phụ'], tags_id: ['Sup', 'Lauk'], veg: false, low_carb: true, high_protein: false,
+    desc_zh: '配麵必點的暖心湯品與滷味小菜。', desc_en: 'Comforting soups and braised side dishes.', desc_vi: 'Canh nóng và món phụ ăn kèm mì.', desc_id: 'Sup hangat dan lauk pendamping mie.',
+    items: [
+      ['餛飩湯', 'Wonton Soup', 'Canh Hoành Thánh', 'Sup Pangsit', 45, ['小麥麩質']],
+      ['貢丸湯', 'Pork Meatball Soup', 'Canh Thịt Viên', 'Sup Bakso', 35],
+      ['蛋花湯', 'Egg Drop Soup', 'Canh Trứng', 'Sup Telur', 35],
+      ['酸辣湯', 'Hot & Sour Soup', 'Canh Chua Cay', 'Sup Asam Pedas', 40],
+      ['豬肝湯', 'Pork Liver Soup', 'Canh Gan Heo', 'Sup Hati Babi', 45],
+      ['青菜湯', 'Vegetable Soup', 'Canh Rau Xanh', 'Sup Sayur', 30],
+      ['燙青菜', 'Blanched Seasonal Greens', 'Rau Xanh Luộc', 'Sayur Rebus', 40],
+      ['皮蛋豆腐', 'Century Egg & Tofu', 'Đậu Hũ Trứng Bắc Thảo', 'Tahu Telur Pitan', 45, ['魚類']],
+      ['滷豆干海帶', 'Braised Tofu & Kelp', 'Đậu Hũ & Rong Biển Kho', 'Tahu & Rumput Laut Semur', 35],
+      ['滷蛋', 'Braised Egg', 'Trứng Kho', 'Telur Semur', 15],
+      ['油豆腐', 'Braised Fried Tofu', 'Đậu Hũ Chiên Kho', 'Tahu Goreng Semur', 25],
+      ['涼拌小黃瓜', 'Marinated Cucumber', 'Dưa Leo Trộn', 'Acar Timun', 35, ['芝麻']],
+      ['豬耳朵', 'Braised Pig Ear', 'Tai Heo Kho', 'Telinga Babi Semur', 45]
+    ]
+  }
 ]);
 
-// 彰香豆腐麵
+// 彰香豆腐麵（11 道）
 const buildChangXiangItems = () => mapCompactMenuRows('ChIJefrKBuo4aTQRSzzdS3pn1WI', [
-  ['cx1', '麻辣豆腐麵', 'Spicy Tofu Noodles', 'Mì Đậu Hũ Cay', 'Mie Tahu Pedas', 80, '500-650', ['小麥麩質', '大豆'], ['麵食', '豆腐', '辣'], ['Noodles', 'Spicy'], ['Mì', 'Cay'], ['Mie', 'Pedas'], false, false, true, '吸飽麻辣湯汁的嫩豆腐與麵條。', 'Silky tofu and noodles in spicy broth.', 'Đậu hũ thấm nước dùng cay cùng sợi mì dai.', 'Tahu lembut dan mie dalam kuah pedas.'],
-  ['cx2', '鴨血豆腐煲', 'Duck Blood & Tofu Pot', 'Thố Huyết Vịt Đậu Hũ', 'Pot Tahu & Darah Bebek', 85, '360-480', ['大豆'], ['湯品', '辣'], ['Soup', 'Tofu'], ['Canh', 'Đậu hũ'], ['Sup', 'Tahu'], false, true, true, '低碳高蛋白的暖胃鴨血豆腐。', 'Warming low-carb duck blood and tofu pot.', 'Huyết vịt và đậu hũ nóng hổi ít tinh bột.', 'Pot tahu dan darah bebek hangat rendah karbo.']
+  ['cx1', '招牌豆腐麵（不辣／辣）', 'Signature Stinky Tofu Noodles', 'Mì Đậu Hũ Đặc Trưng', 'Mie Tahu Khas Chang Xiang', 80, '520-660', ['小麥麩質', '大豆'], ['麵食', '豆腐', '招牌'], ['Noodles', 'Tofu'], ['Mì', 'Đậu hũ'], ['Mie', 'Tahu'], false, false, true, '吸飽濃郁湯汁的招牌豆腐搭配Q彈麵條。', 'Aromatic braised tofu served with chewy noodles.', 'Đậu hũ thấm vị ăn kèm sợi mì dai ngon.', 'Tahu empuk meresap kuah disajikan dengan mie kenyal.'],
+  ['cx2', '鴨血豆腐麵', 'Duck Blood & Tofu Noodles', 'Mì Huyết Vịt Đậu Hũ', 'Mie Darah Bebek & Tahu', 90, '540-680', ['小麥麩質', '大豆'], ['麵食', '鴨血豆腐'], ['Noodles', 'Duck Blood'], ['Mì', 'Huyết vịt'], ['Mie', 'Tahu'], false, false, true, '滑嫩鴨血與入味豆腐雙重享受。', 'Silky duck blood and juicy tofu in savory noodle soup.', 'Huyết vịt mềm và đậu hũ đậm đà trong tô mì nóng.', 'Perpaduan darah bebek lembut dan tahu dalam mie kuah.'],
+  ['cx3', '麻辣鴨血豆腐麵', 'Spicy Mala Duck Blood & Tofu Noodles', 'Mì Cay Tê Huyết Vịt Đậu Hũ', 'Mie Mala Pedas Tahu & Darah Bebek', 95, '560-700', ['小麥麩質', '大豆', '芝麻'], ['麵食', '辣', '鴨血豆腐'], ['Noodles', 'Spicy Mala'], ['Mì', 'Cay tê'], ['Mie', 'Mala Pedas'], false, false, true, '香麻微辣湯底越喝越順口，愛辣必點。', 'Aromatic numbing-spicy mala broth with duck blood and tofu.', 'Nước dùng cay tê thơm nồng cùng huyết vịt và đậu hũ.', 'Kuah mala pedas harum dengan tahu dan darah bebek.'],
+  ['cx4', '豬肉豆腐麵', 'Pork & Tofu Noodles', 'Mì Thịt Heo Đậu Hũ', 'Mie Babi & Tahu', 95, '580-720', ['小麥麩質', '大豆'], ['麵食', '豆腐'], ['Noodles', 'Pork'], ['Mì', 'Thịt heo'], ['Mie', 'Babi'], false, false, true, '鮮嫩豬肉片搭配入味嫩豆腐與麵條。', 'Tender sliced pork and flavorful tofu noodles.', 'Thịt heo thái lát mềm cùng đậu hũ và mì.', 'Irisan daging babi empuk dengan mie kuah tahu.'],
+  ['cx5', '牛肉豆腐麵', 'Beef & Tofu Noodles', 'Mì Thịt Bò Đậu Hũ', 'Mie Sapi & Tahu', 110, '620-760', ['小麥麩質', '大豆'], ['麵食', '含牛', '豆腐'], ['Noodles', 'Beef'], ['Mì', 'Thịt bò'], ['Mie', 'Sapi'], false, false, true, '香嫩牛肉片加上招牌入味豆腐。', 'Savory sliced beef paired with signature braised tofu.', 'Thịt bò mềm thơm ăn cùng đậu hũ đặc trưng.', 'Irisan daging sapi empuk dengan tahu semur andalan.'],
+  ['cx6', '豆腐冬粉', 'Tofu Glass Vermicelli', 'Miến Đậu Hũ', 'Soun Kuah Tahu', 80, '420-520', ['大豆'], ['麵食', '冬粉', '豆腐'], ['Vermicelli', 'Tofu'], ['Miến', 'Đậu hũ'], ['Soun', 'Tahu'], false, true, true, '清爽低負擔冬粉吸滿濃郁豆腐湯汁。', 'Low-carb glass vermicelli soaking up rich tofu broth.', 'Miến ít tinh bột thấm đẫm nước dùng đậu hũ.', 'Soun lembut meresap kuah tahu gurih rendah karbo.'],
+  ['cx7', '鴨血冬粉', 'Duck Blood Glass Vermicelli', 'Miến Huyết Vịt', 'Soun Darah Bebek', 80, '400-500', ['大豆'], ['麵食', '冬粉'], ['Vermicelli', 'Duck Blood'], ['Miến', 'Huyết vịt'], ['Soun', 'Kuah'], false, true, true, '滑嫩入味鴨血搭配Q彈冬粉。', 'Silky duck blood and chewy vermicelli.', 'Huyết vịt mềm mượt kết hợp miến dai.', 'Soun kenyal dengan darah bebek lembut.'],
+  ['cx8', '綜合鴨血豆腐煲（附白飯）', 'Duck Blood & Tofu Hotpot (w/ Rice)', 'Nồi Huyết Vịt Đậu Hũ (Kèm Cơm)', 'Pot Tahu & Darah Bebek (+Nasi)', 105, '620-760', ['大豆'], ['飯食', '湯品', '鴨血豆腐'], ['Hotpot', 'Rice'], ['Cơm', 'Đậu hũ'], ['Nasi', 'Tahu'], false, false, true, '滿滿鴨血、豆腐、蔬菜與肉片，附白飯超飽足。', 'Hearty duck blood & tofu pot served with steamed rice.', 'Nồi huyết vịt đậu hũ đầy đặn ăn kèm cơm trắng.', 'Pot tahu dan darah bebek lengkap dengan nasi putih.'],
+  ['cx9', '單點：麻辣鴨血', 'Side: Spicy Braised Duck Blood', 'Gọi thêm: Huyết Vịt Cay', 'Tambahan: Darah Bebek Pedas', 45, '120-160', ['大豆'], ['小菜', '辣'], ['Side', 'Spicy'], ['Món phụ', 'Cay'], ['Lauk', 'Pedas'], false, true, true, '滑嫩多汁入味麻辣鴨血。', 'Juicy tender spicy braised duck blood.', 'Huyết vịt kho cay mềm tan.', 'Darah bebek semur pedas lembut.'],
+  ['cx10', '單點：麻辣臭豆腐', 'Side: Spicy Braised Stinky Tofu', 'Gọi thêm: Đậu Hũ Thối Cay', 'Tambahan: Tahu Bau Pedas', 45, '160-220', ['大豆'], ['小菜', '辣', '素食可'], ['Side', 'Tofu'], ['Món phụ', 'Đậu hũ'], ['Lauk', 'Tahu'], true, true, true, '孔隙飽滿湯汁的招牌麻辣臭豆腐。', 'Savory spicy stinky tofu bursting with flavor.', 'Đậu hũ thối kho cay thấm đẫm gia vị.', 'Tahu bau pedas gurih meresap bumbu.'],
+  ['cx11', '單點：燙青菜', 'Side: Blanched Greens', 'Gọi thêm: Rau Xanh Luộc', 'Tambahan: Sayur Rebus', 35, '55-80', ['大豆'], ['小菜', '素食可'], ['Side', 'Veg'], ['Món phụ', 'Rau'], ['Lauk', 'Sayur'], true, true, false, '現燙鮮脆時蔬，清爽解辣。', 'Fresh blanched seasonal vegetables.', 'Rau xanh luộc tươi giòn giải cay.', 'Sayuran rebus segar penyeimbang pedas.']
 ]);
 
-// 酷樂豬
-const buildKuLeZhuItems = () => mapCompactMenuRows('ChIJy9pQ_ek4aTQRbo6XSAh8mxk', [
-  ['kl1', '酷樂豬排飯', 'Ku Le Pork Chop Rice', 'Cơm Sườn Heo Chiên Ku Le', 'Nasi Katsu Babi Ku Le', 95, '700-850', ['小麥麩質', '大豆'], ['飯食', '炸豬排'], ['Rice', 'Pork Chop'], ['Cơm', 'Sườn heo'], ['Nasi', 'Katsu'], false, false, true, '厚切酥炸豬排搭配白飯與配菜。', 'Crispy thick-cut pork chop over rice.', 'Sườn heo chiên giòn dày thịt ăn kèm cơm.', 'Katsu babi tebal renyah di atas nasi.'],
-  ['kl2', '照燒雞腿飯', 'Teriyaki Chicken Rice', 'Cơm Đùi Gà Sốt Teriyaki', 'Nasi Ayam Teriyaki', 100, '660-800', ['小麥麩質', '大豆'], ['飯食', '高蛋白'], ['Rice', 'Chicken'], ['Cơm', 'Gà'], ['Nasi', 'Ayam'], false, false, true, '鹹甜照燒醬烤雞腿排。', 'Sweet-savory glazed chicken thigh over rice.', 'Đùi gà sốt teriyaki mặn ngọt ăn kèm cơm.', 'Paha ayam saus teriyaki manis gurih.']
+// 酷樂豬（18 道）
+const buildKuLeZhuItems = () => buildCatalogItems('ChIJy9pQ_ek4aTQRbo6XSAh8mxk', 'kl', [
+  {
+    cal: '680-860', allergens: ['小麥麩質', '大豆'], tags_zh: ['飯食', '便當', '高蛋白'], tags_en: ['Rice', 'Pork Chop'], tags_vi: ['Cơm', 'Sườn chiên'], tags_id: ['Nasi', 'Pork Chop'], veg: false, low_carb: false, high_protein: true,
+    desc_zh: '酷樂豬人氣主餐便當，肉排厚實多汁。', desc_en: 'Ku Le Zhu hearty signature cutlet rice meal.', desc_vi: 'Cơm sườn đặc trưng đầy đặn của Ku Le Zhu.', desc_id: 'Menu nasi cutlet andalan Ku Le Zhu yang mengenyangkan.',
+    items: [
+      ['招牌厚切豬排飯', 'Signature Thick Pork Chop Rice', 'Cơm Sườn Heo Dày', 'Nasi Pork Chop Tebal', 100],
+      ['起司藍帶豬排飯', 'Cordon Bleu Cheese Pork Chop Rice', 'Cơm Sườn Phô Mai', 'Nasi Pork Chop Keju', 115, ['牛奶']],
+      ['泰式酸辣豬排飯', 'Thai Sweet Chili Pork Chop Rice', 'Cơm Sườn Sốt Thái', 'Nasi Pork Chop Saus Thai', 110],
+      ['蜂蜜芥末豬排飯', 'Honey Mustard Pork Chop Rice', 'Cơm Sườn Mù Tạt Mật Ong', 'Nasi Pork Chop Honey Mustard', 110],
+      ['日式照燒豬排飯', 'Teriyaki Pork Chop Rice', 'Cơm Sườn Sốt Teriyaki', 'Nasi Pork Chop Teriyaki', 110],
+      ['咖哩豬排飯', 'Curry Pork Chop Rice', 'Cơm Cà Ri Sườn Heo', 'Nasi Kari Pork Chop', 115],
+      ['香酥大雞排飯', 'Crispy Chicken Cutlet Rice', 'Cơm Gà Rán Miếng Lớn', 'Nasi Ayam Fillet Goreng', 100],
+      ['無骨雞腿排飯', 'Boneless Chicken Thigh Rice', 'Cơm Đùi Gà Không Xương', 'Nasi Paha Ayam Tanpa Tulang', 110],
+      ['椒麻雞腿飯', 'Spicy Numbing Chicken Leg Rice', 'Cơm Gà Tứ Xuyên Cay', 'Nasi Ayam Pedas Szechuan', 115, ['芝麻']],
+      ['酥炸鱈魚排飯', 'Crispy Cod Fillet Rice', 'Cơm Cá Tuyết Chiên Giòn', 'Nasi Fillet Ikan Kod', 105, ['魚類']],
+      ['雙拼海陸便當', 'Surf & Turf Combo Bento', 'Cơm Hải Lục Hai Món', 'Bento Komplit Laut & Darat', 130, ['魚類']],
+      ['醬燒梅花豬飯', 'Glazed Pork Collar Rice', 'Cơm Thịt Heo Nướng Sốt', 'Nasi Babi Panggang Saus', 95]
+    ]
+  },
+  {
+    cal: '220-420', allergens: ['小麥麩質', '大豆'], tags_zh: ['小菜', '炸物', '單點'], tags_en: ['Side', 'Crispy'], tags_vi: ['Món phụ', 'Đồ chiên'], tags_id: ['Lauk', 'Gorengan'], veg: false, low_carb: false, high_protein: true,
+    desc_zh: '可單點加菜的酥脆主菜與人氣小點。', desc_en: 'Crispy add-on cutlet and snack.', desc_vi: 'Món chiên giòn gọi thêm.', desc_id: 'Lauk goreng renyah tambahan.',
+    items: [
+      ['單點：厚切豬排', 'Side: Thick Pork Chop', 'Gọi thêm: Sườn Heo Chiên', 'Tambahan: Pork Chop', 70],
+      ['單點：藍帶起司豬排', 'Side: Cheese Pork Chop', 'Gọi thêm: Sườn Phô Mai', 'Tambahan: Pork Chop Keju', 80, ['牛奶']],
+      ['單點：酥炸雞腿排', 'Side: Crispy Chicken Thigh', 'Gọi thêm: Đùi Gà Chiên', 'Tambahan: Paha Ayam Goreng', 75],
+      ['單點：黃金脆薯', 'Side: Golden Crispy Fries', 'Gọi thêm: Khoai Tây Chiên', 'Tambahan: Kentang Goreng', 40],
+      ['單點：雞塊（5塊）', 'Side: Chicken Nuggets (5 pcs)', 'Gọi thêm: Gà Nuggets', 'Tambahan: Nugget Ayam', 45],
+      ['味噌豆腐湯', 'Miso Tofu Soup', 'Canh Miso Đậu Hũ', 'Sup Miso Tahu', 25]
+    ]
+  }
 ]);
 
-// Brayy 茶食空間
-const buildBrayyItems = () => mapCompactMenuRows('ChIJV-k6DK05aTQRFOUtc4F0W8s', [
-  ['br1', 'Brayy 輕食沙拉', 'Brayy Light Salad', 'Salad Nhẹ Brayy', 'Salad Segar Brayy', 160, '300-400', ['堅果'], ['輕食', '沙拉', '清真友善'], ['Salad', 'Halal'], ['Salad', 'Halal'], ['Salad', 'Halal'], true, true, true, '清爽無負擔的堅果時蔬沙拉。', 'Crisp seasonal greens with roasted nuts.', 'Rau củ tươi mát kèm các loại hạt.', 'Sayuran segar renyah dengan taburan kacang.', true],
-  ['br2', '原葉冷泡茶', 'Cold-Brew Whole Leaf Tea', 'Trà Ủ Lạnh Lá Nguyên', 'Teh Seduh Dingin', 65, '0-10', [], ['茶飲', '清真友善'], ['Tea', 'Halal'], ['Trà', 'Halal'], ['Teh', 'Halal'], true, true, false, '回甘解膩、無糖零負擔。', 'Smooth, unsweetened cold-brew tea.', 'Trà ủ lạnh không đường thanh mát.', 'Teh seduh dingin tanpa gula yang segar.', true]
+// Brayy 茶食空間（37 道）
+const buildBrayyItems = () => buildCatalogItems('ChIJV-k6DK05aTQRFOUtc4F0W8s', 'br', [
+  {
+    cal: '300-460', allergens: ['堅果'], tags_zh: ['輕食', '沙拉', '清真友善'], tags_en: ['Salad', 'Halal', 'Light'], tags_vi: ['Salad', 'Thanh đạm'], tags_id: ['Salad', 'Ringan'], veg: true, low_carb: true, high_protein: true, halal: true,
+    desc_zh: 'Brayy 質感手作輕食與清爽蔬食沙拉。', desc_en: 'Artisanal fresh salad and wholesome light bites.', desc_vi: 'Salad tươi và món nhẹ thủ công.', desc_id: 'Salad segar dan hidangan ringan sehat.',
+    items: [
+      ['Brayy 招牌輕食沙拉', 'Brayy Signature Light Salad', 'Salad Thanh Đạm Brayy', 'Salad Ringan Brayy', 160],
+      ['胡麻豆腐溫沙拉', 'Sesame Tofu Warm Salad', 'Salad Đậu Hũ Sốt Mè', 'Salad Hangat Tahu Wijen', 165, ['大豆', '芝麻']],
+      ['酪梨鮮果輕食盤', 'Avocado & Fruit Plate', 'Đĩa Bơ & Trái Cây', 'Piring Alpukat & Buah', 180],
+      ['舒肥雞胸沙拉（非素）', 'Sous-Vide Chicken Salad', 'Salad Ức Gà Sous-Vide', 'Salad Dada Ayam Sous-Vide', 185],
+      ['烤時蔬野菇溫沙拉', 'Roasted Veggie & Mushroom Salad', 'Salad Nấm Rau Nướng', 'Salad Sayur Jamur Panggang', 170]
+    ]
+  },
+  {
+    cal: '360-540', allergens: ['小麥麩質', '牛奶'], tags_zh: ['早午餐', '點心', '蛋奶素'], tags_en: ['Brunch', 'Dessert'], tags_vi: ['Bữa sáng', 'Bánh ngọt'], tags_id: ['Sarapan', 'Dessert'], veg: true, low_carb: false, high_protein: false,
+    desc_zh: '外酥內Q現烤手作雞蛋仔、厚片與質感早午餐。', desc_en: 'Freshly baked egg waffles, thick toast, and brunch plates.', desc_vi: 'Bánh trứng gà non nướng nóng và bánh mì dày.', desc_id: 'Wafel telur panggang segar dan roti tebal.',
+    items: [
+      ['原味香草雞蛋仔', 'Original Vanilla Egg Waffle', 'Bánh Trứng Gà Non Vani', 'Wafel Telur Vanila', 75],
+      ['宇治抹茶雞蛋仔', 'Uji Matcha Egg Waffle', 'Bánh Trứng Matcha', 'Wafel Telur Matcha', 85],
+      ['苦甜可可雞蛋仔', 'Dark Cocoa Egg Waffle', 'Bánh Trứng Ca Cao', 'Wafel Telur Kakao', 85, ['大豆']],
+      ['伯爵茶香雞蛋仔', 'Earl Grey Tea Egg Waffle', 'Bánh Trứng Trà Bá Tước', 'Wafel Telur Earl Grey', 85],
+      ['麻糬雙餡雞蛋仔', 'Mochi Filled Egg Waffle', 'Bánh Trứng Nhân Mochi', 'Wafel Telur Isi Mochi', 95],
+      ['蜂蜜奶油厚片', 'Honey Butter Thick Toast', 'Bánh Mì Dày Bơ Mật Ong', 'Roti Tebal Mentega Madu', 70],
+      ['抹茶奶酥厚片', 'Matcha Crumble Thick Toast', 'Bánh Mì Dày Bơ Matcha', 'Roti Tebal Krim Matcha', 80],
+      ['焙茶奶酥厚片', 'Hojicha Crumble Thick Toast', 'Bánh Mì Dày Trà Rang', 'Roti Tebal Krim Hojicha', 80],
+      ['花生麻糬厚片', 'Peanut Mochi Thick Toast', 'Bánh Mì Dày Đậu Phộng Mochi', 'Roti Tebal Kacang Mochi', 85, ['花生']],
+      ['焦糖肉桂捲', 'Caramel Cinnamon Roll', 'Bánh Cuộn Quế Caramel', 'Cinnamon Roll Karamel', 95],
+      ['巴斯克乳酪蛋糕', 'Basque Burnt Cheesecake', 'Bánh Phô Mai Cháy Basque', 'Basque Cheesecake', 130],
+      ['手作焦糖布丁', 'Homemade Caramel Pudding', 'Bánh Pudding Caramel', 'Puding Karamel Rumahan', 85]
+    ]
+  },
+  {
+    cal: '40-260', allergens: [], tags_zh: ['茶飲', '飲品', '素食可'], tags_en: ['Tea', 'Cafe Drink'], tags_vi: ['Trà', 'Đồ uống'], tags_id: ['Teh', 'Minuman'], veg: true, low_carb: true, high_protein: false, halal: true,
+    desc_zh: '嚴選台灣精品原葉茶與手沖特調飲品。', desc_en: 'Specialty loose-leaf Taiwanese tea and crafted cafe drinks.', desc_vi: 'Trà lá nguyên chất Đài Loan pha thủ công.', desc_id: 'Teh daun pilihan khas Taiwan dan minuman kafe.',
+    items: [
+      ['日月潭紅玉紅茶', 'Sun Moon Lake Ruby Black Tea', 'Hồng Trà Hồ Nhật Nguyệt', 'Teh Hitam Sun Moon Lake', 70],
+      ['阿里山金萱烏龍', 'Alishan Jinxuan Oolong', 'Trà Ô Long Alishan', 'Teh Oolong Alishan', 75],
+      ['蜜香烏龍冷泡茶', 'Honey Oolong Cold Brew', 'Trà Ô Long Hương Mật Lạnh', 'Cold Brew Oolong Madu', 75],
+      ['桂花四季春', 'Osmanthus Four Seasons Tea', 'Trà Xuân Hoa Quế', 'Teh Four Seasons Osmanthus', 65],
+      ['白桃烏龍茶', 'White Peach Oolong Tea', 'Trà Ô Long Đào Trắng', 'Teh Oolong Persik Putih', 75],
+      ['玫瑰果香紅茶', 'Rose Fruity Black Tea', 'Trà Đen Hoa Hồng', 'Teh Hitam Mawar', 75],
+      ['鮮橙冷泡綠茶', 'Fresh Orange Cold Brew Green Tea', 'Trà Xanh Cam Tươi', 'Cold Brew Teh Hijau Jeruk', 85],
+      ['青檸氣泡飲', 'Sparkling Lime Fizz', 'Soda Chanh Xanh', 'Soda Jeruk Nipis', 85],
+      ['百香果氣泡飲', 'Passionfruit Sparkling Drink', 'Soda Chanh Dây', 'Soda Markisa', 85],
+      ['莓果氣泡飲', 'Mixed Berry Sparkling Drink', 'Soda Quả Mọng', 'Soda Berry', 90]
+    ]
+  },
+  {
+    cal: '190-340', allergens: ['牛奶'], tags_zh: ['茶飲', '鮮奶', '拿鐵'], tags_en: ['Latte', 'Fresh Milk'], tags_vi: ['Latte', 'Sữa tươi'], tags_id: ['Latte', 'Susu Segar'], veg: true, low_carb: false, high_protein: false,
+    desc_zh: '茶香與小農鮮奶交織的滑順拿鐵系列。', desc_en: 'Velvety tea & coffee lattes with local farm fresh milk.', desc_vi: 'Latte trà và cà phê pha cùng sữa tươi mịn màng.', desc_id: 'Latte teh dan kopi lembut dengan susu segar.',
+    items: [
+      ['紅玉鮮奶茶', 'Ruby Black Tea Latte', 'Trà Sữa Tươi Hồng Ngọc', 'Ruby Tea Latte', 90],
+      ['伯爵鮮奶茶', 'Earl Grey Tea Latte', 'Trà Bá Tước Sữa Tươi', 'Earl Grey Latte', 90],
+      ['鐵觀音鮮奶茶', 'Tieguanyin Oolong Latte', 'Trà Thiết Quan Âm Sữa Tươi', 'Tieguanyin Latte', 90],
+      ['小山園抹茶拿鐵', 'Matcha Fresh Milk Latte', 'Matcha Sữa Tươi', 'Matcha Latte', 110],
+      ['京都焙茶拿鐵', 'Kyoto Hojicha Latte', 'Trà Rang Hojicha Sữa Tươi', 'Hojicha Latte', 105],
+      ['黑糖珍珠鮮奶', 'Brown Sugar Boba Fresh Milk', 'Sữa Tươi Trân Châu Đường Đen', 'Susu Gula Aren Boba', 95],
+      ['法芙娜可可歐蕾', 'Valrhona Cocoa Au Lait', 'Ca Cao Sữa Tươi', 'Kakao Susu Segar', 105, ['大豆']],
+      ['經典美式咖啡', 'Classic Americano', 'Cà Phê Americano', 'Americano Klasik', 80],
+      ['經典拿鐵咖啡', 'Classic Cafe Latte', 'Cà Phê Latte', 'Cafe Latte Klasik', 100],
+      ['海鹽焦糖拿鐵', 'Sea Salt Caramel Latte', 'Latte Caramel Muối Biển', 'Sea Salt Caramel Latte', 115]
+    ]
+  }
 ]);
 
-// 老六麵館
-const buildLaoLiuItems = () => mapCompactMenuRows('ChIJgYYgy6A5aTQR0D5rQpENpz8', [
-  ['ll1', '紅燒牛肉麵', 'Braised Beef Noodle Soup', 'Mì Bò Hầm', 'Mie Sapi Semur', 150, '600-750', ['小麥麩質', '大豆'], ['麵食', '牛肉麵'], ['Noodles', 'Beef'], ['Mì', 'Thịt bò'], ['Mie', 'Sapi'], false, false, true, '醇厚紅燒湯頭搭配大塊牛肉。', 'Rich braised beef broth with tender beef.', 'Nước dùng bò hầm đậm đà.', 'Kuah semur sapi kaya rasa.'],
-  ['ll2', '榨菜肉絲麵', 'Pickled Mustard & Pork Noodles', 'Mì Dưa Cải Thịt Sợi', 'Mie Sawi Asin & Babi', 70, '480-600', ['小麥麩質', '大豆'], ['麵食', '不含牛'], ['Noodles', 'Pork'], ['Mì', 'Thịt heo'], ['Mie', 'Babi'], false, false, false, '清爽順口的經典家常麵。', 'Comforting pickled mustard greens noodle soup.', 'Mì dưa cải thanh đạm quen thuộc.', 'Mie kuah sawi asin gurih.']
+// 老六麵館（39 道）
+const buildLaoLiuItems = () => buildCatalogItems('ChIJgYYgy6A5aTQR0D5rQpENpz8', 'll', [
+  {
+    cal: '540-760', allergens: ['小麥麩質', '大豆'], tags_zh: ['麵食', '湯麵', '高蛋白'], tags_en: ['Noodles', 'Soup'], tags_vi: ['Mì nước', 'Đậm đà'], tags_id: ['Mie Kuah', 'Gurih'], veg: false, low_carb: false, high_protein: true,
+    desc_zh: '老六麵館招牌手工湯麵，湯頭鮮香回甘。', desc_en: 'Lao Liu signature comforting noodle soup.', desc_vi: 'Mì nước đặc trưng của tiệm Lao Liu.', desc_id: 'Mie kuah hangat andalan kedai Lao Liu.',
+    items: [
+      ['紅燒牛肉麵', 'Braised Beef Noodle Soup', 'Mì Bò Kho', 'Mie Kuah Sapi Semur', 150],
+      ['清燉牛肉麵', 'Clear Broth Beef Noodles', 'Mì Bò Nước Thanh', 'Mie Sapi Kuah Bening', 150],
+      ['半筋半肉麵', 'Half Beef Half Tendon Noodles', 'Mì Bò Nửa Gân Nửa Thịt', 'Mie Sapi & Urat', 180],
+      ['牛肉湯麵', 'Beef Broth Noodles', 'Mì Nước Dùng Bò', 'Mie Kuah Kaldu Sapi', 85],
+      ['榨菜肉絲麵', 'Pickled Mustard & Pork Noodles', 'Mì Dưa Cải Thịt Sợi', 'Mie Sawi Asin Babi', 75],
+      ['餛飩湯麵', 'Wonton Noodle Soup', 'Mì Hoành Thánh Nước', 'Mie Kuah Pangsit', 80],
+      ['排骨酥麵', 'Crispy Pork Rib Noodle Soup', 'Mì Sườn Heo Chiên', 'Mie Iga Babi Goreng', 90],
+      ['大滷麵', 'Thick Gravy Egg & Pork Noodles', 'Mì Sốt Sệt Thịt Trứng', 'Mie Kuah Kental', 85],
+      ['酸辣麵', 'Hot & Sour Noodle Soup', 'Mì Chua Cay', 'Mie Asam Pedas', 80],
+      ['陽春湯麵', 'Classic Plain Noodle Soup', 'Mì Nước Truyền Thống', 'Mie Kuah Klasik', 50],
+      ['切仔麵', 'Taiwanese Tainan-Style Noodles', 'Mì Nước Đài Loan', 'Mie Kuah Taiwan', 55],
+      ['肉燥湯麵', 'Braised Pork Noodle Soup', 'Mì Nước Thịt Băm', 'Mie Kuah Babi Cincang', 55],
+      ['什錦海鮮麵', 'Assorted Seafood Noodle Soup', 'Mì Hải Sản Thập Cẩm', 'Mie Kuah Seafood', 105, ['甲殼類', '魚類']],
+      ['蛤蜊湯麵', 'Fresh Clam Noodle Soup', 'Mì Nghêu Tươi', 'Mie Kuah Kerang', 95, ['甲殼類']]
+    ]
+  },
+  {
+    cal: '480-660', allergens: ['小麥麩質', '大豆'], tags_zh: ['麵食', '拌麵'], tags_en: ['Dry Noodles', 'Savory'], tags_vi: ['Mì trộn', 'Đậm vị'], tags_id: ['Mie Kering', 'Gurih'], veg: false, low_carb: false, high_protein: false,
+    desc_zh: '醬香濃郁、麵條彈牙的古早味乾拌麵。', desc_en: 'Chewy noodles tossed in rich house sauce.', desc_vi: 'Mì trộn sợi dai thấm sốt đậm đà.', desc_id: 'Mie kering kenyal dengan bumbu gurih.',
+    items: [
+      ['招牌麻醬麵', 'Signature Sesame Dry Noodles', 'Mì Trộn Sốt Mè', 'Mie Kering Saus Wijen', 60, ['芝麻']],
+      ['古早味炸醬麵', 'Savory Bean Paste Dry Noodles', 'Mì Tương Đen', 'Mie Saus Kedelai', 60],
+      ['雙醬拌麵', 'Sesame & Bean Paste Dry Noodles', 'Mì Trộn Hai Sốt', 'Mie Kering Dua Saus', 65, ['芝麻']],
+      ['肉燥乾麵', 'Braised Pork Dry Noodles', 'Mì Khô Thịt Băm', 'Mie Kering Babi Cincang', 50],
+      ['香辣乾拌麵', 'Spicy Chili Oil Dry Noodles', 'Mì Trộn Dầu Ớt Cay', 'Mie Kering Pedas', 55, ['芝麻']],
+      ['牛肉乾拌麵', 'Braised Beef Dry Noodles', 'Mì Khô Thịt Bò', 'Mie Kering Daging Sapi', 145],
+      ['餛飩乾拌麵', 'Wonton Dry Noodles', 'Mì Khô Hoành Thánh', 'Mie Kering Pangsit', 80],
+      ['紅油抄手麵', 'Spicy Wonton Dry Noodles', 'Mì Hoành Thánh Cay', 'Mie Pangsit Pedas', 85, ['芝麻']]
+    ]
+  },
+  {
+    cal: '460-640', allergens: ['大豆'], tags_zh: ['飯食', '水餃'], tags_en: ['Rice', 'Dumplings'], tags_vi: ['Cơm', 'Há cảo'], tags_id: ['Nasi', 'Pangsit'], veg: false, low_carb: false, high_protein: true,
+    desc_zh: '人氣手工水餃與平價飽足飯類。', desc_en: 'Handmade dumplings and satisfying rice dishes.', desc_vi: 'Há cảo thủ công và các món cơm no bụng.', desc_id: 'Pangsit buatan sendiri dan menu nasi.',
+    items: [
+      ['手工高麗菜水餃（10顆）', 'Cabbage Dumplings (10 pcs)', 'Há Cảo Bắp Cải (10 viên)', 'Pangsit Kol (10 pcs)', 65, ['小麥麩質']],
+      ['手工韭菜水餃（10顆）', 'Chive Dumplings (10 pcs)', 'Há Cảo Hẹ (10 viên)', 'Pangsit Kucai (10 pcs)', 65, ['小麥麩質']],
+      ['牛肉湯餃', 'Beef Broth Dumpling Soup', 'Canh Bò Há Cảo', 'Sup Pangsit Sapi', 95, ['小麥麩質']],
+      ['酸辣湯餃', 'Hot & Sour Dumpling Soup', 'Canh Chua Cay Há Cảo', 'Sup Pangsit Asam Pedas', 80, ['小麥麩質']],
+      ['招牌滷肉飯', 'Braised Pork Rice', 'Cơm Thịt Kho', 'Nasi Babi Semur', 45],
+      ['控肉飯', 'Braised Pork Belly Rice', 'Cơm Ba Chỉ Kho', 'Nasi Babi Belly Semur', 80]
+    ]
+  },
+  {
+    cal: '70-210', allergens: ['大豆'], tags_zh: ['湯品', '小菜'], tags_en: ['Soup', 'Sides'], tags_vi: ['Canh', 'Món phụ'], tags_id: ['Sup', 'Lauk'], veg: false, low_carb: true, high_protein: false,
+    desc_zh: '銅板價熱湯與入味黑白切滷味小菜。', desc_en: 'Warm soups and classic Taiwanese braised side dishes.', desc_vi: 'Canh nóng và món phụ truyền thống.', desc_id: 'Sup hangat dan aneka lauk semur.',
+    items: [
+      ['餛飩湯', 'Wonton Soup', 'Canh Hoành Thánh', 'Sup Pangsit', 45, ['小麥麩質']],
+      ['貢丸湯', 'Meatball Soup', 'Canh Thịt Viên', 'Sup Bakso', 35],
+      ['蛋花湯', 'Egg Drop Soup', 'Canh Trứng', 'Sup Telur', 35],
+      ['酸辣湯', 'Hot & Sour Soup', 'Canh Chua Cay', 'Sup Asam Pedas', 40],
+      ['牛肉清湯', 'Clear Beef Soup', 'Canh Nước Bò', 'Sup Kaldu Sapi', 40],
+      ['燙青菜', 'Blanched Greens', 'Rau Xanh Luộc', 'Sayur Rebus', 40],
+      ['滷豆干', 'Braised Tofu', 'Đậu Hũ Kho', 'Tahu Semur', 25],
+      ['滷海帶', 'Braised Kelp', 'Rong Biển Kho', 'Rumput Laut Semur', 25],
+      ['滷蛋', 'Braised Egg', 'Trứng Kho', 'Telur Semur', 15],
+      ['皮蛋豆腐', 'Century Egg & Tofu', 'Đậu Hũ Trứng Bắc Thảo', 'Tahu Telur Pitan', 45, ['魚類']],
+      ['滷嘴邊肉', 'Braised Pork Cheek', 'Thịt Má Heo Kho', 'Pipi Babi Semur', 60]
+    ]
+  }
 ]);
 
-// 雲南小吃
-const buildYunnanItems = () => mapCompactMenuRows('ChIJGc7X0tU5aTQRpW4et8799Gk', [
-  ['yn1', '雲南過橋米線', 'Yunnan Crossing-the-Bridge Rice Noodles', 'Bún Qua Cầu Vân Nam', 'Bihun Kuah Yunnan', 90, '450-550', ['大豆'], ['米線', '湯麵'], ['Rice Noodle', 'Soup'], ['Bún', 'Món nước'], ['Bihun', 'Kuah'], false, false, true, '清甜高湯搭配滑順米線與豐富配料。', 'Silky rice noodles in aromatic broth.', 'Bún mềm trong nước dùng thanh ngọt.', 'Bihun lembut dalam kuah kaldu harum.'],
-  ['yn2', '雲南巴巴絲', 'Yunnan Baba Rice Noodles', 'Phở Sợi Baba Vân Nam', 'Mie Beras Baba Yunnan', 85, '440-540', ['大豆'], ['巴巴絲', '湯麵'], ['Rice Noodle', 'Soup'], ['Phở', 'Món nước'], ['Mie Beras', 'Kuah'], false, false, false, '口感柔韌的雲南特色米食。', 'Soft, chewy Yunnan-style flat rice noodles.', 'Sợi phở dẻo mềm đặc trưng Vân Nam.', 'Mie beras pipih kenyal khas Yunnan.']
+// 雲南小吃（19 道）
+const buildYunnanItems = () => buildCatalogItems('ChIJGc7X0tU5aTQRpW4et8799Gk', 'yn', [
+  {
+    cal: '460-660', allergens: ['大豆'], tags_zh: ['米線', '麵食', '雲南風味'], tags_en: ['Yunnan', 'Rice Noodles'], tags_vi: ['Vân Nam', 'Bún'], tags_id: ['Yunnan', 'Bihun'], veg: false, low_carb: false, high_protein: true,
+    desc_zh: '道地雲南酸香湯頭搭配滑順米線或巴巴絲。', desc_en: 'Authentic Yunnan aromatic broth with silky rice noodles.', desc_vi: 'Hương vị Vân Nam chính gốc với sợi bún mềm mịn.', desc_id: 'Bihun lembut dengan kuah rempah khas Yunnan.',
+    items: [
+      ['招牌過橋米線', 'Signature Crossing-the-Bridge Rice Noodles', 'Bún Qua Cầu Vân Nam', 'Bihun Kuah Khas Yunnan', 95],
+      ['雲南紹子米線', 'Yunnan Minced Pork Rice Noodles', 'Bún Thịt Băm Vân Nam', 'Bihun Babi Cincang Yunnan', 85],
+      ['雲南紹子巴巴絲', 'Yunnan Minced Pork Flat Rice Noodles', 'Phở Sợi Vân Nam Thịt Băm', 'Kwetiau Babi Yunnan', 85],
+      ['酸辣海鮮米線', 'Hot & Sour Seafood Rice Noodles', 'Bún Hải Sản Chua Cay', 'Bihun Seafood Asam Pedas', 105, ['甲殼類', '魚類']],
+      ['酸辣豬肉米線', 'Hot & Sour Pork Rice Noodles', 'Bún Thịt Heo Chua Cay', 'Bihun Babi Asam Pedas', 90],
+      ['紅燒牛肉米線', 'Braised Beef Rice Noodles', 'Bún Bò Kho Vân Nam', 'Bihun Sapi Semur', 120],
+      ['紅燒牛肉巴巴絲', 'Braised Beef Flat Rice Noodles', 'Phở Bò Kho Vân Nam', 'Kwetiau Sapi Semur', 120],
+      ['清燉豬肉米線', 'Clear Broth Pork Rice Noodles', 'Bún Thịt Heo Nước Thanh', 'Bihun Babi Kuah Bening', 85],
+      ['雲南涼米線', 'Yunnan Cold Tossed Rice Noodles', 'Bún Trộn Lạnh Vân Nam', 'Bihun Dingin Yunnan', 80, ['花生', '芝麻']],
+      ['椒麻雞米線', 'Spicy Numbing Chicken Rice Noodles', 'Bún Gà Cay Tứ Xuyên', 'Bihun Ayam Pedas', 110, ['芝麻']]
+    ]
+  },
+  {
+    cal: '520-720', allergens: ['大豆'], tags_zh: ['飯食', '雲南風味', '辣'], tags_en: ['Rice', 'Yunnan'], tags_vi: ['Cơm', 'Vân Nam'], tags_id: ['Nasi', 'Yunnan'], veg: false, low_carb: false, high_protein: true,
+    desc_zh: '酸辣下飯的雲南泰式特色飯食。', desc_en: 'Zesty, flavorful Yunnan-style rice dish.', desc_vi: 'Cơm hương vị Vân Nam chua cay đưa cơm.', desc_id: 'Menu nasi bumbu rempah pedas segar khas Yunnan.',
+    items: [
+      ['雲南椒麻雞飯', 'Yunnan Crispy Spicy Chicken Rice', 'Cơm Gà Chiên Sốt Cay', 'Nasi Ayam Goreng Saus Pedas', 115, ['芝麻']],
+      ['泰式打拋豬飯', 'Thai Basil Minced Pork Rice', 'Cơm Thịt Heo Lá Quế', 'Nasi Babi Kemangi', 95, ['魚類']],
+      ['雲南紹子飯', 'Yunnan Braised Minced Pork Rice', 'Cơm Thịt Băm Vân Nam', 'Nasi Babi Cincang Yunnan', 80],
+      ['綠咖哩雞肉飯', 'Green Curry Chicken Rice', 'Cơm Cà Ri Xanh Gà', 'Nasi Kari Hijau Ayam', 110, ['魚類']]
+    ]
+  },
+  {
+    cal: '120-260', allergens: ['大豆'], tags_zh: ['小菜', '涼拌', '雲南風味'], tags_en: ['Side', 'Salad'], tags_vi: ['Món phụ', 'Gỏi'], tags_id: ['Lauk', 'Salad'], veg: false, low_carb: true, high_protein: false,
+    desc_zh: '酸辣開胃的雲南涼拌與單點特色菜。', desc_en: 'Tangy, appetizing Yunnan-style cold dish and side.', desc_vi: 'Món gỏi và món phụ chua cay kích thích vị giác.', desc_id: 'Lauk dan salad asam pedas penyegar selera.',
+    items: [
+      ['雲南大薄片', 'Yunnan Sliced Pork Ear Salad', 'Gỏi Tai Heo Vân Nam', 'Salad Irisan Babi Yunnan', 70, ['花生', '芝麻']],
+      ['涼拌青木瓜絲', 'Spicy Green Papaya Salad', 'Gỏi Đu Đủ Xanh', 'Salad Pepaya Muda', 65, ['花生', '魚類']],
+      ['單點：雲南椒麻雞', 'Side: Yunnan Crispy Spicy Chicken', 'Gọi thêm: Gà Chiên Sốt Cay', 'Tambahan: Ayam Pedas Yunnan', 100, ['小麥麩質', '芝麻']],
+      ['涼拌豌豆粉', 'Yunnan Chickpea Jelly Salad', 'Nộm Thạch Đậu Hà Lan', 'Salad Jeli Kacang Polong', 60, ['花生', '芝麻']],
+      ['雲南酸辣湯', 'Yunnan Hot & Sour Soup', 'Canh Chua Cay Vân Nam', 'Sup Asam Pedas Yunnan', 45]
+    ]
+  }
 ]);
 
-// 左岸小吃
-const buildZuoAnItems = () => mapCompactMenuRows('ChIJ_7qlNdg5aTQR-O5Duu0QjDs', [
-  ['za1', '招牌乾麵', 'Signature Dry Noodles', 'Mì Trộn Đặc Trưng', 'Mie Kering Andalan', 45, '380-480', ['小麥麩質', '大豆'], ['麵食', '銅板價'], ['Noodles', 'Budget'], ['Mì trộn', 'Giá rẻ'], ['Mie Kering', 'Hemat'], true, false, false, '進德路旁平價耐吃的古早味乾麵。', 'Simple, savory homestyle dry noodles.', 'Mì trộn truyền thống giá bình dân.', 'Mie kering rumahan hemat dan gurih.'],
-  ['za2', '餛飩湯', 'Wonton Soup', 'Canh Hoành Thánh', 'Sup Pangsit', 35, '180-240', ['小麥麩質', '大豆'], ['湯品', '銅板價'], ['Soup', 'Wonton'], ['Canh', 'Hoành thánh'], ['Sup', 'Pangsit'], false, false, true, '搭配乾麵剛好的清爽餛飩湯。', 'Light wonton soup ideal with dry noodles.', 'Canh hoành thánh thanh ngọt.', 'Sup pangsit ringan pendamping mie.']
+// 左岸小吃（46 道）
+const buildZuoAnItems = () => buildCatalogItems('ChIJ_7qlNdg5aTQR-O5Duu0QjDs', 'za', [
+  {
+    cal: '440-640', allergens: ['小麥麩質', '大豆'], tags_zh: ['麵食', '乾麵', '銅板價'], tags_en: ['Dry Noodles', 'Budget'], tags_vi: ['Mì khô', 'Giá rẻ'], tags_id: ['Mie Kering', 'Hemat'], veg: false, low_carb: false, high_protein: false,
+    desc_zh: '彰師大旁平價人氣乾麵，銅板價吃飽飽。', desc_en: 'Popular budget-friendly dry noodles near NCUE.', desc_vi: 'Mì khô giá bình dân cực kỳ được sinh viên ưa chuộng.', desc_id: 'Mie kering hemat favorit mahasiswa dekat kampus.',
+    items: [
+      ['招牌古早味乾麵', 'Signature Traditional Dry Noodles', 'Mì Khô Truyền Thống', 'Mie Kering Klasik', 45],
+      ['麻醬乾麵', 'Sesame Sauce Dry Noodles', 'Mì Khô Sốt Mè', 'Mie Kering Saus Wijen', 50, ['芝麻']],
+      ['炸醬乾麵', 'Bean Paste Dry Noodles', 'Mì Khô Tương Đen', 'Mie Kering Saus Kedelai', 50],
+      ['沙茶乾麵', 'Shacha Sauce Dry Noodles', 'Mì Khô Sa Tế', 'Mie Kering Saus Sacha', 50, ['甲殼類', '魚類']],
+      ['香辣乾拌麵', 'Spicy Dry Noodles', 'Mì Khô Cay Thơm', 'Mie Kering Pedas', 50, ['芝麻']],
+      ['肉燥意麵（乾）', 'Braised Pork Yi Dry Noodles', 'Mì Ý Khô Thịt Băm', 'Mie Yi Kering Babi', 50],
+      ['肉燥米粉（乾）', 'Braised Pork Dry Rice Vermicelli', 'Bún Gạo Khô Thịt Băm', 'Bihun Kering Babi', 50],
+      ['肉燥粄條（乾）', 'Braised Pork Dry Flat Noodles', 'Hủ Tiếu Khô Thịt Băm', 'Kwetiau Kering Babi', 50],
+      ['肉燥冬粉（乾）', 'Braised Pork Dry Vermicelli', 'Miến Khô Thịt Băm', 'Soun Kering Babi', 50],
+      ['餛飩乾麵', 'Wonton Dry Noodles', 'Mì Khô Hoành Thánh', 'Mie Kering Pangsit', 65],
+      ['榨菜肉絲乾麵', 'Pickled Mustard Pork Dry Noodles', 'Mì Khô Dưa Cải Thịt', 'Mie Kering Sawi Asin', 60],
+      ['素食乾拌麵', 'Vegetarian Dry Noodles', 'Mì Trộn Chay', 'Mie Kering Vegetarian', 45]
+    ]
+  },
+  {
+    cal: '460-660', allergens: ['小麥麩質', '大豆'], tags_zh: ['麵食', '湯麵', '銅板價'], tags_en: ['Soup Noodles', 'Budget'], tags_vi: ['Mì nước', 'Giá rẻ'], tags_id: ['Mie Kuah', 'Hemat'], veg: false, low_carb: false, high_protein: true,
+    desc_zh: '清甜大骨湯頭搭配多樣麵體與配料。', desc_en: 'Comforting clear broth noodle soup.', desc_vi: 'Mì nước dùng xương thanh ngọt nóng hổi.', desc_id: 'Mie kuah kaldu gurih hangat.',
+    items: [
+      ['陽春湯麵', 'Plain Noodle Soup', 'Mì Nước Truyền Thống', 'Mie Kuah Klasik', 45],
+      ['肉燥意麵（湯）', 'Braised Pork Yi Noodle Soup', 'Mì Ý Nước Thịt Băm', 'Mie Yi Kuah Babi', 50],
+      ['肉燥米粉（湯）', 'Braised Pork Rice Vermicelli Soup', 'Bún Gạo Nước Thịt Băm', 'Bihun Kuah Babi', 50],
+      ['肉燥粄條（湯）', 'Braised Pork Flat Noodle Soup', 'Hủ Tiếu Nước Thịt Băm', 'Kwetiau Kuah Babi', 50],
+      ['肉燥冬粉（湯）', 'Braised Pork Vermicelli Soup', 'Miến Nước Thịt Băm', 'Soun Kuah Babi', 50],
+      ['餛飩湯麵', 'Wonton Noodle Soup', 'Mì Hoành Thánh Nước', 'Mie Kuah Pangsit', 65],
+      ['貢丸湯麵', 'Meatball Noodle Soup', 'Mì Thịt Viên', 'Mie Kuah Bakso', 60],
+      ['榨菜肉絲湯麵', 'Pickled Mustard Pork Noodle Soup', 'Mì Nước Dưa Cải Thịt', 'Mie Kuah Sawi Asin', 60],
+      ['豬肝湯麵', 'Pork Liver Noodle Soup', 'Mì Gan Heo', 'Mie Kuah Hati Babi', 70],
+      ['瘦肉湯麵', 'Lean Pork Noodle Soup', 'Mì Thịt Nạc', 'Mie Kuah Daging Babi', 65],
+      ['肉羹麵', 'Thick Pork Soup Noodles', 'Mì Súp Thịt Heo', 'Mie Kuah Kental Babi', 65],
+      ['肉羹米粉', 'Thick Pork Soup Rice Vermicelli', 'Bún Súp Thịt Heo', 'Bihun Kuah Kental Babi', 65],
+      ['魷魚羹麵', 'Thick Squid Soup Noodles', 'Mì Súp Mực', 'Mie Kuah Kental Cumi', 70, ['甲殼類']],
+      ['土魠魚羹麵', 'Fried Fish Thick Soup Noodles', 'Mì Súp Cá Chiên', 'Mie Kuah Kental Ikan', 75, ['魚類']]
+    ]
+  },
+  {
+    cal: '480-720', allergens: ['大豆'], tags_zh: ['飯食', '銅板價'], tags_en: ['Rice', 'Budget'], tags_vi: ['Cơm', 'Giá rẻ'], tags_id: ['Nasi', 'Hemat'], veg: false, low_carb: false, high_protein: true,
+    desc_zh: '學生最愛的高CP值傳統飯食。', desc_en: 'Satisfying everyday Taiwanese rice meals.', desc_vi: 'Các món cơm truyền thống giá bình dân.', desc_id: 'Menu nasi rumahan hemat dan mengenyangkan.',
+    items: [
+      ['招牌滷肉飯（小）', 'Braised Pork Rice (S)', 'Cơm Thịt Kho (Nhỏ)', 'Nasi Babi Semur (Kecil)', 35],
+      ['招牌滷肉飯（大）', 'Braised Pork Rice (L)', 'Cơm Thịt Kho (Lớn)', 'Nasi Babi Semur (Besar)', 45],
+      ['雞肉絲飯', 'Shredded Chicken Rice', 'Cơm Gà Xé', 'Nasi Ayam Suwir', 45],
+      ['雞魯飯', 'Chicken & Braised Pork Rice', 'Cơm Gà Thịt Kho', 'Nasi Ayam & Babi Semur', 55],
+      ['控肉飯', 'Braised Pork Belly Rice', 'Cơm Ba Chỉ Kho', 'Nasi Babi Belly Semur', 70],
+      ['肉羹飯', 'Thick Pork Soup Rice', 'Cơm Súp Thịt', 'Nasi Kuah Kental Babi', 65],
+      ['魷魚羹飯', 'Thick Squid Soup Rice', 'Cơm Súp Mực', 'Nasi Kuah Kental Cumi', 70, ['甲殼類']],
+      ['白飯', 'Steamed White Rice', 'Cơm Trắng', 'Nasi Putih', 15]
+    ]
+  },
+  {
+    cal: '70-210', allergens: ['大豆'], tags_zh: ['湯品', '小菜', '銅板價'], tags_en: ['Soup', 'Sides'], tags_vi: ['Canh', 'Món phụ'], tags_id: ['Sup', 'Lauk'], veg: false, low_carb: true, high_protein: false,
+    desc_zh: '平價清爽熱湯與家常滷味小菜。', desc_en: 'Comforting soups and budget-friendly side dishes.', desc_vi: 'Canh nóng và món phụ giá rẻ.', desc_id: 'Sup hangat dan lauk pendamping hemat.',
+    items: [
+      ['貢丸湯', 'Meatball Soup', 'Canh Thịt Viên', 'Sup Bakso', 30],
+      ['魚丸湯', 'Fish Ball Soup', 'Canh Chả Cá Viên', 'Sup Bakso Ikan', 30, ['魚類']],
+      ['餛飩湯', 'Wonton Soup', 'Canh Hoành Thánh', 'Sup Pangsit', 35, ['小麥麩質']],
+      ['蛋花湯', 'Egg Drop Soup', 'Canh Trứng', 'Sup Telur', 30],
+      ['隔間肉湯', 'Pork Skirt Meat Soup', 'Canh Thịt Nạc', 'Sup Daging Babi', 45],
+      ['豬血湯', 'Pig Blood Curd Soup', 'Canh Huyết Heo', 'Sup Darah Babi', 30],
+      ['肉羹湯', 'Thick Pork Soup', 'Súp Thịt Heo', 'Sup Kental Babi', 50],
+      ['燙青菜', 'Blanched Seasonal Greens', 'Rau Xanh Luộc', 'Sayur Rebus', 35],
+      ['滷豆干', 'Braised Firm Tofu', 'Đậu Hũ Kho', 'Tahu Semur', 20],
+      ['滷海帶', 'Braised Kelp', 'Rong Biển Kho', 'Rumput Laut Semur', 20],
+      ['滷蛋', 'Braised Egg', 'Trứng Kho', 'Telur Semur', 15],
+      ['油豆腐', 'Braised Fried Tofu', 'Đậu Hũ Chiên Kho', 'Tahu Goreng Semur', 20]
+    ]
+  }
 ]);
 
-// 如意樂活蔬食早午餐
+// 如意樂活蔬食早午餐（32 道）
 const buildRuyiVegItems = () => mapCompactMenuRows('r_ruyi_veg', [
-  ['ry1', '厚蛋歐姆吐司', 'Thick Omelet Toast', 'Bánh Mì Trứng Cuộn Dày', 'Roti Panggang Omelet Tebal', 65, '380-480', ['小麥麩質', '牛奶', '大豆'], ['早午餐', '吐司', '蛋奶素'], ['Brunch', 'Veg'], ['Bữa sáng', 'Chay'], ['Sarapan', 'Vegetarian'], true, false, true, '蓬鬆厚蛋與新鮮生菜的蔬食早午餐。', 'Fluffy omelet and crisp greens on toast.', 'Trứng dày mềm và rau tươi kẹp bánh mì.', 'Roti panggang isi omelet tebal dan sayur segar.'],
-  ['ry2', '黑芝麻豆漿', 'Black Sesame Soy Milk', 'Sữa Đậu Nành Mè Đen', 'Susu Kedelai Wijen Hitam', 35, '140-190', ['大豆', '芝麻'], ['飲品', '豆漿', '素食可'], ['Drink', 'Soy Milk'], ['Đồ uống', 'Sữa đậu'], ['Minuman', 'Kedelai'], true, true, true, '香濃順口的無負擔早餐豆漿。', 'Nutty black sesame soy milk.', 'Sữa đậu nành mè đen béo thơm.', 'Susu kedelai wijen hitam gurih.']
+  // 吐司系列 (9)
+  ['ry1', '厚蛋歐姆吐司', 'Thick Omelet Toast', 'Bánh Mì Trứng Cuộn Dày', 'Roti Panggang Omelet Tebal', 65, '380-480', ['小麥麩質', '牛奶', '大豆'], ['早午餐', '吐司', '蛋奶素'], ['Brunch', 'Toast'], ['Bữa sáng', 'Chay'], ['Sarapan', 'Vegetarian'], true, false, true, '蓬鬆厚蛋與新鮮生菜的蔬食早午餐。', 'Fluffy omelet and crisp greens on toast.', 'Trứng dày mềm và rau tươi kẹp bánh mì.', 'Roti panggang isi omelet tebal dan sayur segar.'],
+  ['ry2', '鮮蔬起司吐司', 'Fresh Veggie Cheese Toast', 'Bánh Mì Rau Tươi Phô Mai', 'Roti Panggang Sayur Keju', 45, '300-390', ['小麥麩質', '牛奶'], ['早午餐', '吐司', '蛋奶素'], ['Brunch', 'Toast'], ['Bữa sáng', 'Phô mai'], ['Sarapan', 'Keju'], true, false, false, '爽脆生菜、蕃茄片與香濃起司。', 'Crisp lettuce, tomato, and melted cheese on toast.', 'Rau xanh tươi, cà chua và phô mai béo.', 'Roti panggang selada segar, tomat, dan keju.'],
+  ['ry3', '蔬菜水果吐司', 'Veggie & Fresh Fruit Toast', 'Bánh Mì Rau & Trái Cây', 'Roti Panggang Sayur & Buah', 55, '310-400', ['小麥麩質', '牛奶'], ['早午餐', '吐司', '蛋奶素'], ['Brunch', 'Fruit'], ['Bữa sáng', 'Trái cây'], ['Sarapan', 'Buah'], true, false, false, '當季鮮果搭配生菜，清爽微甜。', 'Seasonal fresh fruit and crisp greens on toast.', 'Trái cây theo mùa cùng rau xanh thanh mát.', 'Buah musiman segar dan sayuran renyah.'],
+  ['ry4', '薯餅起司吐司', 'Hash Brown Cheese Toast', 'Bánh Mì Khoai Tây Chiên Phô Mai', 'Roti Hash Brown Keju', 55, '440-540', ['小麥麩質', '牛奶', '大豆'], ['早午餐', '吐司', '蛋奶素'], ['Brunch', 'Hash Brown'], ['Bữa sáng', 'Khoai tây'], ['Sarapan', 'Kentang'], true, false, false, '金黃酥脆薯餅夾濃郁起司片。', 'Crispy golden hash brown with melted cheese.', 'Khoai tây chiên giòn kẹp phô mai tan chảy.', 'Hash brown renyah dengan keju leleh.'],
+  ['ry5', '素肉排鮮蔬吐司', 'Veggie Patty & Greens Toast', 'Bánh Mì Chả Chay Rau Tươi', 'Roti Patty Vegetarian', 60, '410-510', ['小麥麩質', '大豆'], ['早午餐', '吐司', '素食可'], ['Brunch', 'Veggie Patty'], ['Bữa sáng', 'Chả chay'], ['Sarapan', 'Vegetarian'], true, false, true, '香煎植物肉排搭配生菜與小黃瓜。', 'Savory plant-based patty with crisp veggies.', 'Chả chay áp chảo cùng rau củ tươi giòn.', 'Patty nabati panggang dengan sayuran segar.'],
+  ['ry6', '花生醬烤吐司', 'Peanut Butter Toast', 'Bánh Mì Nướng Bơ Đậu Phộng', 'Roti Panggang Selai Kacang', 25, '260-340', ['小麥麩質', '花生'], ['早午餐', '吐司', '素食可'], ['Brunch', 'Peanut'], ['Bữa sáng', 'Đậu phộng'], ['Sarapan', 'Kacang'], true, false, false, '香濃顆粒花生醬烤至微酥。', 'Toasted bread with rich peanut butter.', 'Bánh mì nướng phết bơ đậu phộng thơm béo.', 'Roti panggang selai kacang gurih.'],
+  ['ry7', '巧克力烤吐司', 'Chocolate Spread Toast', 'Bánh Mì Nướng Sô Cô La', 'Roti Panggang Cokelat', 25, '260-340', ['小麥麩質', '大豆'], ['早午餐', '吐司', '素食可'], ['Brunch', 'Sweet'], ['Bữa sáng', 'Sô cô la'], ['Sarapan', 'Cokelat'], true, false, false, '經典香甜巧克力烤吐司。', 'Classic sweet chocolate spread on warm toast.', 'Bánh mì nướng sô cô la ngọt ngào quen thuộc.', 'Roti panggang cokelat manis klasik.'],
+  ['ry8', '草莓醬烤吐司', 'Strawberry Jam Toast', 'Bánh Mì Nướng Mứt Dâu', 'Roti Panggang Selai Stroberi', 25, '230-300', ['小麥麩質'], ['早午餐', '吐司', '素食可'], ['Brunch', 'Jam'], ['Bữa sáng', 'Mứt dâu'], ['Sarapan', 'Stroberi'], true, false, false, '酸甜果香草莓醬烤吐司。', 'Sweet strawberry jam on crispy toast.', 'Bánh mì nướng mứt dâu chua ngọt.', 'Roti panggang selai stroberi manis segar.'],
+  ['ry9', '奶酥烤吐司', 'Milk Custard Crumble Toast', 'Bánh Mì Nướng Bơ Sữa', 'Roti Panggang Krim Susu', 30, '290-370', ['小麥麩質', '牛奶'], ['早午餐', '吐司', '蛋奶素'], ['Brunch', 'Sweet'], ['Bữa sáng', 'Bơ sữa'], ['Sarapan', 'Krim Susu'], true, false, false, '烤到金黃香酥的濃郁奶酥。', 'Golden baked buttery milk crumble toast.', 'Bánh mì nướng bơ sữa vàng thơm béo ngậy.', 'Roti panggang krim susu keemasan.'],
+  // 蛋餅系列 (7)
+  ['ry10', '原味蛋餅', 'Original Egg Crepe', 'Bánh Trứng Cuộn Nguyên Bản', 'Egg Crepe Original', 30, '260-340', ['小麥麩質', '大豆'], ['早午餐', '蛋餅', '蛋奶素'], ['Brunch', 'Egg Crepe'], ['Bữa sáng', 'Bánh trứng'], ['Sarapan', 'Egg Crepe'], true, false, true, '外皮微酥的古早味粉漿／薄皮蛋餅。', 'Classic Taiwanese savory egg crepe.', 'Bánh trứng cuộn truyền thống giòn nhẹ.', 'Egg crepe gurih klasik khas Taiwan.'],
+  ['ry11', '蔬食起司蛋餅', 'Veggie Cheese Egg Crepe', 'Bánh Trứng Phô Mai Rau', 'Egg Crepe Keju & Sayur', 55, '340-430', ['小麥麩質', '牛奶', '大豆'], ['早午餐', '蛋餅', '蛋奶素'], ['Brunch', 'Egg Crepe'], ['Bữa sáng', 'Chay'], ['Sarapan', 'Vegetarian'], true, false, true, '酥香蛋餅夾入起司與爽脆生菜。', 'Crispy egg crepe with melted cheese and greens.', 'Bánh trứng giòn kẹp phô mai và rau.', 'Egg crepe renyah dengan keju dan sayur.'],
+  ['ry12', '玉米起司蛋餅', 'Corn & Cheese Egg Crepe', 'Bánh Trứng Bắp Phô Mai', 'Egg Crepe Jagung Keju', 50, '350-440', ['小麥麩質', '牛奶', '大豆'], ['早午餐', '蛋餅', '蛋奶素'], ['Brunch', 'Corn'], ['Bữa sáng', 'Bắp phô mai'], ['Sarapan', 'Jagung'], true, false, true, '香甜玉米粒與濃郁牽絲起司。', 'Sweet corn kernels and melted cheese egg crepe.', 'Bắp ngọt và phô mai kéo sợi thơm béo.', 'Egg crepe isi jagung manis dan keju.'],
+  ['ry13', '杏鮑菇蛋餅', 'King Oyster Mushroom Egg Crepe', 'Bánh Trứng Nấm Đùi Gà', 'Egg Crepe Jamur Tiram Raja', 55, '320-410', ['小麥麩質', '大豆'], ['早午餐', '蛋餅', '蛋奶素'], ['Brunch', 'Mushroom'], ['Bữa sáng', 'Nấm'], ['Sarapan', 'Jamur'], true, false, true, '多汁Q彈杏鮑菇丁包進熱騰騰蛋餅。', 'Juicy diced king oyster mushrooms in egg crepe.', 'Nấm đùi gà xào thơm cuộn trong bánh trứng.', 'Egg crepe dengan jamur tiram raja juicy.'],
+  ['ry14', '薯餅蛋餅', 'Hash Brown Egg Crepe', 'Bánh Trứng Khoai Tây Chiên', 'Egg Crepe Hash Brown', 50, '420-520', ['小麥麩質', '大豆'], ['早午餐', '蛋餅', '蛋奶素'], ['Brunch', 'Hash Brown'], ['Bữa sáng', 'Khoai tây'], ['Sarapan', 'Kentang'], true, false, false, '人氣必點！酥脆薯餅配滑嫩蛋餅。', 'Popular crispy hash brown wrapped in egg crepe.', 'Khoai tây chiên giòn cuộn bánh trứng cực ngon.', 'Hash brown renyah dibalut egg crepe lembut.'],
+  ['ry15', '九層塔蛋餅', 'Taiwanese Basil Egg Crepe', 'Bánh Trứng Lá Quế', 'Egg Crepe Kemangi', 40, '280-360', ['小麥麩質', '大豆'], ['早午餐', '蛋餅', '蛋奶素'], ['Brunch', 'Basil'], ['Bữa sáng', 'Lá quế'], ['Sarapan', 'Kemangi'], true, false, true, '滿滿九層塔香氣撲鼻，清爽不膩。', 'Fragrant Taiwanese basil folded into savory egg crepe.', 'Hương húng quế thơm nồng trong bánh trứng.', 'Egg crepe dengan aroma daun kemangi harum.'],
+  ['ry16', '素肉鬆蛋餅', 'Veggie Floss Egg Crepe', 'Bánh Trứng Chà Bông Chay', 'Egg Crepe Abon Nabati', 45, '330-420', ['小麥麩質', '大豆', '芝麻'], ['早午餐', '蛋餅', '蛋奶素'], ['Brunch', 'Veggie Floss'], ['Bữa sáng', 'Chà bông chay'], ['Sarapan', 'Abon Nabati'], true, false, true, '鹹甜香酥素肉鬆與海苔芝麻。', 'Savory soy floss wrapped inside crispy egg crepe.', 'Chà bông đậu nành mặn ngọt cuộn bánh trứng.', 'Egg crepe isi abon kedelai gurih renyah.'],
+  // 漢堡與厚片系列 (7)
+  ['ry17', '菇菇蔬食漢堡', 'Mushroom Veggie Burger', 'Burger Nấm & Rau Chay', 'Burger Jamur Vegetarian', 75, '420-530', ['小麥麩質', '大豆', '芝麻'], ['早午餐', '漢堡', '素食可'], ['Brunch', 'Burger'], ['Bữa sáng', 'Chay'], ['Sarapan', 'Vegetarian'], true, false, true, '多汁香菇搭配生菜與番茄的蔬食漢堡。', 'Savory mushroom patty with fresh lettuce and tomato.', 'Burger nhân nấm thơm ngon kèm rau củ.', 'Burger jamur gurih dengan selada dan tomat.'],
+  ['ry18', '素雞排生菜堡', 'Crispy Veggie Chicken Burger', 'Burger Gà Chay Giòn', 'Burger Ayam Nabati Renyah', 70, '460-570', ['小麥麩質', '大豆', '芝麻'], ['早午餐', '漢堡', '素食可'], ['Brunch', 'Burger'], ['Bữa sáng', 'Gà chay'], ['Sarapan', 'Burger'], true, false, true, '酥脆植物雞排夾清爽生菜沙拉。', 'Crispy plant-based cutlet burger with fresh lettuce.', 'Gà chay chiên giòn kẹp rau sống tươi mát.', 'Burger ayam nabati renyah dengan selada segar.'],
+  ['ry19', '薯餅鮮蔬堡', 'Hash Brown Veggie Burger', 'Burger Khoai Tây Rau Tươi', 'Burger Hash Brown Sayur', 65, '450-560', ['小麥麩質', '大豆', '芝麻'], ['早午餐', '漢堡', '素食可'], ['Brunch', 'Burger'], ['Bữa sáng', 'Khoai tây'], ['Sarapan', 'Burger'], true, false, false, '香酥薯餅搭配蕃茄、小黃瓜與生菜。', 'Golden hash brown burger loaded with crisp veggies.', 'Burger khoai tây chiên cùng cà chua và rau xanh.', 'Burger hash brown renyah dan sayuran segar.'],
+  ['ry20', '花生厚片', 'Peanut Butter Thick Toast', 'Bánh Mì Dày Bơ Đậu Phộng', 'Roti Tebal Selai Kacang', 35, '360-450', ['小麥麩質', '花生'], ['早午餐', '厚片', '素食可'], ['Brunch', 'Thick Toast'], ['Bữa sáng', 'Đậu phộng'], ['Sarapan', 'Roti Tebal'], true, false, false, '鬆軟厚片抹上厚厚香濃花生醬。', 'Fluffy thick-cut toast slathered with peanut butter.', 'Bánh mì lát dày phết đầy bơ đậu phộng.', 'Roti panggang tebal dengan selai kacang.'],
+  ['ry21', '奶酥厚片', 'Milk Crumble Thick Toast', 'Bánh Mì Dày Bơ Sữa', 'Roti Tebal Krim Susu', 40, '390-490', ['小麥麩質', '牛奶'], ['早午餐', '厚片', '蛋奶素'], ['Brunch', 'Thick Toast'], ['Bữa sáng', 'Bơ sữa'], ['Sarapan', 'Roti Tebal'], true, false, false, '現烤香濃奶酥厚片，外酥內軟。', 'Warm thick toast baked with sweet buttery milk crumble.', 'Bánh mì dày nướng bơ sữa giòn ngoài mềm trong.', 'Roti tebal panggang krim susu harum.'],
+  ['ry22', '巧克力厚片', 'Chocolate Thick Toast', 'Bánh Mì Dày Sô Cô La', 'Roti Tebal Cokelat', 35, '350-440', ['小麥麩質', '大豆'], ['早午餐', '厚片', '素食可'], ['Brunch', 'Thick Toast'], ['Bữa sáng', 'Sô cô la'], ['Sarapan', 'Roti Tebal'], true, false, false, '香甜濃郁巧克力醬烤厚片。', 'Thick toasted bread topped with rich chocolate spread.', 'Bánh mì dày nướng sô cô la đậm vị.', 'Roti tebal panggang selai cokelat manis.'],
+  ['ry23', '綜合果醬厚片', 'Mixed Jam Thick Toast', 'Bánh Mì Dày Mứt Trái Cây', 'Roti Tebal Selai Campur', 35, '320-400', ['小麥麩質'], ['早午餐', '厚片', '素食可'], ['Brunch', 'Thick Toast'], ['Bữa sáng', 'Mứt'], ['Sarapan', 'Roti Tebal'], true, false, false, '草莓／藍莓果醬酸甜不膩。', 'Thick toast with sweet berry jam.', 'Bánh mì dày phết mứt trái cây chua ngọt.', 'Roti tebal dengan selai buah segar.'],
+  // 麵食與沙拉輕食系列 (4)
+  ['ry24', '田園蔬食沙拉', 'Garden Veggie Salad', 'Salad Rau Củ Đồng Quê', 'Salad Sayur Kebun', 70, '220-300', ['堅果', '大豆'], ['早午餐', '沙拉', '素食可'], ['Brunch', 'Salad'], ['Bữa sáng', 'Salad'], ['Sarapan', 'Salad'], true, true, false, '多種新鮮時蔬、水果與堅果，清爽無負擔。', 'Crisp garden greens, fruit, and nuts with light dressing.', 'Rau tươi, trái cây và hạt giòn thanh mát.', 'Sayuran segar, buah, dan kacang dengan saus ringan.'],
+  ['ry25', '蘑菇鐵板麵', 'Mushroom Teppan Noodles', 'Mì Chảo Sốt Nấm Chay', 'Mie Teppan Saus Jamur', 65, '500-620', ['小麥麩質', '大豆'], ['早午餐', '麵食', '素食可'], ['Brunch', 'Noodles'], ['Bữa sáng', 'Mì chảo'], ['Sarapan', 'Mie'], true, false, false, '香甜蕃茄蘑菇醬汁拌勻Q彈鐵板麵。', 'Savory vegetarian mushroom sauce teppan noodles.', 'Mì chảo sốt nấm cà chua chay đậm đà.', 'Mie teppan saus jamur gurih vegetarian.'],
+  ['ry26', '黑胡椒鐵板麵', 'Black Pepper Teppan Noodles', 'Mì Chảo Tiêu Đen Chay', 'Mie Teppan Lada Hitam', 65, '500-620', ['小麥麩質', '大豆'], ['早午餐', '麵食', '微辣', '素食可'], ['Brunch', 'Noodles'], ['Bữa sáng', 'Tiêu đen'], ['Sarapan', 'Mie'], true, false, false, '微辣噴香的黑胡椒醬素食鐵板麵。', 'Aromatic spicy black pepper vegetarian teppan noodles.', 'Mì chảo sốt tiêu đen cay thơm hấp dẫn.', 'Mie teppan saus lada hitam harum pedas.'],
+  ['ry27', '素燥乾拌麵', 'Veggie Braised Dry Noodles', 'Mì Trộn Sốt Chay', 'Mie Kering Saus Nabati', 55, '440-550', ['小麥麩質', '大豆'], ['早午餐', '麵食', '素食可'], ['Brunch', 'Dry Noodles'], ['Bữa sáng', 'Mì trộn'], ['Sarapan', 'Mie Kering'], true, false, true, '香菇素肉燥淋在熱騰騰麵條上。', 'Fragrant mushroom soy-mince braised dry noodles.', 'Mì trộn sốt nấm đậu nành kho đậm vị.', 'Mie kering saus jamur kedelai gurih.'],
+  // 飲品系列 (5)
+  ['ry28', '原味濃豆漿', 'Original Rich Soy Milk', 'Sữa Đậu Nành Nguyên Chất', 'Susu Kedelai Original', 30, '110-150', ['大豆'], ['飲品', '豆漿', '素食可'], ['Drink', 'Soy Milk'], ['Đồ uống', 'Sữa đậu'], ['Minuman', 'Kedelai'], true, true, true, '豆香醇厚、低糖高蛋白的現磨豆漿。', 'Rich freshly ground soy milk—low-carb & high-protein.', 'Sữa đậu nành xay tươi đậm vị ít tinh bột.', 'Susu kedelai murni tinggi protein rendah karbo.'],
+  ['ry29', '黑芝麻豆漿', 'Black Sesame Soy Milk', 'Sữa Đậu Nành Mè Đen', 'Susu Kedelai Wijen Hitam', 35, '140-190', ['大豆', '芝麻'], ['飲品', '豆漿', '素食可'], ['Drink', 'Soy Milk'], ['Đồ uống', 'Sữa đậu'], ['Minuman', 'Kedelai'], true, true, true, '香濃順口的黑芝麻現磨豆漿。', 'Nutty roasted black sesame soy milk.', 'Sữa đậu nành mè đen béo thơm.', 'Susu kedelai wijen hitam gurih.'],
+  ['ry30', '古早味紅茶', 'Traditional Black Tea', 'Trà Đen Truyền Thống', 'Teh Hitam Klasik', 25, '70-120', [], ['茶飲', '飲品', '素食可'], ['Drink', 'Tea'], ['Đồ uống', 'Trà'], ['Minuman', 'Teh'], true, true, false, '清香順口的早餐店經典紅茶。', 'Classic fragrant Taiwanese breakfast black tea.', 'Trà đen bữa sáng truyền thống thơm dịu.', 'Teh hitam sarapan klasik yang segar.'],
+  ['ry31', '鮮奶茶', 'Fresh Milk Tea', 'Trà Sữa Tươi', 'Teh Susu Segar', 45, '180-250', ['牛奶'], ['茶飲', '鮮奶', '蛋奶素'], ['Drink', 'Milk Tea'], ['Đồ uống', 'Trà sữa'], ['Minuman', 'Susu Teh'], true, false, false, '紅茶融合香醇鮮奶，溫順好喝。', 'Black tea blended with fresh milk.', 'Trà đen kết hợp sữa tươi mịn màng.', 'Teh hitam dipadu susu segar creamy.'],
+  ['ry32', '豆漿紅茶', 'Soy Milk Black Tea', 'Trà Đen Sữa Đậu Nành', 'Teh Hitam Susu Kedelai', 35, '120-170', ['大豆'], ['茶飲', '豆漿', '素食可'], ['Drink', 'Soy Tea'], ['Đồ uống', 'Trà đậu nành'], ['Minuman', 'Teh Kedelai'], true, true, true, '無乳糖首選！豆香與茶香完美比例。', 'Dairy-free blend of soy milk and black tea.', 'Sự kết hợp hài hòa giữa sữa đậu nành và trà đen.', 'Perpaduan susu kedelai dan teh hitam tanpa susu sapi.']
 ]);
 
-// 50嵐
+// 50嵐（40 道完整品項）
 const build50LanItems = () => mapCompactMenuRows('r_50lan', [
-  ['fl1', '1號（四季春＋珍波椰）', 'No.1 Four Seasons Tea w/ Pearls & Coconut', 'Trà Xuân Số 1 Full Topping', 'Teh Four Seasons No.1', 45, '240-360', [], ['茶飲', '飲料'], ['Tea', 'Drink'], ['Trà', 'Đồ uống'], ['Teh', 'Minuman'], true, false, false, '清爽四季春茶搭配珍珠、波霸與椰果。', 'Crisp oolong tea with pearls, boba, and coconut jelly.', 'Trà thanh mát kèm trân châu và thạch dừa.', 'Teh segar dengan boba dan nata de coco.'],
-  ['fl2', '波霸奶茶', 'Boba Milk Tea', 'Trà Sữa Trân Châu Đen', 'Milk Tea Boba', 55, '380-520', ['牛奶'], ['茶飲', '奶茶'], ['Milk Tea', 'Boba'], ['Trà sữa', 'Trân châu'], ['Milk Tea', 'Boba'], true, false, false, '經典Q彈波霸與香濃奶茶。', 'Classic milk tea with chewy tapioca pearls.', 'Trà sữa truyền thống với trân châu dai.', 'Milk tea klasik dengan boba kenyal.']
+  // 找好茶 (10)
+  ['fl1', '1號（四季春＋珍波椰）', 'No.1 Four Seasons Tea w/ Pearls & Coconut', 'Trà Xuân Số 1 Full Topping', 'Teh Four Seasons No.1', 45, '240-360', [], ['茶飲', '飲料', '招牌'], ['Tea', 'Signature'], ['Trà', 'Đặc trưng'], ['Teh', 'Andalan'], true, false, false, '中$35 / 大$45。清爽四季春茶搭配珍珠、波霸與椰果。', 'M $35 / L $45. Crisp oolong tea with pearls, boba, and coconut jelly.', 'M $35 / L $45. Trà thanh mát kèm trân châu và thạch dừa.', 'M $35 / L $45. Teh segar dengan boba dan nata de coco.'],
+  ['fl2', '茉莉綠茶', 'Jasmine Green Tea', 'Trà Xanh Hoa Lài', 'Teh Hijau Melati', 35, '0-60', [], ['茶飲', '素食可'], ['Green Tea', 'Drink'], ['Trà xanh', 'Đồ uống'], ['Teh Hijau', 'Minuman'], true, true, false, '中$30 / 大$35。清香回甘的經典茉莉綠茶。', 'M $30 / L $35. Fragrant jasmine green tea.', 'M $30 / L $35. Trà xanh hoa lài thanh mát.', 'M $30 / L $35. Teh hijau melati harum segar.'],
+  ['fl3', '阿薩姆紅茶', 'Assam Black Tea', 'Trà Đen Assam', 'Teh Hitam Assam', 35, '0-60', [], ['茶飲', '素食可'], ['Black Tea', 'Drink'], ['Trà đen', 'Đồ uống'], ['Teh Hitam', 'Minuman'], true, true, false, '中$30 / 大$35。茶香厚實順口的阿薩姆紅茶。', 'M $30 / L $35. Rich, smooth Assam black tea.', 'M $30 / L $35. Trà đen Assam đậm đà êm dịu.', 'M $30 / L $35. Teh hitam Assam kaya aroma.'],
+  ['fl4', '四季春青茶', 'Four Seasons Oolong Tea', 'Trà Ô Long Bốn Mùa', 'Teh Oolong Four Seasons', 35, '0-60', [], ['茶飲', '素食可'], ['Oolong Tea', 'Drink'], ['Trà Ô long', 'Đồ uống'], ['Teh Oolong', 'Minuman'], true, true, false, '中$30 / 大$35。帶有淡雅花香的經典四季春。', 'M $30 / L $35. Fragrant light oolong tea—great unsweetened.', 'M $30 / L $35. Trà thanh hương nhẹ nhàng.', 'M $30 / L $35. Teh oolong harum ringan, segar tanpa gula.'],
+  ['fl5', '黃金烏龍', 'Golden Oolong Tea', 'Trà Ô Long Vàng', 'Teh Oolong Emas', 35, '0-60', [], ['茶飲', '素食可'], ['Oolong Tea', 'Drink'], ['Trà Ô long', 'Đồ uống'], ['Teh Oolong', 'Minuman'], true, true, false, '中$30 / 大$35。中度烘焙茶韻溫潤不苦澀。', 'M $30 / L $35. Smooth roasted golden oolong tea.', 'M $30 / L $35. Trà ô long rang dịu ngọt.', 'M $30 / L $35. Teh oolong panggang lembut.'],
+  ['fl6', '檸檬綠', 'Lemon Green Tea', 'Trà Xanh Chanh Tươi', 'Teh Hijau Lemon Segar', 50, '120-210', [], ['茶飲', '果汁'], ['Lemon Tea', 'Drink'], ['Trà chanh', 'Đồ uống'], ['Teh Lemon', 'Minuman'], true, false, false, '中$40 / 大$50。新鮮檸檬酸香結合綠茶。', 'M $40 / L $50. Refreshing green tea with fresh lemon.', 'M $40 / L $50. Trà xanh chanh tươi chua ngọt.', 'M $40 / L $50. Teh hijau segar dengan perasan lemon.'],
+  ['fl7', '梅の綠', 'Plum Green Tea', 'Trà Xanh Xí Muội', 'Teh Hijau Plum', 50, '130-210', [], ['茶飲', '特飲'], ['Plum Tea', 'Drink'], ['Trà xí muội', 'Đồ uống'], ['Teh Plum', 'Minuman'], true, false, false, '中$40 / 大$50。甘甜梅汁融合茉莉綠茶，酸甜解渴。', 'M $40 / L $50. Sweet-tart plum infused green tea.', 'M $40 / L $50. Trà xanh kết hợp xí muội chua ngọt.', 'M $40 / L $50. Teh hijau dengan rasa plum asam manis.'],
+  ['fl8', '桔子綠', 'Kumquat Green Tea', 'Trà Xanh Tắc Tươi', 'Teh Hijau Jeruk Kalamansi', 50, '120-200', [], ['茶飲', '果汁'], ['Citrus Tea', 'Drink'], ['Trà tắc', 'Đồ uống'], ['Teh Jeruk', 'Minuman'], true, false, false, '中$40 / 大$50。新鮮金桔果香搭清爽綠茶。', 'M $40 / L $50. Zesty fresh kumquat green tea.', 'M $40 / L $50. Trà xanh hương tắc tươi mát.', 'M $40 / L $50. Teh hijau dengan jeruk kalamansi segar.'],
+  ['fl9', '養樂多綠', 'Yakult Green Tea', 'Trà Xanh Yakult', 'Teh Hijau Yakult', 55, '190-270', ['牛奶'], ['茶飲', '多多'], ['Yakult Tea', 'Drink'], ['Trà Yakult', 'Đồ uống'], ['Teh Yakult', 'Minuman'], true, false, false, '中$45 / 大$55。酸甜養樂多搭配清香綠茶，人氣長青。', 'M $45 / L $55. Iconic sweet-tangy Yakult green tea.', 'M $45 / L $55. Trà xanh Yakult chua ngọt rất được ưa chuộng.', 'M $45 / L $55. Teh hijau Yakult asam manis favorit.'],
+  ['fl10', '8冰綠', '8-Ice Green Tea', 'Trà Xanh Chanh Muối & Mận', 'Teh Hijau 8-Ice', 55, '150-240', [], ['茶飲', '特飲'], ['Special Tea', 'Tangy'], ['Trà đặc biệt', 'Chua ngọt'], ['Teh Spesial', 'Segar'], true, false, false, '中$45 / 大$55。金桔、梅汁與綠茶的招牌消暑特調。', 'M $45 / L $55. Tangy kumquat-plum signature green tea blend.', 'M $45 / L $55. Trà xanh đặc trưng chua ngọt giải nhiệt.', 'M $45 / L $55. Teh hijau khas rasa asam manis segar.'],
+  // 找奶茶 (12)
+  ['fl11', '奶茶', 'Classic Milk Tea', 'Trà Sữa Truyền Thống', 'Milk Tea Klasik', 50, '300-420', ['牛奶'], ['茶飲', '奶茶'], ['Milk Tea', 'Drink'], ['Trà sữa', 'Đồ uống'], ['Milk Tea', 'Minuman'], true, false, false, '中$40 / 大$50。經典香醇台式奶精奶茶。', 'M $40 / L $50. Classic creamy Taiwanese milk tea.', 'M $40 / L $50. Trà sữa truyền thống béo thơm.', 'M $40 / L $50. Milk tea klasik Taiwan yang creamy.'],
+  ['fl12', '奶綠', 'Jasmine Milk Green Tea', 'Trà Sữa Xanh Hoa Lài', 'Milk Green Tea Melati', 50, '300-420', ['牛奶'], ['茶飲', '奶茶'], ['Milk Tea', 'Green Tea'], ['Trà sữa xanh', 'Đồ uống'], ['Milk Tea', 'Teh Hijau'], true, false, false, '中$40 / 大$50。茉莉花香與滑順奶香完美結合。', 'M $40 / L $50. Fragrant jasmine green milk tea.', 'M $40 / L $50. Trà sữa xanh hoa lài dịu nhẹ.', 'M $40 / L $50. Milk tea teh hijau melati harum.'],
+  ['fl13', '烏龍奶', 'Oolong Milk Tea', 'Trà Sữa Ô Long', 'Oolong Milk Tea', 50, '300-420', ['牛奶'], ['茶飲', '奶茶'], ['Milk Tea', 'Oolong'], ['Trà sữa Ô long', 'Đồ uống'], ['Milk Tea', 'Oolong'], true, false, false, '中$40 / 大$50。焙火烏龍茶底搭配濃郁奶香。', 'M $40 / L $50. Roasted oolong milk tea.', 'M $40 / L $50. Trà sữa Ô long đậm vị trà.', 'M $40 / L $50. Milk tea oolong panggang gurih.'],
+  ['fl14', '四季奶青', 'Four Seasons Milk Tea', 'Trà Sữa Bốn Mùa', 'Four Seasons Milk Tea', 50, '300-420', ['牛奶'], ['茶飲', '奶茶'], ['Milk Tea', 'Oolong'], ['Trà sữa', 'Đồ uống'], ['Milk Tea', 'Minuman'], true, false, false, '中$40 / 大$50。清雅青茶調出爽口不膩的奶青。', 'M $40 / L $50. Light, floral Four Seasons oolong milk tea.', 'M $40 / L $50. Trà sữa thanh nhẹ không ngấy.', 'M $40 / L $50. Milk tea oolong ringan tidak enek.'],
+  ['fl15', '波霸奶茶', 'Boba Milk Tea', 'Trà Sữa Trân Châu Đen', 'Milk Tea Boba', 55, '380-520', ['牛奶'], ['茶飲', '奶茶', '招牌'], ['Milk Tea', 'Boba'], ['Trà sữa', 'Trân châu'], ['Milk Tea', 'Boba'], true, false, false, '中$45 / 大$55。經典大顆Q彈波霸與香濃奶茶。', 'M $45 / L $55. Iconic milk tea with chewy large boba.', 'M $45 / L $55. Trà sữa truyền thống với trân châu to dai.', 'M $45 / L $55. Milk tea klasik dengan boba besar kenyal.'],
+  ['fl16', '珍珠奶茶', 'Small Pearl Milk Tea', 'Trà Sữa Trân Châu Nhỏ', 'Pearl Milk Tea', 55, '380-520', ['牛奶'], ['茶飲', '奶茶'], ['Milk Tea', 'Pearls'], ['Trà sữa', 'Trân châu'], ['Milk Tea', 'Boba'], true, false, false, '中$45 / 大$55。細緻滑順小珍珠，每口都喝得到。', 'M $45 / L $55. Creamy milk tea with mini tapioca pearls.', 'M $45 / L $55. Trà sữa kèm trân châu nhỏ mềm dẻo.', 'M $45 / L $55. Milk tea dengan mutiara tapioka kecil.'],
+  ['fl17', '混珠奶茶', 'Mixed Boba & Pearl Milk Tea', 'Trà Sữa Trân Châu Đôi', 'Milk Tea Mix Boba', 55, '390-530', ['牛奶'], ['茶飲', '奶茶'], ['Milk Tea', 'Boba'], ['Trà sữa', 'Trân châu'], ['Milk Tea', 'Boba'], true, false, false, '中$45 / 大$55。大波霸加小珍珠雙重嚼感。', 'M $45 / L $55. Milk tea with both large boba and small pearls.', 'M $45 / L $55. Trà sữa kết hợp hai loại trân châu lớn nhỏ.', 'M $45 / L $55. Milk tea dengan campuran boba besar dan kecil.'],
+  ['fl18', '椰果奶茶', 'Coconut Jelly Milk Tea', 'Trà Sữa Thạch Dừa', 'Milk Tea Nata de Coco', 55, '350-470', ['牛奶'], ['茶飲', '奶茶'], ['Milk Tea', 'Jelly'], ['Trà sữa', 'Thạch dừa'], ['Milk Tea', 'Nata de Coco'], true, false, false, '中$45 / 大$55。微甜脆口椰果增添清爽咬感。', 'M $45 / L $55. Milk tea paired with chewy coconut jelly.', 'M $45 / L $55. Trà sữa kèm thạch dừa giòn ngọt.', 'M $45 / L $55. Milk tea dengan nata de coco kenyal.'],
+  ['fl19', '仙草凍奶茶', 'Grass Jelly Milk Tea', 'Trà Sữa Sương Sáo', 'Milk Tea Cincau', 55, '340-460', ['牛奶'], ['茶飲', '奶茶'], ['Milk Tea', 'Grass Jelly'], ['Trà sữa', 'Sương sáo'], ['Milk Tea', 'Cincau'], true, false, false, '中$45 / 大$55。滑嫩退火仙草凍配香濃奶茶。', 'M $45 / L $55. Silky herbal grass jelly in milk tea.', 'M $45 / L $55. Trà sữa sương sáo mềm mịn thanh mát.', 'M $45 / L $55. Milk tea dengan cincau hitam lembut.'],
+  ['fl20', '布丁奶茶', 'Pudding Milk Tea', 'Trà Sữa Bánh Pudding', 'Milk Tea Puding', 60, '400-540', ['牛奶'], ['茶飲', '奶茶'], ['Milk Tea', 'Pudding'], ['Trà sữa', 'Pudding'], ['Milk Tea', 'Puding'], true, false, false, '中$50 / 大$60。整顆滑嫩統一布丁融入奶茶。', 'M $50 / L $60. Rich milk tea topped with whole egg pudding.', 'M $50 / L $60. Trà sữa kèm nguyên bánh pudding mềm béo.', 'M $50 / L $60. Milk tea dengan puding lembut utuh.'],
+  ['fl21', '冰淇淋奶茶', 'Ice Cream Milk Tea', 'Trà Sữa Kem Vani', 'Milk Tea Es Krim', 60, '410-550', ['牛奶'], ['茶飲', '奶茶', '冰品'], ['Milk Tea', 'Ice Cream'], ['Trà sữa', 'Kem'], ['Milk Tea', 'Es Krim'], true, false, false, '中$50 / 大$60。香草冰淇淋融化進奶茶更香濃。', 'M $50 / L $60. Milk tea crowned with creamy vanilla ice cream.', 'M $50 / L $60. Trà sữa phủ kem vani tan chảy béo ngậy.', 'M $50 / L $60. Milk tea dengan es krim vanila lembut.'],
+  ['fl22', '燕麥奶茶', 'Oat Milk Tea', 'Trà Sữa Yến Mạch', 'Milk Tea Oat', 55, '360-490', ['牛奶', '小麥麩質'], ['茶飲', '奶茶'], ['Milk Tea', 'Oat'], ['Trà sữa', 'Yến mạch'], ['Milk Tea', 'Oat'], true, false, false, '中$45 / 大$55。Q軟穀香燕麥粒，喝起來更有飽足感。', 'M $45 / L $55. Milk tea with chewy wholesome oat grains.', 'M $45 / L $55. Trà sữa hạt yến mạch dẻo thơm no bụng.', 'M $45 / L $55. Milk tea dengan bulir oat kenyal.'],
+  // 找拿鐵 (10)
+  ['fl23', '紅茶拿鐵', 'Black Tea Latte', 'Trà Đen Sữa Tươi', 'Teh Hitam Susu Segar', 60, '220-320', ['牛奶'], ['茶飲', '鮮奶'], ['Tea Latte', 'Fresh Milk'], ['Trà sữa tươi', 'Đồ uống'], ['Susu Teh', 'Minuman'], true, false, false, '中$50 / 大$60。阿薩姆紅茶搭配純鮮奶。', 'M $50 / L $60. Assam black tea with fresh milk.', 'M $50 / L $60. Trà đen Assam hòa quyện sữa tươi.', 'M $50 / L $60. Teh hitam Assam dengan susu segar.'],
+  ['fl24', '綠茶拿鐵', 'Green Tea Latte', 'Trà Xanh Sữa Tươi', 'Teh Hijau Susu Segar', 60, '220-320', ['牛奶'], ['茶飲', '鮮奶'], ['Tea Latte', 'Fresh Milk'], ['Trà xanh sữa tươi', 'Đồ uống'], ['Susu Teh', 'Minuman'], true, false, false, '中$50 / 大$60。清爽茉莉綠茶與香醇鮮奶。', 'M $50 / L $60. Jasmine green tea with fresh milk.', 'M $50 / L $60. Trà xanh hoa lài sữa tươi thanh nhẹ.', 'M $50 / L $60. Teh hijau melati dengan susu segar.'],
+  ['fl25', '烏龍拿鐵', 'Oolong Tea Latte', 'Trà Ô Long Sữa Tươi', 'Oolong Susu Segar', 60, '220-320', ['牛奶'], ['茶飲', '鮮奶'], ['Tea Latte', 'Oolong'], ['Ô long sữa tươi', 'Đồ uống'], ['Susu Oolong', 'Minuman'], true, false, false, '中$50 / 大$60。甘醇烏龍茶香融合鮮奶。', 'M $50 / L $60. Roasted oolong tea blended with fresh milk.', 'M $50 / L $60. Trà Ô long sữa tươi đậm vị.', 'M $50 / L $60. Teh oolong panggang dengan susu segar.'],
+  ['fl26', '波霸紅茶拿鐵', 'Boba Black Tea Latte', 'Trà Đen Sữa Tươi Trân Châu Đen', 'Teh Hitam Susu Boba', 65, '330-460', ['牛奶'], ['茶飲', '鮮奶', '招牌'], ['Tea Latte', 'Boba'], ['Trà sữa tươi', 'Trân châu'], ['Susu Teh', 'Boba'], true, false, false, '中$55 / 大$65。鮮奶茶加上Q彈波霸，最受歡迎。', 'M $55 / L $65. Fresh milk black tea with chewy boba.', 'M $55 / L $65. Trà đen sữa tươi trân châu đen cực hot.', 'M $55 / L $65. Teh hitam susu segar dengan boba kenyal.'],
+  ['fl27', '珍珠紅茶拿鐵', 'Pearl Black Tea Latte', 'Trà Đen Sữa Tươi Trân Châu Nhỏ', 'Teh Hitam Susu Pearl', 65, '330-460', ['牛奶'], ['茶飲', '鮮奶'], ['Tea Latte', 'Pearls'], ['Trà sữa tươi', 'Trân châu'], ['Susu Teh', 'Boba'], true, false, false, '中$55 / 大$65。紅茶拿鐵搭配滑順小珍珠。', 'M $55 / L $65. Black tea latte with small tapioca pearls.', 'M $55 / L $65. Trà đen sữa tươi kèm trân châu nhỏ.', 'M $55 / L $65. Teh hitam susu segar dengan mutiara kecil.'],
+  ['fl28', '燕麥紅茶拿鐵', 'Oat Black Tea Latte', 'Trà Đen Sữa Tươi Yến Mạch', 'Teh Hitam Susu Oat', 65, '340-460', ['牛奶', '小麥麩質'], ['茶飲', '鮮奶'], ['Oat Latte', 'Drink'], ['Trà sữa yến mạch', 'Đồ uống'], ['Susu Oat', 'Minuman'], true, false, false, '中$55 / 大$65。Q軟燕麥粒與鮮奶茶，口感豐富。', 'M $55 / L $65. Fresh milk tea with chewy oat grains.', 'M $55 / L $65. Trà sữa tươi kèm hạt yến mạch dẻo ngon.', 'M $55 / L $65. Teh susu segar dengan bulir oat kenyal.'],
+  ['fl29', '布丁紅茶拿鐵', 'Pudding Black Tea Latte', 'Trà Đen Sữa Tươi Pudding', 'Teh Hitam Susu Puding', 70, '350-480', ['牛奶'], ['茶飲', '鮮奶'], ['Tea Latte', 'Pudding'], ['Trà sữa tươi', 'Pudding'], ['Susu Teh', 'Puding'], true, false, false, '中$60 / 大$70。鮮奶茶加上整顆香甜布丁。', 'M $60 / L $70. Black tea latte with whole egg pudding.', 'M $60 / L $70. Trà đen sữa tươi kèm bánh pudding mềm.', 'M $60 / L $70. Teh hitam susu segar dengan puding.'],
+  ['fl30', '冰淇淋紅茶拿鐵', 'Ice Cream Black Tea Latte', 'Trà Đen Sữa Tươi Kem Vani', 'Teh Hitam Susu Es Krim', 70, '360-490', ['牛奶'], ['茶飲', '鮮奶', '冰品'], ['Tea Latte', 'Ice Cream'], ['Trà sữa tươi', 'Kem'], ['Susu Teh', 'Es Krim'], true, false, false, '中$60 / 大$70。香濃鮮奶茶再加香草冰淇淋。', 'M $60 / L $70. Black tea latte topped with vanilla ice cream.', 'M $60 / L $70. Trà sữa tươi phủ kem vani mát lạnh.', 'M $60 / L $70. Teh susu segar dengan es krim vanila.'],
+  ['fl31', '可可芭蕾拿鐵', 'Cocoa Ballet Latte', 'Ca Cao Sữa Tươi', 'Kakao Susu Segar', 65, '340-460', ['牛奶', '大豆'], ['飲品', '鮮奶'], ['Cocoa Latte', 'Drink'], ['Ca cao sữa', 'Đồ uống'], ['Kakao Susu', 'Minuman'], true, false, false, '中$55 / 大$65。濃郁可可搭配純鮮奶，冷熱皆宜。', 'M $55 / L $65. Rich velvety cocoa with fresh milk.', 'M $55 / L $65. Ca cao đậm đà hòa quyện sữa tươi.', 'M $55 / L $65. Kakao kental dengan susu segar.'],
+  ['fl32', '阿華田拿鐵', 'Ovaltine Latte', 'Ovaltine Sữa Tươi', 'Ovaltine Susu Segar', 65, '340-460', ['牛奶', '小麥麩質'], ['飲品', '鮮奶'], ['Ovaltine', 'Fresh Milk'], ['Ovaltine sữa', 'Đồ uống'], ['Ovaltine Susu', 'Minuman'], true, false, false, '中$55 / 大$65。經典麥芽可可阿華田加鮮奶。', 'M $55 / L $65. Nostalgic malted Ovaltine with fresh milk.', 'M $55 / L $65. Ovaltine mạch nha kết hợp sữa tươi.', 'M $55 / L $65. Ovaltine malt cokelat dengan susu segar.'],
+  // 找新鮮／口感 (8)
+  ['fl33', '冰淇淋紅茶', 'Ice Cream Black Tea', 'Trà Đen Kem Lạnh', 'Teh Hitam Es Krim', 50, '260-380', ['牛奶'], ['茶飲', '冰品', '招牌'], ['Ice Cream Tea', 'Drink'], ['Trà kem lạnh', 'Đồ uống'], ['Teh Es Krim', 'Minuman'], true, false, false, '中$40 / 大$50。紅茶搭配香草冰淇淋，甜香療癒。', 'M $40 / L $50. Black tea topped with vanilla ice cream.', 'M $40 / L $50. Trà đen kết hợp kem vani mát lạnh.', 'M $40 / L $50. Teh hitam dengan es krim vanila lembut.'],
+  ['fl34', '檸檬汁', 'Fresh Lemon Juice', 'Nước Chanh Tươi', 'Jus Lemon Segar', 55, '120-200', [], ['飲料', '果汁'], ['Lemon', 'Juice'], ['Nước chanh', 'Đồ uống'], ['Jus Lemon', 'Minuman'], true, false, false, '中$45 / 大$55。現榨檸檬酸爽開胃。', 'M $45 / L $55. Freshly squeezed tangy lemon juice.', 'M $45 / L $55. Nước chanh tươi vắt chua mát.', 'M $45 / L $55. Perasan lemon segar asam manis.'],
+  ['fl35', '金桔檸檬', 'Kumquat Lemon Juice', 'Nước Tắc Chanh', 'Jeruk Kalamansi Lemon', 55, '130-210', [], ['飲料', '果汁'], ['Citrus', 'Juice'], ['Tắc chanh', 'Đồ uống'], ['Jeruk Lemon', 'Minuman'], true, false, false, '中$45 / 大$55。金桔清香與檸檬酸甜完美調和。', 'M $45 / L $55. Zesty kumquat and fresh lemon blend.', 'M $45 / L $55. Nước tắc và chanh tươi thanh mát.', 'M $45 / L $55. Perpaduan jeruk kalamansi dan lemon.'],
+  ['fl36', '檸檬養樂多', 'Lemon Yakult', 'Chanh Tươi Yakult', 'Lemon Yakult', 65, '210-300', ['牛奶'], ['飲料', '多多', '果汁'], ['Lemon', 'Yakult'], ['Chanh Yakult', 'Đồ uống'], ['Lemon Yakult', 'Minuman'], true, false, false, '中$55 / 大$65。雙倍酸甜、超解膩的檸檬多多。', 'M $55 / L $65. Refreshing blend of fresh lemon and Yakult.', 'M $55 / L $65. Chanh tươi kết hợp Yakult chua ngọt.', 'M $55 / L $65. Campuran segar lemon dan Yakult.'],
+  ['fl37', '葡萄柚綠', 'Grapefruit Green Tea', 'Trà Xanh Bưởi Hồng', 'Teh Hijau Grapefruit', 55, '130-220', [], ['茶飲', '果汁'], ['Grapefruit', 'Green Tea'], ['Trà bưởi', 'Đồ uống'], ['Teh Grapefruit', 'Minuman'], true, false, false, '中$45 / 大$55。酸甜葡萄柚果香融合茉莉綠茶。', 'M $45 / L $55. Refreshing pink grapefruit green tea.', 'M $45 / L $55. Trà xanh bưởi hồng chua ngọt giải nhiệt.', 'M $45 / L $55. Teh hijau grapefruit segar.'],
+  ['fl38', '柚子茶', 'Honey Citron Tea', 'Trà Thanh Yên Mật Ong', 'Teh Yuzu Madu', 55, '160-240', [], ['茶飲', '特飲'], ['Yuzu Tea', 'Drink'], ['Trà thanh yên', 'Đồ uống'], ['Teh Yuzu', 'Minuman'], true, false, false, '中$45 / 大$55。香甜柚子果醬沖泡，冷熱皆宜。', 'M $45 / L $55. Sweet aromatic honey citron tea.', 'M $45 / L $55. Trà thanh yên mật ong thơm dịu.', 'M $45 / L $55. Teh madu yuzu harum, enak panas atau dingin.'],
+  ['fl39', '阿華田', 'Classic Ovaltine', 'Ovaltine Truyền Thống', 'Ovaltine Klasik', 55, '300-420', ['牛奶', '小麥麩質'], ['飲品', '特飲'], ['Ovaltine', 'Drink'], ['Ovaltine', 'Đồ uống'], ['Ovaltine', 'Minuman'], true, false, false, '中$45 / 大$55。香濃麥芽巧克力風味。', 'M $45 / L $55. Rich malted chocolate Ovaltine drink.', 'M $45 / L $55. Thức uống sô cô la mạch nha đậm đà.', 'M $45 / L $55. Minuman malt cokelat Ovaltine klasik.'],
+  ['fl40', '可可芭蕾', 'Classic Cocoa Ballet', 'Ca Cao Đậm Đặc', 'Kakao Klasik', 55, '310-430', ['牛奶', '大豆'], ['飲品', '特飲'], ['Cocoa', 'Drink'], ['Ca cao', 'Đồ uống'], ['Kakao', 'Minuman'], true, false, false, '中$45 / 大$55。香醇絲滑經典可可飲。', 'M $45 / L $55. Smooth, rich signature cocoa drink.', 'M $45 / L $55. Ca cao mịn màng thơm ngon.', 'M $45 / L $55. Minuman kakao lembut dan kaya rasa.']
 ]);
 
-// 牛媽媽專業飲料茶坊
-const buildCowMamaItems = () => mapCompactMenuRows('r_cow_mama', [
-  ['cm1', '木瓜牛奶', 'Papaya Milk', 'Sữa Đu Đủ Tươi', 'Susu Pepaya Segar', 65, '260-360', ['牛奶'], ['飲料', '牛奶'], ['Milk', 'Fruit'], ['Sữa', 'Trái cây'], ['Susu', 'Buah'], true, false, false, '現打香濃木瓜牛奶，彰師大周邊人氣飲品。', 'Freshly blended creamy papaya milk.', 'Sữa đu đủ xay tươi béo mịn.', 'Jus pepaya susu segar creamy.'],
-  ['cm2', '冬瓜檸檬', 'Winter Melon Lemon Tea', 'Trà Bí Đao Chanh', 'Teh Kundur Lemon', 45, '140-210', [], ['茶飲', '飲料'], ['Tea', 'Lemon'], ['Trà', 'Chanh'], ['Teh', 'Lemon'], true, false, false, '酸甜解渴的冬瓜檸檬。', 'Sweet winter melon tea brightened with fresh lemon.', 'Trà bí đao chanh chua ngọt giải khát.', 'Teh kundur segar dengan perasan lemon.']
-]);
+// 牛媽媽專業飲料茶坊（140 道完整品項）
+const buildCowMamaItems = () => {
+  const buildGroup = (prefix, list, defaults) =>
+    list.map(([name_zh, name_en, name_vi, name_id, price, extraAllergens = []], idx) => [
+      `${prefix}${idx + 1}`,
+      name_zh, name_en, name_vi, name_id,
+      price, defaults.cal,
+      Array.from(new Set([...defaults.allergens, ...extraAllergens])),
+      defaults.tags_zh, defaults.tags_en, defaults.tags_vi, defaults.tags_id,
+      true, defaults.low_carb, defaults.high_protein,
+      `${name_zh}，${defaults.desc_zh}`,
+      `${name_en}. ${defaults.desc_en}`,
+      `${name_vi}. ${defaults.desc_vi}`,
+      `${name_id}. ${defaults.desc_id}`
+    ]);
+
+  const fruitMilks = buildGroup('cm_fm', [
+    ['木瓜牛奶', 'Papaya Milk', 'Sữa Đu Đủ Tươi', 'Susu Pepaya Segar', 65],
+    ['香蕉牛奶', 'Banana Milk', 'Sữa Chuối Tươi', 'Susu Pisang Segar', 60],
+    ['蘋果牛奶', 'Apple Milk', 'Sữa Táo Tươi', 'Susu Apel Segar', 60],
+    ['紅豆牛奶', 'Red Bean Milk', 'Sữa Đậu Đỏ', 'Susu Kacang Merah', 60],
+    ['綠豆牛奶', 'Mung Bean Milk', 'Sữa Đậu Xanh', 'Susu Kacang Hijau', 60],
+    ['芋頭牛奶', 'Taro Milk', 'Sữa Khoai Môn', 'Susu Talas', 65],
+    ['地瓜牛奶', 'Sweet Potato Milk', 'Sữa Khoai Lang', 'Susu Ubi Manis', 60],
+    ['酪梨牛奶', 'Avocado Milk', 'Sữa Bơ Tươi', 'Susu Alpukat Segar', 75],
+    ['酪梨布丁牛奶', 'Avocado Pudding Milk', 'Sữa Bơ Pudding', 'Susu Alpukat Puding', 85],
+    ['草莓牛奶', 'Strawberry Milk', 'Sữa Dâu Tây', 'Susu Stroberi', 70],
+    ['芒果牛奶', 'Mango Milk', 'Sữa Xoài Tươi', 'Susu Mangga Segar', 70],
+    ['奇異果牛奶', 'Kiwi Milk', 'Sữa Kiwi', 'Susu Kiwi', 70],
+    ['火龍果牛奶', 'Dragon Fruit Milk', 'Sữa Thanh Long', 'Susu Buah Naga', 65],
+    ['芭樂牛奶', 'Guava Milk', 'Sữa Ổi Tươi', 'Susu Jambu Biji', 60],
+    ['西瓜牛奶', 'Watermelon Milk', 'Sữa Dưa Hấu', 'Susu Semangka', 55],
+    ['哈密瓜牛奶', 'Cantaloupe Milk', 'Sữa Dưa Lưới', 'Susu Melon', 65],
+    ['鳳梨牛奶', 'Pineapple Milk', 'Sữa Dứa Tươi', 'Susu Nanas', 60],
+    ['葡萄牛奶', 'Grape Milk', 'Sữa Nho Tươi', 'Susu Anggur', 65],
+    ['黑芝麻牛奶', 'Black Sesame Milk', 'Sữa Mè Đen', 'Susu Wijen Hitam', 60, ['芝麻']],
+    ['杏仁牛奶', 'Almond Milk Drink', 'Sữa Hạnh Nhân', 'Susu Almond', 60, ['堅果']]
+  ], {
+    cal: '260-380', allergens: ['牛奶'],
+    tags_zh: ['飲料', '牛奶'], tags_en: ['Fruit Milk', 'Drink'], tags_vi: ['Sữa trái cây', 'Đồ uống'], tags_id: ['Susu Buah', 'Minuman'],
+    low_carb: false, high_protein: false,
+    desc_zh: '牛媽媽招牌現打香濃鮮果牛奶。', desc_en: 'Freshly blended Cow Mama signature milk drink.',
+    desc_vi: 'Thức uống sữa xay tươi đặc trưng của Cow Mama.', desc_id: 'Minuman susu buah segar diblender khas Cow Mama.'
+  });
+
+  const freshMilkLattes = buildGroup('cm_lt', [
+    ['鮮奶紅茶', 'Fresh Milk Black Tea', 'Trà Đen Sữa Tươi', 'Teh Hitam Susu Segar', 55],
+    ['鮮奶綠茶', 'Fresh Milk Green Tea', 'Trà Xanh Sữa Tươi', 'Teh Hijau Susu Segar', 55],
+    ['鮮奶青茶', 'Fresh Milk Four Seasons Tea', 'Trà Xuân Sữa Tươi', 'Teh Oolong Susu Segar', 55],
+    ['鮮奶烏龍', 'Fresh Milk Oolong Tea', 'Trà Ô Long Sữa Tươi', 'Oolong Susu Segar', 55],
+    ['鮮奶冬瓜', 'Winter Melon Fresh Milk', 'Bí Đao Sữa Tươi', 'Kundur Susu Segar', 55],
+    ['波霸鮮奶紅茶', 'Boba Fresh Milk Black Tea', 'Trà Đen Sữa Tươi Trân Châu Đen', 'Teh Susu Boba', 60],
+    ['珍珠鮮奶紅茶', 'Pearl Fresh Milk Black Tea', 'Trà Đen Sữa Tươi Trân Châu Nhỏ', 'Teh Susu Pearl', 60],
+    ['布丁鮮奶紅茶', 'Pudding Fresh Milk Black Tea', 'Trà Đen Sữa Tươi Pudding', 'Teh Susu Puding', 65],
+    ['仙草鮮奶紅茶', 'Grass Jelly Fresh Milk Tea', 'Trà Sữa Tươi Sương Sáo', 'Teh Susu Cincau', 60],
+    ['紅豆鮮奶紅茶', 'Red Bean Fresh Milk Tea', 'Trà Sữa Tươi Đậu Đỏ', 'Teh Susu Kacang Merah', 65],
+    ['芋頭鮮奶', 'Taro Fresh Milk', 'Sữa Tươi Khoai Môn', 'Susu Segar Talas', 65],
+    ['黑糖珍珠鮮奶', 'Brown Sugar Pearl Fresh Milk', 'Sữa Tươi Trân Châu Đường Đen', 'Susu Segar Gula Aren Pearl', 65],
+    ['黑糖波霸鮮奶', 'Brown Sugar Boba Fresh Milk', 'Sữa Tươi Trân Châu Đen Đường Đen', 'Susu Segar Gula Aren Boba', 65],
+    ['抹茶拿鐵', 'Matcha Latte', 'Matcha Sữa Tươi', 'Matcha Latte', 65],
+    ['抹茶紅豆拿鐵', 'Matcha Red Bean Latte', 'Matcha Đậu Đỏ Sữa Tươi', 'Matcha Kacang Merah Latte', 70],
+    ['巧克力鮮奶', 'Chocolate Fresh Milk', 'Sô Cô La Sữa Tươi', 'Cokelat Susu Segar', 60, ['大豆']],
+    ['阿華田鮮奶', 'Ovaltine Fresh Milk', 'Ovaltine Sữa Tươi', 'Ovaltine Susu Segar', 60, ['小麥麩質']],
+    ['可可鮮奶', 'Rich Cocoa Fresh Milk', 'Ca Cao Sữa Tươi', 'Kakao Susu Segar', 60, ['大豆']],
+    ['咖啡鮮奶', 'Coffee Fresh Milk', 'Cà Phê Sữa Tươi', 'Kopi Susu Segar', 60],
+    ['焦糖鮮奶紅茶', 'Caramel Fresh Milk Tea', 'Trà Đen Sữa Tươi Caramel', 'Teh Susu Karamel', 60]
+  ], {
+    cal: '220-360', allergens: ['牛奶'],
+    tags_zh: ['茶飲', '鮮奶'], tags_en: ['Fresh Milk', 'Latte'], tags_vi: ['Sữa tươi', 'Đồ uống'], tags_id: ['Susu Segar', 'Minuman'],
+    low_carb: false, high_protein: false,
+    desc_zh: '嚴選鮮奶調和，香醇順口不甜膩。', desc_en: 'Smoothly crafted with pure fresh milk.',
+    desc_vi: 'Pha chế cùng sữa tươi nguyên chất thơm mịn.', desc_id: 'Diracik dengan susu segar murni yang lembut.'
+  });
+
+  const pureTeas = buildGroup('cm_pt', [
+    ['招牌紅茶', 'Signature Black Tea', 'Trà Đen Đặc Trưng', 'Teh Hitam Andalan', 30],
+    ['茉莉綠茶', 'Jasmine Green Tea', 'Trà Xanh Hoa Lài', 'Teh Hijau Melati', 30],
+    ['四季青茶', 'Four Seasons Tea', 'Trà Xuân Bốn Mùa', 'Teh Four Seasons', 30],
+    ['高山烏龍', 'High Mountain Oolong', 'Trà Ô Long Núi Cao', 'Teh Oolong Pegunungan', 30],
+    ['麥香紅茶', 'Barley Black Tea', 'Trà Đen Lúa Mạch', 'Teh Hitam Jelai', 30, ['小麥麩質']],
+    ['決明子麥茶', 'Cassia Barley Tea', 'Trà Lúa Mạch Thảo Quyết Minh', 'Teh Jelai Tradisional', 30, ['小麥麩質']],
+    ['普洱菊花茶', 'Pu-erh Chrysanthemum Tea', 'Trà Phổ Nhĩ Hoa Cúc', 'Teh Puerh Krisan', 35],
+    ['蜜香紅茶', 'Honey-Scented Black Tea', 'Trà Đen Hương Mật', 'Teh Hitam Aroma Madu', 35],
+    ['蜂蜜綠茶', 'Honey Green Tea', 'Trà Xanh Mật Ong', 'Teh Hijau Madu', 45],
+    ['蜂蜜青茶', 'Honey Oolong Tea', 'Trà Xuân Mật Ong', 'Teh Oolong Madu', 45],
+    ['蜂蜜烏龍', 'Honey Roasted Oolong', 'Trà Ô Long Mật Ong', 'Oolong Madu', 45],
+    ['梅子綠茶', 'Plum Green Tea', 'Trà Xanh Xí Muội', 'Teh Hijau Plum', 40],
+    ['梅子紅茶', 'Plum Black Tea', 'Trà Đen Xí Muội', 'Teh Hitam Plum', 40],
+    ['梅子青茶', 'Plum Four Seasons Tea', 'Trà Xuân Xí Muội', 'Teh Oolong Plum', 40],
+    ['薄荷綠茶', 'Mint Green Tea', 'Trà Xanh Bạc Hà', 'Teh Hijau Mint', 40],
+    ['桂花烏龍', 'Osmanthus Oolong Tea', 'Trà Ô Long Hoa Quế', 'Teh Oolong Osmanthus', 40]
+  ], {
+    cal: '0-90', allergens: [],
+    tags_zh: ['茶飲', '原茶'], tags_en: ['Pure Tea', 'Drink'], tags_vi: ['Trà nguyên chất', 'Đồ uống'], tags_id: ['Teh Murni', 'Minuman'],
+    low_carb: true, high_protein: false,
+    desc_zh: '清爽解膩原葉現泡好茶，甜度冰塊可調。', desc_en: 'Refreshing freshly brewed tea with customizable ice and sugar.',
+    desc_vi: 'Trà pha tươi thanh mát, tùy chỉnh độ đường và đá.', desc_id: 'Teh seduh segar dengan pilihan gula dan es.'
+  });
+
+  const milkTeas = buildGroup('cm_mt', [
+    ['招牌奶茶', 'Signature Milk Tea', 'Trà Sữa Đặc Trưng', 'Milk Tea Andalan', 45],
+    ['茉莉奶綠', 'Jasmine Milk Green Tea', 'Trà Sữa Xanh Hoa Lài', 'Milk Green Tea', 45],
+    ['四季奶青', 'Four Seasons Milk Tea', 'Trà Sữa Bốn Mùa', 'Four Seasons Milk Tea', 45],
+    ['烏龍奶茶', 'Oolong Milk Tea', 'Trà Sữa Ô Long', 'Oolong Milk Tea', 45],
+    ['珍珠奶茶', 'Pearl Milk Tea', 'Trà Sữa Trân Châu Nhỏ', 'Pearl Milk Tea', 50],
+    ['波霸奶茶', 'Boba Milk Tea', 'Trà Sữa Trân Châu Đen', 'Boba Milk Tea', 50],
+    ['雙Q奶茶', 'Double Chewy Milk Tea', 'Trà Sữa Hai Loại Topping', 'Milk Tea Double Q', 55],
+    ['椰果奶茶', 'Coconut Jelly Milk Tea', 'Trà Sữa Thạch Dừa', 'Milk Tea Nata de Coco', 50],
+    ['布丁奶茶', 'Pudding Milk Tea', 'Trà Sữa Pudding', 'Milk Tea Puding', 55],
+    ['仙草凍奶茶', 'Grass Jelly Milk Tea', 'Trà Sữa Sương Sáo', 'Milk Tea Cincau', 50],
+    ['愛玉奶茶', 'Aiyu Jelly Milk Tea', 'Trà Sữa Thạch Aiyu', 'Milk Tea Jeli Aiyu', 50],
+    ['寒天奶茶', 'Agar Jelly Milk Tea', 'Trà Sữa Thạch Agar', 'Milk Tea Agar', 55],
+    ['蘆薈奶茶', 'Aloe Vera Milk Tea', 'Trà Sữa Nha Đam', 'Milk Tea Lidah Buaya', 55],
+    ['紅豆奶茶', 'Red Bean Milk Tea', 'Trà Sữa Đậu Đỏ', 'Milk Tea Kacang Merah', 55],
+    ['綠豆奶茶', 'Mung Bean Milk Tea', 'Trà Sữa Đậu Xanh', 'Milk Tea Kacang Hijau', 55],
+    ['芋頭奶茶', 'Taro Milk Tea', 'Trà Sữa Khoai Môn', 'Taro Milk Tea', 55],
+    ['三寶奶茶', 'Tri-Topping Milk Tea', 'Trà Sữa Tam Bảo', 'Milk Tea Tiga Topping', 60],
+    ['焦糖奶茶', 'Caramel Milk Tea', 'Trà Sữa Caramel', 'Caramel Milk Tea', 50],
+    ['黑糖奶茶', 'Brown Sugar Milk Tea', 'Trà Sữa Đường Đen', 'Brown Sugar Milk Tea', 50],
+    ['蜂蜜奶茶', 'Honey Milk Tea', 'Trà Sữa Mật Ong', 'Honey Milk Tea', 55],
+    ['榛果奶茶', 'Hazelnut Milk Tea', 'Trà Sữa Hạt Phỉ', 'Hazelnut Milk Tea', 55, ['堅果']],
+    ['咖啡奶茶', 'Coffee Milk Tea', 'Trà Sữa Cà Phê', 'Coffee Milk Tea', 55],
+    ['阿華田奶茶', 'Ovaltine Milk Tea', 'Trà Sữa Ovaltine', 'Ovaltine Milk Tea', 55, ['小麥麩質']],
+    ['胚芽奶茶', 'Wheat Germ Milk Tea', 'Trà Sữa Mầm Lúa Mì', 'Milk Tea Gandum', 55, ['小麥麩質']]
+  ], {
+    cal: '320-480', allergens: ['牛奶'],
+    tags_zh: ['茶飲', '奶茶'], tags_en: ['Milk Tea', 'Drink'], tags_vi: ['Trà sữa', 'Đồ uống'], tags_id: ['Milk Tea', 'Minuman'],
+    low_carb: false, high_protein: false,
+    desc_zh: '茶香與奶香比例恰到好處的經典奶茶。', desc_en: 'Balanced creamy Taiwanese milk tea.',
+    desc_vi: 'Trà sữa Đài Loan béo thơm cân bằng.', desc_id: 'Milk tea Taiwan creamy dengan takaran pas.'
+  });
+
+  const fruitTeas = buildGroup('cm_ft', [
+    ['金桔檸檬', 'Kumquat Lemon Drink', 'Nước Tắc Chanh', 'Jeruk Kalamansi Lemon', 50],
+    ['檸檬紅茶', 'Lemon Black Tea', 'Trà Đen Chanh Tươi', 'Teh Hitam Lemon', 45],
+    ['檸檬綠茶', 'Lemon Green Tea', 'Trà Xanh Chanh Tươi', 'Teh Hijau Lemon', 45],
+    ['檸檬青茶', 'Lemon Four Seasons Tea', 'Trà Xuân Chanh Tươi', 'Teh Oolong Lemon', 45],
+    ['檸檬愛玉', 'Lemon Aiyu Jelly', 'Chanh Thạch Aiyu', 'Lemon Jeli Aiyu', 50],
+    ['檸檬山粉圓', 'Lemon Basil Seed Drink', 'Chanh Hạt É', 'Lemon Selasih', 50],
+    ['蜂蜜檸檬', 'Honey Lemon Juice', 'Chanh Mật Ong', 'Lemon Madu', 55],
+    ['鮮柚綠茶', 'Fresh Grapefruit Green Tea', 'Trà Xanh Bưởi Hồng', 'Teh Hijau Grapefruit', 55],
+    ['葡萄柚紅茶', 'Grapefruit Black Tea', 'Trà Đen Bưởi Hồng', 'Teh Hitam Grapefruit', 55],
+    ['葡萄柚青茶', 'Grapefruit Oolong Tea', 'Trà Xuân Bưởi Hồng', 'Teh Oolong Grapefruit', 55],
+    ['鮮橙綠茶', 'Fresh Orange Green Tea', 'Trà Xanh Cam Tươi', 'Teh Hijau Jeruk Segar', 55],
+    ['柳橙百香綠', 'Orange Passionfruit Green Tea', 'Trà Xanh Cam Chanh Dây', 'Teh Jeruk Markisa', 55],
+    ['百香綠茶', 'Passionfruit Green Tea', 'Trà Xanh Chanh Dây', 'Teh Hijau Markisa', 45],
+    ['百香雙響炮', 'Passionfruit Boba & Coconut Tea', 'Trà Chanh Dây Trân Châu Thạch Dừa', 'Teh Markisa Boba Nata', 55],
+    ['芭樂檸檬', 'Guava Lemon Juice', 'Nước Ổi Chanh Tươi', 'Jus Jambu Lemon', 55],
+    ['芭樂梅子綠', 'Guava Plum Green Tea', 'Trà Xanh Ổi Xí Muội', 'Teh Hijau Jambu Plum', 55],
+    ['鳳梨冰茶', 'Pineapple Iced Tea', 'Trà Dứa Lạnh', 'Es Teh Nanas', 50],
+    ['鳳梨青茶', 'Pineapple Four Seasons Tea', 'Trà Xuân Dứa Tươi', 'Teh Oolong Nanas', 50],
+    ['芒果綠茶', 'Mango Green Tea', 'Trà Xanh Xoài', 'Teh Hijau Mangga', 55],
+    ['芒果青茶', 'Mango Oolong Tea', 'Trà Xuân Xoài', 'Teh Oolong Mangga', 55],
+    ['綜合水果茶', 'Assorted Fresh Fruit Tea', 'Trà Trái Cây Tổng Hợp', 'Teh Buah Segar Komplit', 60],
+    ['蘋果醋冰茶', 'Apple Cider Vinegar Iced Tea', 'Trà Giấm Táo Lạnh', 'Es Teh Cuka Apel', 50]
+  ], {
+    cal: '120-230', allergens: [],
+    tags_zh: ['飲料', '果汁', '茶飲'], tags_en: ['Fruit Tea', 'Refreshing'], tags_vi: ['Trà trái cây', 'Giải nhiệt'], tags_id: ['Teh Buah', 'Segar'],
+    low_carb: false, high_protein: false,
+    desc_zh: '酸甜清爽的現調鮮果茶飲，消暑解膩。', desc_en: 'Zesty, refreshing fruit-infused drink.',
+    desc_vi: 'Thức uống trái cây chua ngọt giải khát.', desc_id: 'Minuman buah asam manis yang menyegarkan.'
+  });
+
+  const traditionalDrinks = buildGroup('cm_tr', [
+    ['古早味冬瓜茶', 'Traditional Winter Melon Tea', 'Trà Bí Đao Truyền Thống', 'Teh Kundur Klasik', 35],
+    ['冬瓜檸檬', 'Winter Melon Lemon Tea', 'Trà Bí Đao Chanh', 'Teh Kundur Lemon', 45],
+    ['冬瓜青茶', 'Winter Melon Four Seasons Tea', 'Trà Bí Đao Ô Long', 'Teh Kundur Oolong', 40],
+    ['冬瓜紅茶', 'Winter Melon Black Tea', 'Trà Đen Bí Đao', 'Teh Hitam Kundur', 40],
+    ['冬瓜綠茶', 'Winter Melon Green Tea', 'Trà Xanh Bí Đao', 'Teh Hijau Kundur', 40],
+    ['冬瓜鮮奶', 'Winter Melon Fresh Milk', 'Bí Đao Sữa Tươi', 'Kundur Susu Segar', 55, ['牛奶']],
+    ['冬瓜愛玉', 'Winter Melon Aiyu Jelly', 'Bí Đao Thạch Aiyu', 'Kundur Jeli Aiyu', 45],
+    ['冬瓜山粉圓', 'Winter Melon Basil Seed', 'Bí Đao Hạt É', 'Kundur Selasih', 45],
+    ['冬瓜仙草', 'Winter Melon Grass Jelly', 'Bí Đao Sương Sáo', 'Kundur Cincau', 45],
+    ['仙草甘茶', 'Herbal Grass Jelly Tea', 'Trà Sương Sáo Thảo Mộc', 'Teh Cincau Herbal', 35],
+    ['仙草蜜', 'Honey Grass Jelly Drink', 'Sương Sáo Mật Ong', 'Cincau Madu', 45],
+    ['蜂蜜愛玉', 'Honey Aiyu Jelly', 'Thạch Aiyu Mật Ong', 'Jeli Aiyu Madu', 50],
+    ['山粉圓愛玉', 'Basil Seed & Aiyu Jelly', 'Thạch Aiyu Hạt É', 'Selasih & Jeli Aiyu', 50],
+    ['蘆薈蜂蜜', 'Honey Aloe Vera Drink', 'Nha Đam Mật Ong', 'Lidah Buaya Madu', 50]
+  ], {
+    cal: '110-210', allergens: [],
+    tags_zh: ['茶飲', '冬瓜', '愛玉'], tags_en: ['Traditional', 'Drink'], tags_vi: ['Truyền thống', 'Đồ uống'], tags_id: ['Tradisional', 'Minuman'],
+    low_carb: false, high_protein: false,
+    desc_zh: '古早味手工熬煮，清涼退火。', desc_en: 'Classic cooling Taiwanese traditional beverage.',
+    desc_vi: 'Thức uống truyền thống Đài Loan thanh nhiệt.', desc_id: 'Minuman tradisional Taiwan penyegar dahaga.'
+  });
+
+  const yakultAndSmoothies = buildGroup('cm_sm', [
+    ['養樂多綠茶', 'Yakult Green Tea', 'Trà Xanh Yakult', 'Teh Hijau Yakult', 50, ['牛奶']],
+    ['養樂多紅茶', 'Yakult Black Tea', 'Trà Đen Yakult', 'Teh Hitam Yakult', 50, ['牛奶']],
+    ['檸檬養樂多', 'Lemon Yakult', 'Chanh Tươi Yakult', 'Lemon Yakult', 55, ['牛奶']],
+    ['百香養樂多', 'Passionfruit Yakult', 'Chanh Dây Yakult', 'Markisa Yakult', 55, ['牛奶']],
+    ['葡萄柚養樂多', 'Grapefruit Yakult', 'Bưởi Hồng Yakult', 'Grapefruit Yakult', 60, ['牛奶']],
+    ['綠豆沙', 'Mung Bean Smoothie', 'Đậu Xanh Đá Xay', 'Smoothie Kacang Hijau', 50],
+    ['綠豆沙牛奶', 'Mung Bean Smoothie Milk', 'Sữa Đậu Xanh Đá Xay', 'Smoothie Kacang Hijau Susu', 65, ['牛奶']],
+    ['紅豆沙牛奶', 'Red Bean Smoothie Milk', 'Sữa Đậu Đỏ Đá Xay', 'Smoothie Kacang Merah Susu', 65, ['牛奶']],
+    ['芋頭冰沙', 'Taro Smoothie', 'Khoai Môn Đá Xay', 'Smoothie Talas', 65, ['牛奶']],
+    ['芒果冰沙', 'Mango Smoothie', 'Xoài Đá Xay', 'Smoothie Mangga', 65],
+    ['檸檬冰沙', 'Lemon Slush Smoothie', 'Chanh Đá Xay', 'Smoothie Lemon', 55],
+    ['鳳梨冰沙', 'Pineapple Smoothie', 'Dứa Đá Xay', 'Smoothie Nanas', 55],
+    ['情人果冰沙', 'Green Mango Smoothie', 'Xoài Non Đá Xay', 'Smoothie Mangga Muda', 60],
+    ['巧克力冰沙', 'Chocolate Smoothie', 'Sô Cô La Đá Xay', 'Smoothie Cokelat', 65, ['牛奶', '大豆']]
+  ], {
+    cal: '220-420', allergens: [],
+    tags_zh: ['飲料', '冰沙', '多多'], tags_en: ['Smoothie', 'Yakult'], tags_vi: ['Đá xay', 'Yakult'], tags_id: ['Smoothie', 'Yakult'],
+    low_carb: false, high_protein: false,
+    desc_zh: '綿密沁涼冰沙或酸甜養樂多特調。', desc_en: 'Icy smooth slush or tangy Yakult specialty.',
+    desc_vi: 'Đá xay mịn mát lạnh hoặc Yakult chua ngọt.', desc_id: 'Smoothie lembut dingin atau minuman Yakult segar.'
+  });
+
+  const warmWinterDrinks = buildGroup('cm_ht', [
+    ['黑糖薑母茶', 'Brown Sugar Ginger Tea', 'Trà Gừng Đường Đen', 'Teh Jahe Gula Aren', 50],
+    ['桂圓紅棗茶', 'Longan Red Date Tea', 'Trà Long Nhãn Táo Đỏ', 'Teh Lengkeng Kurma Merah', 55],
+    ['桂圓紅棗鮮奶', 'Longan Red Date Fresh Milk', 'Long Nhãn Táo Đỏ Sữa Tươi', 'Lengkeng Kurma Susu Segar', 65, ['牛奶']],
+    ['熱可可牛奶', 'Hot Cocoa Milk', 'Ca Cao Sữa Nóng', 'Kakao Susu Panas', 60, ['牛奶', '大豆']],
+    ['熱阿華田', 'Hot Ovaltine', 'Ovaltine Nóng', 'Ovaltine Panas', 55, ['牛奶', '小麥麩質']],
+    ['熱抹茶拿鐵', 'Hot Matcha Latte', 'Matcha Sữa Nóng', 'Matcha Latte Panas', 65, ['牛奶']],
+    ['熱燒仙草', 'Hot Grass Jelly Dessert', 'Sương Sáo Nóng', 'Cincau Panas', 55, ['花生']],
+    ['熱黑糖珍珠鮮奶', 'Hot Brown Sugar Pearl Milk', 'Sữa Tươi Trân Châu Đường Đen Nóng', 'Susu Gula Aren Boba Panas', 65, ['牛奶']],
+    ['熱紅豆紫米鮮奶', 'Hot Red Bean Purple Rice Milk', 'Sữa Đậu Đỏ Nếp Cẩm Nóng', 'Susu Kacang Merah Ketan Hitam', 70, ['牛奶']],
+    ['熱柚子茶', 'Hot Honey Citron Tea', 'Trà Thanh Yên Nóng', 'Teh Yuzu Madu Panas', 55]
+  ], {
+    cal: '180-360', allergens: [],
+    tags_zh: ['茶飲', '熱飲', '冬季'], tags_en: ['Hot Drink', 'Winter'], tags_vi: ['Đồ uống nóng', 'Mùa đông'], tags_id: ['Minuman Hangat', 'Musim Dingin'],
+    low_carb: false, high_protein: false,
+    desc_zh: '天冷必喝！暖胃溫潤的熱飲系列。', desc_en: 'Comforting warm drink for chilly days.',
+    desc_vi: 'Thức uống ấm áp tuyệt vời cho ngày se lạnh.', desc_id: 'Minuman hangat yang menenangkan saat cuaca dingin.'
+  });
+
+  return mapCompactMenuRows('r_cow_mama', [
+    ...fruitMilks,
+    ...freshMilkLattes,
+    ...pureTeas,
+    ...milkTeas,
+    ...fruitTeas,
+    ...traditionalDrinks,
+    ...yakultAndSmoothies,
+    ...warmWinterDrinks
+  ]);
+};
 
 // --- Real Data ---
 const initialRestaurants = [
